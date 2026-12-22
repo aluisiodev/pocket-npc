@@ -22,7 +22,7 @@ Mira: Forty knights stopped here on the way up. I still have their coats.
 
 ## Install
 
-Made for Unity 2021.3 or newer. So far it was tested in Unity 6.7, in the editor and in a Windows build with Mono. If it fails in your version, please open an issue.
+Made for Unity 2021.3 or newer. Tested in Unity 2021.3 and 6.7, in the editor and in Windows builds with Mono and IL2CPP. If it fails in your version, please open an issue.
 
 In **Window > Package Manager**, press **+**, choose **Add package from git URL** and paste:
 
