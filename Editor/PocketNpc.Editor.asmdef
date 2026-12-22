@@ -1,0 +1,7 @@
+{
+    "name": "PocketNpc.Editor",
+    "rootNamespace": "PocketNpc.Editor",
+    "references": ["PocketNpc"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true
+}

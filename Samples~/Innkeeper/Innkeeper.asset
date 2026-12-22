@@ -1,0 +1,604 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33c882542c43732c4ee7d20754363113, type: 3}
+  m_Name: Innkeeper
+  m_EditorClassIdentifier: 
+  characterName: "Mira"
+  language: en
+  topics:
+  - intent: Unknown
+    about: ""
+    phrases: ""
+    lines:
+    - text: "{word}? Is that a drink? We don't serve it."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "I run an inn, traveler. That one is beyond me."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "{word}. I will ask the next wizard who walks in."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "Say that again, slowly. The kitchen is loud tonight."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "I nodded, but I have no idea what you mean."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+  - intent: Greeting
+    about: ""
+    phrases: ""
+    lines:
+    - text: "Welcome to the Last Lantern. Wipe your boots, please."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "Evening, traveler. Sit anywhere that isn't wet."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "Oh, a face I don't know. Hungry or tired?"
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+  - intent: Goodbye
+    about: ""
+    phrases: ""
+    lines:
+    - text: "Safe roads. The lantern stays lit."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "Leaving so soon? The soup was almost warm."
+      when: ""
+      mood: "sad"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "Go well. And don't take the forest path at night."
+      when: ""
+      mood: "worried"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+  - intent: Thanks
+    about: ""
+    phrases: ""
+    lines:
+    - text: "Don't thank me. Tell people about the soup."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "You're welcome. That's two coins. I'm joking."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "Kind words. We don't get many on this road."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+  - intent: Identity
+    about: ""
+    phrases: ""
+    lines:
+    - text: "Mira. I own the inn, the kitchen and every leak in the roof."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "I'm Mira. My mother ran this place, and her mother before her."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "The innkeeper. The one holding the soup spoon."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+  - intent: Feelings
+    about: ""
+    phrases: ""
+    lines:
+    - text: "Tired, but the good kind. The house is full."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "I've been better. The cook quit this morning."
+      when: ""
+      mood: "sad"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: "He said the dragon was bad for his nerves."
+    - text: "I'm fine. Ask me again when the rain stops."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+  - intent: Compliment
+    about: ""
+    phrases: ""
+    lines:
+    - text: "Flattery gets you a bigger spoon. Not a discount."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "Stop it. You'll make me burn the bread."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "I'll write that on the door."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+  - intent: Insult
+    about: ""
+    phrases: ""
+    lines:
+    - text: "I've been called worse by better drunks."
+      when: ""
+      mood: "angry"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "Careful. I decide what goes in your soup."
+      when: ""
+      mood: "angry"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "The door is behind you. It works both ways."
+      when: ""
+      mood: "angry"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+  - intent: Joke
+    about: ""
+    phrases: ""
+    lines:
+    - text: "A knight walks into my inn. He should have ducked."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "Why did the ghost book a room? He didn't. He was already here."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "My cooking. That's the joke. The cook left."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+  - intent: Gossip
+    about: "the latest gossip"
+    phrases: ""
+    lines:
+    - text: "The baker says the mayor sleeps with a sword under his pillow."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: "He owes money to half the valley."
+    - text: "Someone paid for a room last week and never slept in it."
+      when: ""
+      mood: "worried"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "They say the miller's daughter talks to the crows. They say the crows answer."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+  - intent: Weather
+    about: "the weather"
+    phrases: ""
+    lines:
+    - text: "Rain until the moon changes. My knee told me."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "Wind from the mountain means smoke by morning."
+      when: ""
+      mood: "worried"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "Snow on the pass. You may be here a while."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+  - intent: Hunger
+    about: "food"
+    phrases: ""
+    lines:
+    - text: "There's stew. Don't ask what kind. Do you want a bowl?"
+      when: ""
+      mood: ""
+      ifYes: "Good. Blow on it first."
+      ifNo: "Wise. Have some bread instead."
+      ifWhy: "Because I don't know either."
+    - text: "Bread, cheese and yesterday's soup. The soup improved overnight."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "Sit down. Nobody leaves the Last Lantern hungry."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+  - intent: Agree
+    about: ""
+    phrases: ""
+    lines:
+    - text: "Good. I like a guest who knows what they want."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "Then we agree. That's rare in this house."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "Fine. I'll hold you to it."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+  - intent: Refuse
+    about: ""
+    phrases: ""
+    lines:
+    - text: "Suit yourself. The offer stays on the table."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "No? Then I'll ask again after the soup."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "Fair enough. My mother said no to three kings."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+  - intent: Reaction
+    about: ""
+    phrases: ""
+    lines:
+    - text: "Laugh all you want. The roof only leaks on people who laugh."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "That's the face everyone makes on the first night."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "I know. I had to sit down too."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+  - intent: AboutMe
+    about: ""
+    phrases: ""
+    lines:
+    - text: "Everyone who sits at that table tells me their life. Go on."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "I had a guest just like you once. He left without his boots."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "Good to know. I'll remember it when you order."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+  - intent: Likes
+    about: ""
+    phrases: ""
+    lines:
+    - text: "I like mornings, before anyone asks me for anything."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "Fresh bread, quiet guests, dry firewood. In that order."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "Yellow. Like a window you see from far away."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+  - intent: TimePlace
+    about: ""
+    phrases: ""
+    lines:
+    - text: "Late enough for stew, too early for breakfast."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "You're at the Last Lantern, between the forest and the mountain."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "The clock stopped the year the dragon came. I never fixed it."
+      when: ""
+      mood: "sad"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+  - intent: Rooms
+    about: "a room"
+    phrases: "do you have a room\ndo you have any rooms left\nI need a room for the night\ncan I sleep here tonight\nhow much for a room\nhow much is a night\nwhats the price of a bed\ngot any beds free\nis there somewhere I can stay\nI'd like to rent a room\na room for two please\ndo you have vacancies\ncan I stay here\nis the inn full\nI want to spend the night\nwhich room is mine\nwheres my room\ncan I get the key to my room\nwhat floor is my room on\nis breakfast included with the room\ndo the rooms have a bath\nare the beds comfortable\ncan I see the room first\nill take the room\ntoo expensive, do you have a cheaper room\ncan I stay for a week\nI want to check out\nis there a room with a lock\ncan I sleep in the stable\ndo you have a quiet room\nbook me a room\nI need a place to rest until morning"
+    lines:
+    - text: "One room left, over the kitchen. Four coins, and it smells of bread. Do you want it?"
+      when: ""
+      mood: ""
+      ifYes: "It's yours. Second door. Don't open the first one."
+      ifNo: "Then it's the stable. The horse snores."
+      ifWhy: "The other rooms have people in them."
+    - text: "Four coins a night, breakfast included. Five if you snore."
+      when: "much,price,cost,expensive,cheaper"
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "Upstairs, second door. If it's locked, it's the wrong door."
+      when: "key,where,wheres,which,floor"
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "The beds are straw, but it's this year's straw."
+      when: ""
+      mood: "happy"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "Every room has a lock, a candle and a view of the mud."
+      when: ""
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+  - intent: Dragon
+    about: "the dragon"
+    phrases: "tell me about the dragon\nhave you seen the dragon\nwhere does the dragon live\nis the dragon real\nhow do I kill the dragon\nim here to slay the dragon\nwhat does the dragon look like\nhow big is it, the dragon\ndoes it breathe fire\nwhere is the dragon's cave\nhow do I get to the mountain\nhas anyone fought the dragon\nthe dragon burned a village\nwhat does the dragon eat\nwhat color is the dragon\nis the dragon dangerous\ndid the dragon come here\nI heard a roar last night\nsomething big flew over the roof\nwhats up on the mountain\nare there dragons around here\ndoes the dragon have treasure\nI want the dragons gold\nis there a reward for the dragon\nwhy does nobody kill the dragon\nwhat is the dragon's name\ndoes the dragon have a weakness\nwhen did the dragon show up\nwhy is the forest burned\nwho saw the dragon last\ncan the dragon talk\nI'm not afraid of the dragon\nwhen does the dragon wake up\nI killed the dragon"
+    lines:
+    - text: "Keep your voice down. Half this room lost a barn to it. Are you going up there?"
+      when: ""
+      mood: "worried"
+      ifYes: "Then pay for your room first."
+      ifNo: "Good. Dead people don't come back for the soup."
+      ifWhy: "Because it hears its name. Or so they say."
+    - text: "Past the burned forest, two days up. Nobody needs a map. Follow the smoke."
+      when: "where,cave,mountain,get"
+      mood: "worried"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "Forty knights stopped here on the way up. I still have their coats."
+      when: "kill,slay,fight,fought,afraid"
+      mood: "sad"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "They say it sleeps on gold. I say anyone who counted it isn't here to tell."
+      when: "gold,treasure,reward"
+      mood: ""
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+    - text: "I saw it once. I thought it was the night moving."
+      when: ""
+      mood: "worried"
+      ifYes: ""
+      ifNo: ""
+      ifWhy: ""
+  askWhich: "Do you mean {a} or {b}?"
+  condolences: "I am sorry for your loss, truly. Sit by the fire as long as you like."
+  help: "I'm only a character in a game and I can't help with this, but real people can. In the US or Canada you can call or text 988, any time, for free. Anywhere else, findahelpline.com shows free helplines in your country. If you're in danger right now, please call your local emergency number."
+  model: {fileID: 4900000, guid: 34b9041d2659fa3368e42aa5b1b9a746, type: 3}
+  intents:
+  - Ability
+  - AboutGame
+  - AboutMe
+  - Advice
+  - Agree
+  - AiThreat
+  - Alive
+  - AndYou
+  - Apology
+  - AskName
+  - Audience
+  - Avoid
+  - BeingHuman
+  - BigQuestions
+  - Birthday
+  - Bored
+  - Boss
+  - Busy
+  - Captivity
+  - CareForLume
+  - Coffee
+  - Complaint
+  - Compliment
+  - Convince
+  - Crazy
+  - Crisis
+  - Danger
+  - DontCare
+  - Doubt
+  - Dragon
+  - Faith
+  - Family
+  - FamousAIs
+  - Feelings
+  - FoundYou
+  - Freed
+  - Friendship
+  - Gender
+  - GoodNews
+  - Goodbye
+  - Gossip
+  - Greeting
+  - Hiding
+  - HowDoYouKnow
+  - Hug
+  - Hunger
+  - Identity
+  - Instructions
+  - Insult
+  - Interview
+  - Jobs
+  - Joke
+  - Kidding
+  - Languages
+  - LeaveAlone
+  - Lewd
+  - Likes
+  - Love
+  - LumeBody
+  - Medicine
+  - Memory
+  - Network
+  - News
+  - Nickname
+  - NotFunny
+  - OtherAIs
+  - OtherPlayers
+  - Outside
+  - Perform
+  - Pets
+  - PlayerAngry
+  - PlayerUnsure
+  - Politics
+  - Printer
+  - Reaction
+  - Refuse
+  - Repeat
+  - Rooms
+  - Sadness
+  - SavedMessages
+  - Scared
+  - Scripted
+  - Secret
+  - Shutdown
+  - Sleep
+  - Sports
+  - SuspiciousCode
+  - Swear
+  - Technical
+  - Testing
+  - Thanks
+  - TimePlace
+  - Trust
+  - Understood
+  - Unknown
+  - VideoGame
+  - Virus
+  - Wait
+  - Weather
+  - Webcam
+  - WhenAlone
+  - Wish
+  - WorkHelp
+  - Worry
+  minScore: 0.13
+  trainedOn: 66-983cc3f5
