@@ -1,8 +1,11 @@
 {
   "name": "com.aluisiodev.pocket-npc",
   "displayName": "Pocket NPC",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "unity": "2021.3",
+  "dependencies": {
+    "com.unity.ugui": "1.0.0"
+  },
   "description": "Open-source AI for game characters that understand what the player types. Already trained on 21,000 open phrases in English and Brazilian Portuguese, slang included. Your character answers with lines you wrote. Offline: no generative AI, no server, no key.",
   "keywords": [
     "npc",

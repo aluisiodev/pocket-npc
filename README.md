@@ -17,7 +17,7 @@ Mira: Forty knights stopped here on the way up. I still have their coats.
 - **You teach it yours.** Add a topic, write about 30 phrases and press Train. It takes seconds, inside Unity.
 - **It shows what it missed.** Every message it did not understand goes to a list, and one click teaches it.
 - **Not generative.** It never makes up a line, so the character never says something you did not write.
-- **Offline.** One 7 MB file and plain C#. No server, no key, no account, no graphics card, no other package.
+- **Offline.** One 7 MB file and plain C#. No server, no key, no account, no graphics card, nothing else to install.
 - **Open.** The code, the model and the 21,000 phrases it learned from are here, all MIT.
 
 ## Install
