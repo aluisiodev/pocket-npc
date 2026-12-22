@@ -22,7 +22,9 @@ Mira: Forty knights stopped here on the way up. I still have their coats.
 
 ## Install
 
-You need Unity 2021.3 or newer. In **Window > Package Manager**, press **+**, choose **Add package from git URL** and paste:
+Made for Unity 2021.3 or newer. So far it was tested in Unity 6.7, in the editor and in a Windows build with Mono. If it fails in your version, please open an issue.
+
+In **Window > Package Manager**, press **+**, choose **Add package from git URL** and paste:
 
 ```
 https://github.com/aluisiodev/pocket-npc.git
