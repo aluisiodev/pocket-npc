@@ -94,6 +94,7 @@ If a message sounds like the player may hurt themselves, the character stops act
 - The phrases talk to a character called Lume, from the game this started in. Your character's name is read in her place.
 - For another language, write phrases in it for every topic you want. The built-in phrases are only in English and Portuguese.
 - The reader and the trainer are plain C# and also run outside Unity. Take `Runtime/WordReader.cs`, `Runtime/OlderUnity.cs` and `Editor/Trainer.cs`.
+- Every change is tested on Linux, Mac and Windows, without Unity. To run the same test, use `dotnet run -c Release` inside `Tests~`.
 
 ## License
 
