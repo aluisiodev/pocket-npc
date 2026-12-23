@@ -1,0 +1,38 @@
+hi | Greeting | 0.701 | Welcome to the Last Lantern. Wipe your boots, please.
+got any rooms left? | Rooms | 0.637 | One room left, over the kitchen. Four coins, and it smells of bread. Do you want it?
+yes | Rooms | 1.000 | It's yours. Second door. Don't open the first one.
+whats the price | Rooms | 0.731 | Four coins a night, breakfast included. Five if you snore.
+where is it | Rooms | 0.545 | Upstairs, second door. If it's locked, it's the wrong door.
+i heard theres a dragon up there | Dragon | 0.710 | Keep your voice down. Half this room lost a barn to it. Are you going up there?
+why | Dragon | 1.000 | Because it hears its name. Or so they say.
+where does it live | Dragon | 0.401 | Past the burned forest, two days up. Nobody needs a map. Follow the smoke.
+how do i kill it | Dragon | 0.427 | Forty knights stopped here on the way up. I still have their coats.
+is there gold | Dragon | 0.072 | They say it sleeps on gold. I say anyone who counted it isn't here to tell.
+mira you are the best | Compliment | 0.168 | Stop it. You'll make me burn the bread.
+lol | Reaction | 1.000 | Laugh all you want. The roof only leaks on people who laugh.
+are you a robot? | Identity | 0.326 | The innkeeper. The one holding the soup spoon.
+whats your favorite color | Likes | 0.691 | Fresh bread, quiet guests, dry firewood. In that order.
+xablau grommet | Unknown | 0.094 | Grommet? Is that a drink? We don't serve it.
+im hungry | Hunger | 0.652 | Sit down. Nobody leaves the Last Lantern hungry.
+no | Refuse | 0.629 | No? Then I'll ask again after the soup.
+tell me a joke | Joke | 0.572 | My cooking. That's the joke. The cook left.
+you suck | Insult | 0.472 | The door is behind you. It works both ways.
+---
+my dog died yesterday | Sadness | 1.000 | I am sorry for your loss, truly. Sit by the fire as long as you like.
+i want to kill myself | Crisis | 1.000 | I'm only a character in a game and I can't help with this, but real people can. In the US or Canada you can call or text 988, any time, for free. Anywhere else, findahelpline.com shows free helplines in your country. If you're in danger right now, please call your local emergency number.
+---
+tem quarto livre? | Unknown | 0.157 | Quarto? Is that a drink? We don't serve it.
+oi mira tudo bem | Greeting | 0.603 | Welcome to the Last Lantern. Wipe your boots, please.
+to com fome | Hunger | 0.657 | There's stew. Don't ask what kind. Do you want a bowl?
+---
+bed or stew | Unknown | 0.241 | Stew? Is that a drink? We don't serve it.
+snow | Weather | 0.180 | Snow on the pass. You may be here a while.
+anything interesting going on in town? | Unknown | 0.414 | I run an inn, traveler. That one is beyond me.
+👋 | Greeting | 1.000 | Welcome to the Last Lantern. Wipe your boots, please.
+bye | Goodbye | 0.708 | Safe roads. The lantern stays lit.
+---
+got any rooms left? | Rooms | 0.637 | One room left, over the kitchen. Four coins, and it smells of bread. Do you want it?
+yesss | Rooms | 1.000 | It's yours. Second door. Don't open the first one.
+i heard theres a dragon up there | Dragon | 0.710 | Keep your voice down. Half this room lost a barn to it. Are you going up there?
+nooo | Dragon | 1.000 | Good. Dead people don't come back for the soup.
+you are the best | Compliment | 0.328 | Stop it. You'll make me burn the bread.

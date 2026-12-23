@@ -44,7 +44,7 @@ namespace PocketNpc
         static readonly (string answer, string[] words)[] ShortAnswers =
         {
             ("Yes", "yes|y|yeah|yep|yup|sure|of course|i do|okay|ok|please do|yes please|sim|s|ss|claro|quero|aham|uhum|pode|pode ser|com certeza|sim quero".Split('|')),
-            ("No", "no|n|nope|nah|never|i dont|no way|no thanks|nao|nn|nem|nunca|nao quero|de jeito nenhum".Split('|')),
+            ("No", "no|n|nope|nah|never|i dont|no way|no thanks|nao|nn|nem|nunca|nao quero|nao precisa|precisa nao|no need|de jeito nenhum".Split('|')),
             ("Why", "why|why not|how come|what do you mean|porque|por que|pq|como assim|por que nao".Split('|')),
         };
 
@@ -67,8 +67,10 @@ namespace PocketNpc
         /// <summary>Words a character should not say back.</summary>
         public static bool IsRude(string plain) => Rude.IsMatch(plain);
 
-        /// <summary>"Yes", "No" or "Why" when the message is only that, or null.</summary>
-        public static string ShortAnswer(string plain) => ShortAnswers.FirstOrDefault(a => Array.IndexOf(a.words, plain) >= 0).answer;
+        /// <summary>"Yes", "No" or "Why" when the message is only that, or null. "Yesss" and "nooo" count too.</summary>
+        public static string ShortAnswer(string plain) => Exactly(plain) ?? Exactly(Regex.Replace(plain, @"(.)\1+", "$1", Options));
+
+        static string Exactly(string plain) => ShortAnswers.FirstOrDefault(a => Array.IndexOf(a.words, plain) >= 0).answer;
 
         /// <summary>The intent of a message made only of smileys, or null.</summary>
         public static string Smiley(string message)

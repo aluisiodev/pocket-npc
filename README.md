@@ -17,12 +17,12 @@ Mira: Forty knights stopped here on the way up. I still have their coats.
 - **You teach it yours.** Add a topic, write about 30 phrases and press Train. It takes seconds, inside Unity.
 - **It shows what it missed.** Every message it did not understand goes to a list, and one click teaches it.
 - **Not generative.** It never makes up a line, so the character never says something you did not write.
-- **Offline.** One 7 MB file and plain C#. No server, no key, no account, no graphics card, no other package.
+- **Offline.** One 7 MB file and plain C#. No server, no key, no account, no graphics card, nothing else to install.
 - **Open.** The code, the model and the 21,000 phrases it learned from are here, all MIT.
 
 ## Install
 
-Made for Unity 2021.3 or newer. So far it was tested in Unity 6.7, in the editor and in a Windows build with Mono. If it fails in your version, please open an issue.
+Made for Unity 2021.3 or newer. Tested in Unity 2021.3 and 6.7, in the editor and in Windows builds with Mono and IL2CPP. If it fails in your version, please open an issue.
 
 In **Window > Package Manager**, press **+**, choose **Add package from git URL** and paste:
 
@@ -94,6 +94,7 @@ If a message sounds like the player may hurt themselves, the character stops act
 - The phrases talk to a character called Lume, from the game this started in. Your character's name is read in her place.
 - For another language, write phrases in it for every topic you want. The built-in phrases are only in English and Portuguese.
 - The reader and the trainer are plain C# and also run outside Unity. Take `Runtime/WordReader.cs`, `Runtime/OlderUnity.cs` and `Editor/Trainer.cs`.
+- Every change is tested on Linux, Mac and Windows, without Unity. To run the same test, use `dotnet run -c Release` inside `Tests~`.
 
 ## License
 
