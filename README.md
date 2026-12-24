@@ -27,8 +27,10 @@ Made for Unity 2021.3 or newer. Tested in Unity 2021.3 and 6.7, in the editor an
 In **Window > Package Manager**, press **+**, choose **Add package from git URL** and paste:
 
 ```
-https://github.com/aluisiodev/pocket-npc.git
+https://github.com/aluisiodev/pocket-npc.git#v0.2.2
 ```
+
+`#v0.2.2` keeps your project on that version. To update, paste the address again with a newer one from [Releases](https://github.com/aluisiodev/pocket-npc/releases). Without it, you get whatever is newest.
 
 Then open the **Samples** tab of the package, import **Innkeeper**, open its scene and press Play.
 
