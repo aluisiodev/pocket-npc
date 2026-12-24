@@ -58,6 +58,12 @@ namespace PocketNpc
             message = message ?? "";
             string plain = Rules.Plain(message);
             if (Rules.InCrisis(plain)) return Help(1);
+            if (Rules.SomeoneDiedBySuicide(plain))
+            {
+                var both = Help(1);
+                both.text = character.Condolences + " " + both.text;
+                return both;
+            }
             if (Rules.SomeoneDied(plain)) return Say(new Line { text = character.Condolences }, "Sadness", 1);
 
             string smiley = Rules.Smiley(message);
