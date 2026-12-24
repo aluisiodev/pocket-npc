@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.2
+
+- Fixes a mistake of 0.2.1: "my brother killed himself, we used to watch every movie together" gets condolences and the help message again. Words such as "movie" or "game" now only matter when the message says just "he" or "she".
+- "I lost my dog when we moved, he didn't survive the trip" is read as a loss.
+- The first version with a tag, so a project can stay on it.
+
 ## 0.2.1
 
 - Fixes a mistake of 0.2.0: "I lost my mom last spring, we used to walk in the park" gets condolences again. Only the words right after the person now decide, and searching for someone only counts for pets.

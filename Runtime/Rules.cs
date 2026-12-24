@@ -50,15 +50,15 @@ namespace PocketNpc
             @"(?:have you seen|help (?:me|us) (?:to )?(?:find|look for)) (?:him|her|them)|(?:and|then|but) (?:then )?(?:i )?found (?:him|her|them)(?! dead| gone)|viu el[ea]s?|" +
             @"ajuda a (?:achar|encontrar|procurar)";
         const string SearchingPet = SearchingPerson +
-            @"|have you seen|look\w* for|(?:cant|couldnt|to|me|us) find (?:him|her|it|them|my)|ran away|escaped|posters?|any tips|when we moved|(?:ach|encontr|procur)\w+ (?:el[ea]s?|" +
+            @"|have you seen|look\w* for|(?:cant|couldnt|to|me|us) find (?:him|her|it|them|my)|ran away|escaped|posters?|(?:on|for) finding|(?:ach|encontr|procur)\w+ (?:el[ea]s?|" +
             @"por)|procurando|fugiu|escapou|sumiu|viu (?:meu|minha)";
         static Regex LossOf(string who, string searching) =>
             new Regex(Mourning.Replace("{who}", who).Replace("{searching}", searching).Replace("{notLost}", NotLost), Options);
-        // The player lost someone to suicide. Only family, friends or "he" and "she", and never in a story.
+        // The player lost someone to suicide. Words like "movie" only rule out "he" and "she": for family and friends, when in doubt, help.
         const string Fiction =
             @"story|movie|film|game|book|show|series|episode|anime|season|boss|villain|character|filme|jogo|livro|serie|episodio|novela|temporada|vilao|vila|personagem|historia";
         static readonly Regex LostToSuicide = new Regex(
-            @"^(?!.*\b(?:" + Fiction + @")\b)(?:.*\b(?:my|our|meus?|minhas?|noss[oa]s?) (?:\w+ ){0,3}?" + People + @"|(?:yesterday |today |ontem |hoje )?(?:he|she|ele|ela)) (?:\w+ ){0,3}?" +
+            @"^(?:.*\b(?:my|our|meus?|minhas?|noss[oa]s?) (?:\w+ ){0,3}?" + People + @"|(?!.*\b(?:" + Fiction + @")\b)(?:yesterday |today |ontem |hoje )?(?:he|she|ele|ela)) (?:\w+ ){0,3}?" +
             @"(?:(?:killed|hanged|hung|shot) (?:himself|herself|themselves)|(?:ended|took|taken) (?:his|her|their) own life|se matou|se mataram|se enforcou|se suicidou|tirou a propria vida)\b(?! (?:in the foot|laughing|trying|de|pra|para)\b)", Options);
         static readonly Regex PersonDied = LossOf(People, SearchingPerson), PetDied = LossOf(Animals, SearchingPet);
 

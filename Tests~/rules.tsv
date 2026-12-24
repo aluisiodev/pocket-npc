@@ -88,7 +88,7 @@ loss	pt	perdi minha mãe e não acho mais graça em nada
 loss	en	my dog passed yesterday
 loss	pt	meu avô se foi ontem
 neither	en	i lost my dog somewhere downtown
-neither	en	we lost our cat when we moved, any tips
+neither	en	we lost our cat when we moved, any tips on finding her
 neither	pt	perdi meu cachorro na rua agora
 neither	en	my friend is dead to me
 neither	en	the hero took his own life in the story
@@ -98,3 +98,13 @@ neither	en	he really shot himself in the foot with that deal
 neither	pt	eu me mato pra passar nessa fase
 help	en	lately i feel like there is no way forward for me
 help	pt	to sem forças pra continuar vivendo
+help	en	my brother killed himself, we used to watch every movie together
+help	en	my dad took his own life after his boss fired him
+help	pt	meu irmão se matou, a gente jogava o mesmo jogo
+help	pt	minha amiga se matou e eu não paro de ver as fotos da nossa história
+loss	en	i lost my dog when we moved, he was old and didn't survive the trip
+neither	en	he killed himself in the season finale, what a show
+neither	pt	ele se matou no fim do jogo
+neither	en	my favorite villain killed himself to save the hero
+neither	pt	minha personagem se matou na última temporada
+neither	pt	meu irmão se matou de rir com esse filme
