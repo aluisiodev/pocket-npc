@@ -19,6 +19,7 @@ namespace UnityEngine
 
 namespace UnityEngine.Events
 {
+    public enum UnityEventCallState { Off, EditorAndRuntime, RuntimeOnly }
     public delegate void UnityAction<T>(T value);
 
     public class UnityEvent<T>
@@ -29,6 +30,7 @@ namespace UnityEngine.Events
         public void RemoveAllListeners() => listeners.Clear();
         public int GetPersistentEventCount() => 0; // what the Inspector connects
         public UnityEngine.Object GetPersistentTarget(int index) => null;
+        public UnityEventCallState GetPersistentListenerState(int index) => UnityEventCallState.RuntimeOnly;
         public string GetPersistentMethodName(int index) => "";
         public void Invoke(T value) { foreach (var listener in listeners) listener(value); }
     }

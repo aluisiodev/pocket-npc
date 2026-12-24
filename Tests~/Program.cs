@@ -11,7 +11,7 @@ using PocketNpc;
 using PocketNpc.Editor;
 using UnityEngine;
 
-// To put new topic names into the built-in model after replacing it: dotnet run -c Release -- names
+// To put new topic names into the built-in model and the sample after replacing them: dotnet run -c Release -- names
 string package = Directory.GetCurrentDirectory();
 while (!File.Exists(Path.Combine(package, "package.json"))) package = Path.GetDirectoryName(package) ?? throw new Exception("Run this inside the package folder.");
 UnityEditor.PackageManager.PackageInfo.Folder = package;
@@ -24,6 +24,8 @@ var builtInTopics = info.RootElement.GetProperty("intents").EnumerateArray().Sel
 if (args.Contains("names"))
 {
     File.WriteAllBytes(builtIn, WordReader.WithIntents(File.ReadAllBytes(builtIn), builtInTopics, info.RootElement.GetProperty("minScore").GetSingle()));
+    string hers = Path.Combine(sample, "Innkeeper model.bytes");
+    File.WriteAllBytes(hers, WordReader.WithIntents(File.ReadAllBytes(hers), ReadCharacter(Path.Combine(sample, "Innkeeper.asset")).intents));
     return 0;
 }
 

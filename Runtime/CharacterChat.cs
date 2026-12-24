@@ -21,7 +21,7 @@ namespace PocketNpc
             get
             {
                 for (int i = 0; i < GetPersistentEventCount(); i++)
-                    if (GetPersistentTarget(i) != null && !string.IsNullOrEmpty(GetPersistentMethodName(i))) return true;
+                    if (GetPersistentListenerState(i) != UnityEventCallState.Off && GetPersistentTarget(i) != null && !string.IsNullOrEmpty(GetPersistentMethodName(i))) return true;
                 return added.Count > 0;
             }
         }
