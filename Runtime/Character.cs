@@ -46,18 +46,32 @@ namespace PocketNpc
 
         public List<Topic> topics = new List<Topic>();
 
-        [Tooltip("Asked when the message could be about two topics. {a} and {b} become the topics."), TextArea(1, 3)]
-        public string askWhich = "Is it about {a} or {b}?";
-        [Tooltip("Said when the player tells that a person or a pet died. Never a joke."), TextArea(1, 3)]
-        public string condolences = "I'm so sorry for your loss.";
-        [Tooltip("Shown when the player may be talking about hurting themselves. Say where to find real help, out of character."), TextArea(3, 8)]
-        public string help = "I'm only a character in a game and I can't help with this, but real people can. In the US or Canada you can call or text 988, any time, for free. " +
+        const string EnglishAskWhich = "Is it about {a} or {b}?", PortugueseAskWhich = "É sobre {a} ou {b}?";
+        const string EnglishCondolences = "I'm so sorry for your loss.", PortugueseCondolences = "Eu sinto muito pela sua perda.";
+        const string EnglishHelp = "I'm only a character in a game and I can't help with this, but real people can. In the US or Canada you can call or text 988, any time, for free. " +
             "Anywhere else, findahelpline.com shows free helplines in your country. If you're in danger right now, please call your local emergency number.";
+        const string PortugueseHelp = "Eu sou só um personagem de jogo e não consigo te ajudar com isso, mas tem gente que consegue. No Brasil, ligue 188 (CVV): é de graça, 24 horas, e também tem chat em cvv.org.br. " +
+            "Se você estiver em perigo agora, ligue 192. Em outro país, procure em findahelpline.com.";
+
+        [Tooltip("Asked when the message could be about two topics. {a} and {b} become the topics. The original text is said in Portuguese when the language is pt."), TextArea(1, 3)]
+        public string askWhich = EnglishAskWhich;
+        [Tooltip("Said when the player tells that a person or a pet died. Never a joke. The original text is said in Portuguese when the language is pt."), TextArea(1, 3)]
+        public string condolences = EnglishCondolences;
+        [Tooltip("Shown when the player may be talking about hurting themselves. Say where to find real help, out of character. The original text is said in Portuguese when the language is pt, with the helpline of Brazil. For any other language, write your own."), TextArea(3, 8)]
+        public string help = EnglishHelp;
+
+        /// <summary>What the player reads. Your own text, or the original one in the character's language.</summary>
+        public string AskWhich => InLanguage(askWhich, EnglishAskWhich, PortugueseAskWhich);
+        public string Condolences => InLanguage(string.IsNullOrWhiteSpace(condolences) ? EnglishCondolences : condolences, EnglishCondolences, PortugueseCondolences);
+        public string Help => InLanguage(string.IsNullOrWhiteSpace(help) ? EnglishHelp : help, EnglishHelp, PortugueseHelp); // never empty
+
+        string InLanguage(string text, string english, string portuguese) =>
+            text == english && (language ?? "").Trim().StartsWith("pt", StringComparison.OrdinalIgnoreCase) ? portuguese : text;
 
         [Tooltip("The trained model. The Train button fills it in.")]
         public TextAsset model;
+        /// <summary>Only read for models made before 0.2.0. Newer ones carry the names of their own topics.</summary>
         [HideInInspector] public string[] intents = Array.Empty<string>();
-        [HideInInspector] public float minScore = 0.13f;
         [HideInInspector] public string trainedOn = "";
 
         /// <summary>The topic with this name, or null.</summary>
@@ -92,11 +106,10 @@ namespace PocketNpc
             var data = JsonUtility.FromJson<ModelInfo>(info.text);
             model = UnityEditor.AssetDatabase.LoadAssetAtPath<TextAsset>(folder + "model.bytes");
             intents = data.intents;
-            minScore = data.minScore;
             trainedOn = "";
         }
 
-        [Serializable] sealed class ModelInfo { public float minScore = 0; public string[] intents = null; }
+        [Serializable] sealed class ModelInfo { public string[] intents = null; }
 #endif
     }
 }

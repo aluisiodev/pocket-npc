@@ -58,7 +58,7 @@ namespace PocketNpc
             message = message ?? "";
             string plain = Rules.Plain(message);
             if (Rules.InCrisis(plain)) return Help(1);
-            if (Rules.SomeoneDied(plain)) return Say(new Line { text = character.condolences }, "Sadness", 1);
+            if (Rules.SomeoneDied(plain)) return Say(new Line { text = character.Condolences }, "Sadness", 1);
 
             string smiley = Rules.Smiley(message);
             string shortAnswer = smiley == "Agree" ? "Yes" : smiley == "Refuse" ? "No" : Rules.ShortAnswer(plain);
@@ -67,7 +67,7 @@ namespace PocketNpc
             if (WordReader.Clean(message).Length == 0) return plain.Length == 0 ? NotUnderstood(message, 0) : AnswerAbout("Reaction", message, 1); // only laughter
 
             var chances = reader.Chances(character.NameAsLume(message));
-            int crisis = Array.IndexOf(character.intents, "Crisis"), same = Array.IndexOf(character.intents, lastTopic);
+            int crisis = Array.IndexOf(reader.intents, "Crisis"), same = Array.IndexOf(reader.intents, lastTopic);
             double danger = crisis < 0 ? 0 : chances[crisis];
             if (same >= 0 && Array.IndexOf(QuickTopics, lastTopic) < 0) chances[same] = Math.Min(1, chances[same] * StaysOnTopic);
             int best = 0;
@@ -76,9 +76,9 @@ namespace PocketNpc
 
             if (Rules.PointsBack(plain) && StillAboutLast(message, (float)chances[best]) is Reply back) return back;
 
-            string topic = character.intents[best];
+            string topic = reader.intents[best];
             float chance = (float)chances[best];
-            if (topic == Character.Unknown || chance < character.minScore) return StillAboutLast(message, chance) ?? AskWhich(chances, best) ?? NotUnderstood(message, chance);
+            if (topic == Character.Unknown || chance < reader.minScore) return StillAboutLast(message, chance) ?? AskWhich(chances, best) ?? NotUnderstood(message, chance);
             if (plain.Split(' ').Length <= 5 && FollowUp(topic == "Agree" ? "Yes" : topic == "Refuse" ? "No" : null) is Line follow) return Say(follow, lastTopic, chance);
             return AnswerAbout(topic, message, chance);
         }
@@ -116,11 +116,11 @@ namespace PocketNpc
         /// <summary>"Is it about the weather or the dragon?", when the best guess is one of the character's topics.</summary>
         Reply? AskWhich(double[] chances, int best)
         {
-            if (askedWhich || string.IsNullOrEmpty(character.askWhich) || chances[best] <= AskWhichTopic) return null;
-            var two = Enumerable.Range(0, chances.Length).OrderByDescending(i => chances[i]).Select(i => character.Find(character.intents[i]))
+            if (askedWhich || string.IsNullOrEmpty(character.AskWhich) || chances[best] <= AskWhichTopic) return null;
+            var two = Enumerable.Range(0, chances.Length).OrderByDescending(i => chances[i]).Select(i => character.Find(reader.intents[i]))
                 .Where(t => t != null && !string.IsNullOrEmpty(t.about)).Take(2).ToList();
-            if (two.Count < 2 || two[0].intent != character.intents[best]) return null;
-            var reply = Say(new Line { text = character.askWhich.Replace("{a}", two[0].about).Replace("{b}", two[1].about) }, Character.Unknown, (float)chances[best]);
+            if (two.Count < 2 || two[0].intent != reader.intents[best]) return null;
+            var reply = Say(new Line { text = character.AskWhich.Replace("{a}", two[0].about).Replace("{b}", two[1].about) }, Character.Unknown, (float)chances[best]);
             reply.understood = false;
             askedWhich = true;
             return reply;
@@ -130,7 +130,7 @@ namespace PocketNpc
         {
             last = null;
             lastTopic = null;
-            return new Reply { text = character.help, mood = "", topic = "Crisis", chance = chance, needsHelp = true, understood = true };
+            return new Reply { text = character.Help, mood = "", topic = "Crisis", chance = chance, needsHelp = true, understood = true };
         }
 
         Reply Say(Line line, string topic, float chance)

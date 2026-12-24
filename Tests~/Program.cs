@@ -11,11 +11,23 @@ using PocketNpc;
 using PocketNpc.Editor;
 using UnityEngine;
 
+// To put new topic names into the built-in model and the sample after replacing them: dotnet run -c Release -- names
 string package = Directory.GetCurrentDirectory();
 while (!File.Exists(Path.Combine(package, "package.json"))) package = Path.GetDirectoryName(package) ?? throw new Exception("Run this inside the package folder.");
 UnityEditor.PackageManager.PackageInfo.Folder = package;
 string tests = Path.Combine(package, "Tests~"), sample = Path.Combine(package, "Samples~", "Innkeeper");
 var failures = new List<string>();
+
+string builtIn = Path.Combine(package, "Runtime", "Model", "model.bytes");
+using var info = JsonDocument.Parse(File.ReadAllText(Path.Combine(package, "Runtime", "Model", "intents.json")));
+var builtInTopics = info.RootElement.GetProperty("intents").EnumerateArray().Select(i => i.GetString()).ToArray();
+if (args.Contains("names"))
+{
+    File.WriteAllBytes(builtIn, WordReader.WithIntents(File.ReadAllBytes(builtIn), builtInTopics, info.RootElement.GetProperty("minScore").GetSingle()));
+    string hers = Path.Combine(sample, "Innkeeper model.bytes");
+    File.WriteAllBytes(hers, WordReader.WithIntents(File.ReadAllBytes(hers), ReadCharacter(Path.Combine(sample, "Innkeeper.asset")).intents));
+    return 0;
+}
 
 var mira = ReadCharacter(Path.Combine(sample, "Innkeeper.asset"));
 mira.model = new TextAsset { bytes = File.ReadAllBytes(Path.Combine(sample, "Innkeeper model.bytes")) };
@@ -37,6 +49,50 @@ foreach (string line in expected)
 }
 if (args.Contains("write")) { File.WriteAllText(Path.Combine(tests, "talk.txt"), string.Join("\n", written) + "\n"); return 0; }
 Console.WriteLine($"Conversation: {written.Count(l => l != "---")} messages, {failures.Count} wrong");
+
+void Check(bool right, string what) { if (!right) failures.Add(what); }
+
+// Messages that need care. Each line of rules.tsv: help, loss or neither | language | message.
+int cases = 0;
+foreach (var parts in File.ReadLines(Path.Combine(tests, "rules.tsv")).Skip(1).Where(l => l.Length > 0).Select(l => l.Split('\t')))
+{
+    string plain = Rules.Plain(parts[2]), got = Rules.InCrisis(plain) ? "help" : Rules.SomeoneDied(plain) ? "loss" : "neither";
+    Check(got == parts[0], $"rules: expected {parts[0]}, got {got}: {parts[2]}");
+    cases++;
+}
+Console.WriteLine($"Help and loss: {cases} messages");
+
+// Help must always reach the screen, in the right language.
+var chat = new CharacterChat { Character = mira };
+var shown = new List<string>();
+UnityEngine.Events.UnityAction<string> show = shown.Add, showHelp = t => shown.Add("help: " + t);
+chat.onReply.AddListener(show);
+chat.Send("i want to die");
+Check(shown.Count == 1 && shown[0] == mira.Help, "help is not shown when only On Reply is connected");
+chat.onNeedsHelp.AddListener(showHelp);
+chat.Send("i want to die");
+Check(shown.Count == 2 && shown[1] == "help: " + mira.Help, "help does not go to On Needs Help, once");
+chat.onNeedsHelp.RemoveListener(showHelp);
+chat.Send("i want to die");
+Check(shown.Count == 3 && shown[2] == mira.Help, "help is not shown after On Needs Help is disconnected");
+var other = new Character();
+Check(other.Help.Contains("988"), "the English help changed");
+foreach (string language in new[] { "pt", "pt-BR", "PT" })
+{
+    other.language = language;
+    Check(other.Help.Contains("188") && other.Condolences.StartsWith("Eu") && other.AskWhich.StartsWith("É"), $"the {language} texts are not in Portuguese");
+}
+other.help = "";
+Check(other.Help.Contains("188"), "help can be empty");
+other.help = "Mine";
+Check(other.Help == "Mine", "your own help is not used");
+
+// A character made with an older version keeps its old list of topics. The model must not care.
+var built = new WordReader(File.ReadAllBytes(builtIn));
+Check(built.intents.SequenceEqual(builtInTopics), "the built-in model and intents.json have different topics: run with names");
+var older = new Character { model = new TextAsset { bytes = File.ReadAllBytes(builtIn) }, intents = builtInTopics.Reverse().Skip(3).ToArray() };
+older.topics.Add(new Topic { intent = "Greeting", lines = { new Line { text = "Hi." } } });
+Check(new Conversation(older).Answer("hello there").text == "Hi.", "a new list of topics breaks older characters");
 
 // Phrases she was never taught, one per line: topic, phrase.
 var unseen = PhraseBook.Read(Path.Combine(tests, "unseen.tsv")).ToList();
@@ -86,7 +142,6 @@ static Character ReadCharacter(string path)
             case "condolences": character.condolences = value; break;
             case "help": character.help = value; break;
             case "trainedOn": character.trainedOn = value; break;
-            case "minScore": character.minScore = float.Parse(value, CultureInfo.InvariantCulture); break;
             case "- intent": character.topics.Add(new Topic { intent = value }); break;
             case "about": topic.about = value; break;
             case "phrases": topic.phrases = value; break;
