@@ -4,16 +4,7 @@
 
 Open-source AI for game characters, **already trained**. Your player types anything, and the character understands what it is about and answers with a line **you** wrote.
 
-```
-> got any rooms left?
-Mira: One room left, over the kitchen. Four coins, and it smells of bread. Do you want it?
-> yes
-Mira: It's yours. Second door. Don't open the first one.
-> i heard theres a dragon up there
-Mira: Keep your voice down. Half this room lost a barn to it. Are you going up there?
-> how do i kill it
-Mira: Forty knights stopped here on the way up. I still have their coats.
-```
+![A player types to Mira, the innkeeper of the sample, and she answers](Documentation~/talk.gif)
 
 - **It already recognizes 100 topics.** Your character answers the ones you write lines for. Hello, jokes, insults, "are you alive?", food, the weather... in English and Brazilian Portuguese, the way people really type: slang, typos and swear words included.
 - **You teach it yours.** Add a topic, write about 30 phrases and press Train. It takes seconds, inside Unity.
