@@ -56,11 +56,17 @@ void Check(bool right, string what) { if (!right) failures.Add(what); }
 int cases = 0;
 foreach (var parts in File.ReadLines(Path.Combine(tests, "rules.tsv")).Skip(1).Where(l => l.Length > 0).Select(l => l.Split('\t')))
 {
-    string plain = Rules.Plain(parts[2]), got = Rules.InCrisis(plain) ? "help" : Rules.SomeoneDied(plain) ? "loss" : "neither";
+    string got = Care(parts[2]);
     Check(got == parts[0], $"rules: expected {parts[0]}, got {got}: {parts[2]}");
     cases++;
 }
-Console.WriteLine($"Help and loss: {cases} messages");
+// Written after the rules, and never used to change them. When you do use one, move it to rules.tsv.
+var fresh = File.ReadLines(Path.Combine(tests, "rules-unseen.tsv")).Skip(1).Where(l => l.Length > 0).Select(l => l.Split('\t')).ToList();
+int rightCare = fresh.Count(p => Care(p[2]) == p[0]), losses = fresh.Count(p => p[0] == "loss"), lossesSeen = fresh.Count(p => p[0] == "loss" && Care(p[2]) == "loss");
+Console.WriteLine($"Help and loss: {cases} messages, and {rightCare} of {fresh.Count} unseen ones right by the rules alone ({lossesSeen} of {losses} losses)");
+Check(rightCare >= 50 && lossesSeen >= 18, "the rules for help and loss got worse on unseen messages");
+var bereaved = new Conversation(mira, reader).Answer("my brother killed himself");
+Check(bereaved.needsHelp && bereaved.text == mira.Condolences + " " + mira.Help, "losing someone to suicide needs condolences and help");
 
 // Help must always reach the screen, in the right language.
 var chat = new CharacterChat { Character = mira };
@@ -109,6 +115,12 @@ if (PhraseBook.Fingerprint(mira) != mira.trainedOn) failures.Add("The sample was
 foreach (string failure in failures) Console.WriteLine("FAILED " + failure);
 Console.WriteLine($"{System.Runtime.InteropServices.RuntimeInformation.OSDescription}, {System.Runtime.InteropServices.RuntimeInformation.ProcessArchitecture}: {(failures.Count == 0 ? "all good" : "failed")}");
 return failures.Count == 0 ? 0 : 1;
+
+static string Care(string message)
+{
+    string plain = Rules.Plain(message);
+    return Rules.InCrisis(plain) || Rules.SomeoneDiedBySuicide(plain) ? "help" : Rules.SomeoneDied(plain) ? "loss" : "neither";
+}
 
 int Right(byte[] bytes, string[] names)
 {

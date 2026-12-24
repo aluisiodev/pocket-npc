@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.1
+
+- Fixes a mistake of 0.2.0: "I lost my mom last spring, we used to walk in the park" gets condolences again. Only the words right after the person now decide, and searching for someone only counts for pets.
+- "The villain killed himself at the end of the movie" and "he shot himself in the foot" no longer show the help message.
+- Losing someone to suicide gets condolences and the help message, together.
+- `Tests~/rules-unseen.tsv`: messages written after the rules, to show how they do on something new.
+
 ## 0.2.0
 
 - The help message always reaches the screen: when nothing is connected to On Needs Help, it goes to On Reply.
