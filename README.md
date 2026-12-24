@@ -89,7 +89,7 @@ No real player is in these tests. All the phrases and messages were written for 
 
 ## When a player is not well
 
-If a message sounds like the player may hurt themselves, the character stops acting and `needsHelp` is true. The text tells where to find real help. Show it plainly, and never remove it. This is not a medical tool and it will miss some messages: in our own test, 12% in English and 22% in Portuguese. The original text is in English, or in Portuguese for characters whose language is `pt`. Check it for every country where your game is sold, and write your own for other languages. If a player says someone died, the character uses its condolences instead of a joke.
+If a message sounds like the player may hurt themselves, the character stops acting and `needsHelp` is true. The text tells where to find real help. Show it plainly, and never remove it. This is not a medical tool and it will miss some messages: in our own test, 12% in English and 22% in Portuguese. The original text is in English, or in Portuguese for characters whose language is `pt`. Check it for every country where your game is sold, and write your own for other languages. If a player says someone died, the character uses its condolences instead of a joke. It knows the common ways of saying it, and often misses indirect ones, such as "I'm a widow now".
 
 ## Good to know
 

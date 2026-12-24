@@ -1,5 +1,11 @@
 # Changelog
 
+## Not released yet
+
+- 65 test messages were also in the phrases, or almost: they left `Tests~/data`, and the test now checks for it. The numbers stay about the same.
+- The README says that indirect ways of talking about a death are often missed.
+- About 0.3.0: the README used to cite 1,780 real messages. They belong to other people and cannot be published, so nobody could repeat that number, and it left.
+
 ## 0.3.0
 
 - More ways of saying that someone died: "my grandma passed on Sunday", "we had a miscarriage", "minha irmã partiu ontem", "não resistiu", "virou estrelinha". Each one comes with messages that only look like it, such as "my brother passed his exam on Sunday" and "partiu praia".

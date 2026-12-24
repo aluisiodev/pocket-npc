@@ -124,6 +124,12 @@ mira.sureEnough = .99f;
 Check(!new Conversation(mira, reader).Answer("got any rooms left?").understood, "sureEnough does nothing");
 mira.sureEnough = 0;
 
+// Messages used to measure must not be in the phrases.
+string Bare(string text) => WordReader.Clean(text).Trim('.', '!', '?', ' ');
+var known = new HashSet<string>(PhraseBook.FromPackage().Select(p => Bare(p.text)));
+foreach (string file in new[] { "players", "slang" })
+    foreach (var p in PhraseBook.Read(Path.Combine(tests, "data", file + ".tsv")).Where(p => known.Contains(Bare(p.text)))) failures.Add($"data/{file}.tsv has a message that is also in the phrases: {p.text}");
+
 // Phrases she was never taught, one per line: topic, phrase.
 var unseen = PhraseBook.Read(Path.Combine(tests, "unseen.tsv")).ToList();
 var yours = PhraseBook.Of(mira);

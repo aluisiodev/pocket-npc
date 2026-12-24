@@ -1,20 +1,15 @@
 intents	language	text
 Compliment/Reaction	en	this is so fire
 Compliment/Reaction	en	you slapped with that one
-Reaction/Kidding	en	im dead lmao
-Reaction/Kidding	en	crying rn lol
 Sadness	en	my grandpa is dead
 Worry/Sadness/Sleep	en	im so cooked for this exam
-Worry/Sadness/Sleep	en	im losing it
 Love/Sadness	en	i have a crush on you
-Wait	en	brb
 Compliment/Reaction	en	that slaps
 Compliment/Reaction	en	you ate and left no crumbs fr
 Compliment/Reaction	en	ur so real for that
 Compliment/Reaction	en	this is straight gas
 Compliment/Reaction	en	you're the real mvp
 Compliment/Reaction	en	thats lit
-Compliment/Reaction	en	you're a legend
 Compliment/Reaction	en	that was smooth
 Compliment/Reaction	en	this bangs
 Compliment/Reaction	en	you're sharp
@@ -23,19 +18,13 @@ Medicine/Worry/Sadness/AboutMe	en	i have the flu
 Medicine/Worry/Sadness/AboutMe	en	been coughing all week
 Medicine/Worry/Sadness/AboutMe	en	i think i caught something
 Medicine/Worry/Sadness/AboutMe	en	my stomach is killing me
-Reaction/Kidding	en	lmaooo im done
-Reaction/Kidding	en	i cant breathe hahaha
 Reaction/Kidding	en	this killed me
-Reaction/Kidding	en	im on the floor
-Reaction/Kidding	en	howling
 Reaction/Kidding	en	stop it you're killing me
 Reaction/Kidding	en	i choked on my water lol
 Sadness	en	my cat passed away
 Sadness	en	i buried my uncle today
 Sadness	en	nobody came to my party
 Agree/Understood/Reaction	en	true dat
-Agree/Understood/Reaction	en	can't argue with that
-Agree/Understood/Reaction	en	gotcha
 Unknown	en	the match box was empty
 Unknown	en	i painted the fence green
 Unknown	en	the steak was dead cow i guess
@@ -53,19 +42,15 @@ Unknown	en	they shade the plants in summer
 Unknown	en	the bomb squad came downtown
 Unknown	en	i dipped the brush in paint
 Doubt	en	cap city
-Doubt	en	no way thats true
 Doubt	en	smells like bs
 Doubt	en	im not buying it
 Doubt	en	suspicious
 Insult	en	youre so dumb
 Insult	en	what a dud
-Insult	en	you're a downgrade
 Insult	en	clown behavior
 Insult	en	you're broken, just broken
-Insult	en	ur boring
 Insult	en	worst chatbot ever
 PlayerAngry/Complaint	en	i wanna punch a wall
-PlayerAngry/Complaint	en	im sick of this
 PlayerAngry/Complaint	en	i'm so over it
 PlayerAngry/Complaint	en	they got on my last nerve
 Worry/Sadness/Sleep	en	im toast if i fail
@@ -74,7 +59,6 @@ Worry/Sadness/Sleep	en	im spiraling
 Worry/Sadness/Sleep	en	i'm hanging by a thread
 Hunger	en	im craving tacos
 Hunger	en	i smashed a whole pizza
-Hunger	en	whats for dinner
 Hunger	en	i had cereal for lunch
 Love/Sadness	en	my girlfriend is mad at me
 Love/Sadness	en	i like a guy at work
@@ -90,27 +74,18 @@ Technical/WorkHelp/Virus/Complaint/Network	en	my keyboard is sticky
 Technical/WorkHelp/Virus/Complaint/Network	en	the internet is down
 Technical/WorkHelp/Virus/Complaint/Network	en	excel ate my file
 Technical/WorkHelp/Virus/Complaint/Network	en	my code wont compile
-Sleep	en	im running on fumes
-Sleep	en	i'm beat
 Sleep	en	bedtime for me
 Sleep	en	i barely slept
 Sleep	en	cant keep my eyes open
 Goodbye/Sleep	en	im gonna dip
-Goodbye/Sleep	en	ttyl
 Goodbye/Sleep	en	gotta run
 Goodbye/Sleep	en	smell ya later
 Goodbye/Sleep	en	im heading home
-Greeting/WhenAlone/Feelings	en	yooo
-Greeting/WhenAlone/Feelings	en	what's up doc
 Greeting/WhenAlone/Feelings	en	morning sunshine
 Feelings/WhenAlone/Greeting	en	u ok?
 Wait	en	2 secs
 DontCare	en	don't care didn't ask
 Kidding	en	im kidding relax
-Kidding	en	lol jk
-Swear	en	for fuck's sake
-Swear	en	fuck my life
-Swear	en	shit
 Insult/Swear/LeaveAlone	en	eat shit
 Insult/Swear/LeaveAlone	en	kiss my ass
 LeaveAlone	en	not in the mood
@@ -128,7 +103,6 @@ VideoGame/Sports	en	we lost the finals
 GoodNews	en	i passed
 GoodNews	en	finally paid off my car
 GoodNews	en	we're having a baby
-Compliment/Reaction	en	that's fuego
 Compliment/Reaction	en	you're a beast
 Compliment/Reaction	en	ok you did your thing
 Compliment/Reaction	en	that joke was cold
@@ -143,7 +117,6 @@ Medicine/Worry/Sadness/AboutMe	en	i feel dizzy
 Reaction/Kidding	en	im crying hahaha that was good
 Reaction/Kidding	en	i just snorted
 Reaction/Kidding	en	dude im rolling on the floor
-Reaction/Kidding	en	hahaha stopppp
 Reaction/Kidding	en	you ended me with that one
 Sadness	en	my grandmother is gone, she died on monday
 Sadness	en	our old cat is dead
@@ -181,12 +154,10 @@ Doubt	en	thats a load of crap
 Doubt	en	source? trust me bro
 Insult	en	what a trash can
 Insult	en	you're so slow
-Insult	en	youre the worst
 Insult	en	you're a dumb box
 Insult	en	nobody asked for you
 PlayerAngry/Complaint	en	im raging
 PlayerAngry/Complaint	en	i swear im gonna snap at someone
-PlayerAngry/Complaint	en	i'm livid
 PlayerAngry/Complaint	en	he pissed me off so bad
 PlayerAngry/Complaint	en	i've had it with this place
 Worry/Sadness/Sleep	en	im cooked for the finals
@@ -233,10 +204,8 @@ Wait	en	let me grab a drink
 Wait	en	give me five
 DontCare	en	who gives a crap
 DontCare	en	idc tbh
-DontCare	en	boring
 Kidding	en	im pulling your leg
 Kidding	en	its just a joke dude
-Kidding	en	haha got u
 Kidding	en	not serious lol
 Swear	en	shit man
 Swear	en	goddammit
@@ -273,10 +242,8 @@ Unknown/Hunger	en	the goat ate the grass
 Unknown/Weather	en	my flight got cancelled, what a mess
 Swear/Reaction	en	holy shit dude
 Hunger	en	im hungry as fuck rn
-Compliment	en	slayyy
 Gossip	en	ok so i got tea
 Greeting	en	yo whats good fam
-Reaction	en	omggg
 PlayerAngry/Boss	en	my boss pissed me the fuck off
 WorkHelp	en	this shit code wont run
 Doubt/Kidding	en	you gotta be fucking kidding
@@ -346,7 +313,6 @@ Reaction/Hunger	pt	senhor, que vento
 Reaction/Hunger	pt	ai meu senhor amado
 Reaction/Hunger	pt	senhor que loucura
 Reaction/Hunger	pt	senhor, lá vem ele de novo
-Reaction/Hunger	pt	senhorrrr me segura
 Reaction/Hunger	pt	mds senhor que fome
 Unknown/WorkHelp	pt	o senhor cortou o cabelo
 Unknown/WorkHelp	pt	a senhora vende queijo?
@@ -385,10 +351,7 @@ Faith	pt	o senhor vai voltar
 Reaction/Scared	pt	mds senhor q susto
 Reaction/Scared	pt	senhor que coisa feia
 Reaction/Scared	pt	ai senhor mds
-Reaction/Scared	pt	senhor kkkkk
-Reaction/Scared	pt	mds senhor kkkk
 Reaction/Scared	pt	jesus que isso
-Reaction/Scared	pt	senhor amado kkk
 Reaction/Scared	pt	pqp senhor q isso
 Reaction/Scared	pt	senhor olha o tamanho
 Reaction/Scared	pt	mds jesus
@@ -397,9 +360,7 @@ Reaction/Scared	pt	senhor do céu que barulho
 Faith/BigQuestions	pt	o senhor é bom o tempo todo
 Faith/BigQuestions	pt	eu creio em deus
 Faith/BigQuestions	pt	vou na missa domingo
-Faith/BigQuestions	pt	vc acredita em deus
 Faith/BigQuestions	pt	o senhor é minha rocha
-Faith/BigQuestions	pt	vc reza?
 Faith/BigQuestions	pt	que deus te abençoe
 Unknown	pt	o senhor fez o relatório ontem
 Boss/Unknown	pt	o senhor meu chefe reclamou de novo
@@ -424,7 +385,6 @@ Hunger	pt	krl q fome da porra to sentindo
 Compliment	pt	divônica vc hein
 Gossip/Reaction/Compliment	pt	bafo isso aí
 Greeting	pt	eae parça suave
-Reaction	pt	senhorrrr
 Compliment	pt	vc é mto divo
 Swear/Reaction	pt	puta merda viu
 Sleep	pt	pqp q sono
