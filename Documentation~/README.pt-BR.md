@@ -86,7 +86,7 @@ Nenhum jogador real está nesses testes. Todas as frases foram escritas para est
 
 Se a mensagem parece de alguém que pode se machucar, o personagem para de atuar e `needsHelp` fica verdadeiro. O texto diz onde encontrar ajuda de verdade. Mostre com clareza e nunca remova. Em português, ele indica o 188 (CVV) e o 192.
 
-Isto não é uma ferramenta médica e vai deixar passar algumas mensagens: no nosso teste, 12% em inglês e 22% em português. Se o jogador conta que alguém morreu, o personagem usa as condolências em vez de uma piada.
+Isto não é uma ferramenta médica e vai deixar passar algumas mensagens: no nosso teste, 12% em inglês e 22% em português. Se o jogador conta que alguém morreu, o personagem usa as condolências em vez de uma piada. Ele conhece as formas comuns de dizer isso, e muitas vezes não percebe as indiretas, como "fiquei viúva".
 
 ## Licença
 

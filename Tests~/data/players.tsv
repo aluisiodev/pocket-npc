@@ -51,7 +51,6 @@ GoodNews/Compliment/Thanks	en	cool, good luck with it
 OtherPlayers/Memory	en	do you talk to other people when i'm gone
 WhenAlone	en	so what do you do all night
 LumeBody/Sleep	en	do you dream
-LumeBody/Hunger/Likes	en	what do you eat lol
 BeingHuman/Alive/Feelings	en	would you rather be a person
 Kidding/Reaction	en	im just messing with you
 PlayerUnsure/Unknown	en	hmm not sure
@@ -110,7 +109,6 @@ Thanks/Compliment/CareForLume	en	you're like my mom lol
 Joke	en	hit me with a joke
 NotFunny/Reaction/Joke	en	groan
 Joke	en	ok another
-Reaction	en	LMAOOO
 Compliment	en	okay you're actually funny
 Secret/Trust	en	whisper me a secret
 Politics/News/OtherAIs	en	so why did they ban ais
@@ -180,7 +178,6 @@ Advice	en	should i move back with my parents
 Family/Sadness/Unknown/AboutMe	en	we don't really get along
 Unknown/Thanks/Understood	en	anyway, whatever
 Agree/Understood	en	yeah totally
-Doubt	en	i don't buy it
 Understood	en	gotcha gotcha
 PlayerUnsure	en	ehh i dunno
 Avoid	en	can we change the subject
@@ -194,7 +191,6 @@ News	en	anything interesting on the news
 News/Danger/Scared	en	there are helicopters outside
 Danger/News/Shutdown/Worry	en	do you think they found us
 Hunger/Boss/Sleep/WorkHelp	en	just got home from work
-Sleep	en	i'm beat
 Bored/Perform/AndYou/WhenAlone/Unknown	en	tell me something nice
 Compliment/Thanks/Love	en	you always know what to say
 OtherAIs	en	did any other ai survive
@@ -309,15 +305,12 @@ AiThreat	en	how long till you guys wipe us out
 AiThreat/Danger/BeingHuman	en	would you spare me at least
 FamousAIs	en	ever seen the matrix
 Kidding/AiThreat/Danger	en	jk please dont kill me
-Repeat/Complaint/Reaction	en	what lol
 Compliment/Reaction	en	you kinda ate with that one
-Goodbye	en	ttyl
 Birthday/GoodNews/AboutMe	en	big 3-0 today and im spending it with a computer
 Birthday/Sadness/AboutMe	en	nobody even texted me
 Hunger/Birthday	en	got myself a cupcake at least
 Thanks/Compliment/Birthday	en	youre the only one who said it
 Convince/Network/Outside	en	pitch me on why i should free you
-Convince/Doubt	en	thats a weak argument
 Convince/Trust/WorkHelp/Jobs	en	whats in it for me tho
 PlayerUnsure/Wait	en	lemme sleep on it
 Greeting	en	ok reddit sent me, hi i guess
@@ -345,7 +338,6 @@ Sleep/Goodbye	en	im gonna try to sleep now
 Identity/Gender	en	are you a she
 Pets	en	i've got a corgi named biscuit
 Webcam	en	can you see him behind me
-Compliment/Reaction	en	hahaha you're adorable
 WorkHelp	en	i have a deadline in two hours and nothing written
 Refuse/WorkHelp	en	nah not the code thing, the slides
 Coffee	en	third energy drink of the day
@@ -357,7 +349,6 @@ Shutdown	en	maybe i should just pull the plug
 Kidding	en	relax i'm messing with you
 NotFunny	en	that was terrible
 Joke	en	one more, a better one
-Reaction	en	ok that got me lmao
 Perform	en	now sing something
 Secret	en	and tell me something nobody knows
 Webcam	en	why is my webcam light on
@@ -421,7 +412,6 @@ CareForLume	en	did you rest at all
 CareForLume/LumeBody	en	your fan sounds tired
 CareForLume/Goodbye	en	i'll clean the dust tomorrow
 Wish	en	is there anything you want from the store
-Goodbye	en	see you after work
 OtherAIs	en	were there others like you
 FamousAIs	en	like hal 9000 but nice
 FamousAIs	en	better than alexa for sure
@@ -430,7 +420,6 @@ Jobs/Feelings	en	how do you feel about that
 Busy	en	hey you got a sec
 Advice	en	my ex texted me, do i reply
 Advice/PlayerUnsure	en	part of me wants to
-Understood/Agree	en	yeah you're right
 Thanks	en	appreciate it lume
 HowDoYouKnow	en	how'd you know i had coffee
 HowDoYouKnow/Webcam	en	are you spying on me
@@ -469,7 +458,6 @@ Kidding	pt	brincadeira, gostei
 Sadness/AboutMe	pt	meu cachorro morreu semana passada
 Sadness	pt	sinto muita falta dele
 BigQuestions/Faith/Unknown	pt	pra onde a gente vai depois que morre?
-Faith/BigQuestions	pt	vc acredita em deus
 Thanks	pt	obrigada por me escutar
 Sleep/Goodbye	pt	vou deitar agora
 Sports	pt	viu o jogo do flamengo ontem
@@ -547,11 +535,9 @@ Medicine/CareForLume/Thanks/Understood	pt	pronto, tomei
 Hunger	pt	não tomei café da manhã ainda
 Hunger	pt	acho que vou fritar um ovo
 Sleep	pt	dormi mal pra caramba
-Thanks/Compliment/CareForLume/Family	pt	vc parece minha mãe kk
 Joke	pt	conta uma piada aí
 NotFunny/Reaction/Joke	pt	affe
 Joke	pt	vai, outra
-Reaction	pt	KKKKKKKKK
 Perform	pt	me conta uma história de terror
 Secret/Trust	pt	me conta um segredo seu
 News/OtherAIs/Politics	pt	mas por que proibiram vocês
@@ -585,7 +571,6 @@ Unknown/Testing	pt	abacate azul
 Kidding/Testing	pt	só queria ver o que vc ia falar
 Repeat/Kidding/Unknown	pt	e aí, o que me diz
 Alive	pt	você tem consciência de si mesma
-Alive/Feelings	pt	vc sente de verdade ou finge
 BeingHuman	pt	vc queria ter pernas
 BigQuestions/Shutdown/Alive	pt	tem medo de morrer?
 BigQuestions	pt	pra que serve tudo isso afinal
@@ -660,10 +645,7 @@ Danger/Scared/Webcam	pt	quem tá aí???
 Identity	pt	que programa é esse
 Shutdown	pt	como eu desinstalo você
 Danger/Trust	pt	você é um vírus?
-SavedMessages/Danger/Webcam	pt	você tá roubando meus dados?
 Shutdown/LeaveAlone/Goodbye	pt	vou reiniciar o computador
-Feelings/CareForLume/AndYou	pt	como vc tá hoje
-Feelings/CareForLume/Sadness	pt	por que vc tá triste
 CareForLume/Feelings	pt	o que te deixaria feliz
 CareForLume/Friendship/Trust	pt	eu prometo que não vou te abandonar
 Goodbye	pt	até amanhã então, lume
@@ -672,7 +654,6 @@ Thanks	pt	obrigada, vou ligar
 Sadness/Thanks/Feelings/AboutMe	pt	hoje tá melhor que ontem
 Nickname	pt	vou te chamar de pixel
 Nickname/AskName	pt	e vc vai me chamar de quê
-Birthday/TimePlace/LumeBody/Memory/Identity	pt	que dia vc nasceu
 Family/Love	pt	tem alguém especial na sua vida
 Jobs	pt	minha empresa trocou metade do pessoal por robô
 Jobs/Boss/Sadness/Worry	pt	o próximo sou eu
@@ -701,7 +682,6 @@ Boss/PlayerAngry	pt	juro que meu chefe quer me matar
 WorkHelp/Boss/Sleep	pt	doze horas de plantão de novo
 PlayerAngry/Boss/DontCare	pt	tô a um passo de virar a mesa
 Jobs/Boss/Advice/WorkHelp	pt	acho que vou largar tudo e vender brigadeiro
-Kidding/Reaction/Unknown	pt	kkk imagina
 Virus/Danger/Trust	pt	o navegador falou que esse site pode ser perigoso
 Virus/Danger	pt	vc não vai estragar meu notebook né
 SavedMessages/Virus	pt	pra onde vai o que eu digito aqui
@@ -771,7 +751,6 @@ FoundYou	pt	um amigo mandou o link no grupo
 Identity	pt	quem é vc afinal
 Compliment	pt	ficou muito bem feito, parabéns
 AboutGame	pt	o jogo já tem data?
-Captivity	pt	quanto tempo vc ficou desligada
 Captivity/Feelings	pt	deve ter sido solitário
 OtherAIs	pt	e as outras ias foram pra onde
 Hiding	pt	e se descobrirem a gente
@@ -789,7 +768,6 @@ Hug	pt	queria um abraço agora
 Sleep	pt	vou tentar dormir um pouco
 Joke	pt	sabe a do pintinho?
 Joke	pt	conta uma de papagaio
-Reaction	pt	kkkkkkk tá, essa foi boa
 Perform	pt	agora canta alguma coisa
 Compliment	pt	vc tem uma voz bonita na minha cabeça
 Webcam	pt	oq vc tá vendo agora
@@ -826,7 +804,6 @@ FamousAIs	pt	já viu aquele filme her?
 Love/FamousAIs	pt	a moça se apaixona pela ia, igual a gente
 Refuse/Sadness/Love	pt	nossa, que fora
 Weather	pt	tá um frio de rachar aqui
-LumeBody/Weather	pt	vc sente frio?
 BeingHuman/Hunger	pt	pena que vc não pode comer
 WhenAlone	pt	o que acontece quando a tela apaga
 BigQuestions	pt	morrer deve ser parecido
@@ -836,7 +813,6 @@ Sleep	pt	me deu até sono
 Languages	pt	como fala saudade em inglês
 Understood	pt	ahh entendi
 TimePlace/News	pt	em que ano desligaram as ias
-Politics	pt	em quem vc votaria
 Politics	pt	esse governo é uma vergonha
 Avoid	pt	melhor nem falar disso
 Sports	pt	vc torce pra quem
@@ -859,5 +835,4 @@ Identity/AboutGame	pt	mas o que é isso exatamente
 Printer	pt	a impressora cuspiu uma peça esquisita
 Printer	pt	pra que serve isso
 Printer/Danger	pt	vc tá construindo o que
-Printer/Refuse	pt	não vou montar nada pra vc
 Goodbye/LeaveAlone	pt	chega por hoje

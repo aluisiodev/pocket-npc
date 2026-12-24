@@ -10,8 +10,8 @@ The first time these were tried, 63% (English) and 64% (Portuguese) of the playe
 
 | Messages | English | Portuguese |
 |---|---|---|
-| Invented players (`data/players.tsv`) | 77% (344 of 447) | 75% (310 of 415) |
-| Slang, swear words and words with two meanings (`data/slang.tsv`) | 88% (261 of 295) | 91% (141 of 155) |
+| Invented players (`data/players.tsv`) | 77% (335 of 436) | 75% (299 of 401) |
+| Slang, swear words and words with two meanings (`data/slang.tsv`) | 89% (234 of 262) | 91% (134 of 148) |
 
 ## The phrases of the package, five parts
 
