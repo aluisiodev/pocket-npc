@@ -4,14 +4,9 @@
 
 IA de código aberto para personagens de jogo, **já treinada**. O jogador digita qualquer coisa, e o personagem entende o assunto e responde com uma fala que **você** escreveu.
 
-```
-> tem quarto livre?
-Mira: Sobrou um, em cima da cozinha. Quatro moedas, e cheira a pão. Você quer?
-> quero
-Mira: É seu. Segunda porta. Não abra a primeira.
-```
+![Um jogador escreve para a Mira, a dona da taverna do exemplo, e ela responde](talk.gif)
 
-O exemplo que vem no pacote está em inglês. As falas acima são uma tradução.
+O exemplo que vem no pacote está em inglês. O personagem também entende português, e as falas são as que você escrever.
 
 - **Já reconhece 100 assuntos.** O personagem responde aos que tiverem falas suas. Oi, piada, xingamento, "você está vivo?", comida, clima... em português do Brasil e em inglês, do jeito que as pessoas digitam: com gíria, erro e palavrão.
 - **Você ensina os seus.** Crie um assunto, escreva umas 30 frases e aperte Train. Leva segundos, dentro da Unity.
