@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.0
+
+- More ways of saying that someone died: "my grandma passed on Sunday", "we had a miscarriage", "minha irmã partiu ontem", "não resistiu", "virou estrelinha". Each one comes with messages that only look like it, such as "my brother passed his exam on Sunday" and "partiu praia".
+- The numbers of the README can be repeated: `dotnet run -c Release -- measure`. The messages are in `Tests~/data`, the result for each topic in `Tests~/measurements.md` and every confusion in `Tests~/confusions.tsv`.
+- A character called Will no longer reads "will you help me?" as its name.
+- A long message about something else no longer gets a line about the last topic.
+- **Sure Enough** and **Stays On Topic** in the character: how sure the model must be, and how much a message leans towards the last topic.
+- Changing the language, or a name used inside your phrases, asks you to train again. Characters that are not in English and have phrases of their own will ask for it once.
+- "How do I end my life insurance" does not show the help message.
+- A tutorial, a list of everything you can call, the README in Portuguese and a guide to contribute.
+
 ## 0.2.2
 
 - Fixes a mistake of 0.2.1: "my brother killed himself, we used to watch every movie together" gets condolences and the help message again. Words such as "movie" or "game" now only matter when the message says just "he" or "she".

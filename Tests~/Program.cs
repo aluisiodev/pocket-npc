@@ -11,6 +11,7 @@ using PocketNpc;
 using PocketNpc.Editor;
 using UnityEngine;
 
+// To measure how well it reads (measurements.md): dotnet run -c Release -- measure
 // To put new topic names into the built-in model and the sample after replacing them: dotnet run -c Release -- names
 string package = Directory.GetCurrentDirectory();
 while (!File.Exists(Path.Combine(package, "package.json"))) package = Path.GetDirectoryName(package) ?? throw new Exception("Run this inside the package folder.");
@@ -29,6 +30,7 @@ if (args.Contains("names"))
     return 0;
 }
 
+if (args.Contains("measure")) { Measure.Run(tests, File.ReadAllBytes(builtIn)); return 0; }
 var mira = ReadCharacter(Path.Combine(sample, "Innkeeper.asset"));
 mira.model = new TextAsset { bytes = File.ReadAllBytes(Path.Combine(sample, "Innkeeper model.bytes")) };
 
@@ -64,7 +66,7 @@ foreach (var parts in File.ReadLines(Path.Combine(tests, "rules.tsv")).Skip(1).W
 var fresh = File.ReadLines(Path.Combine(tests, "rules-unseen.tsv")).Skip(1).Where(l => l.Length > 0).Select(l => l.Split('\t')).ToList();
 int rightCare = fresh.Count(p => Care(p[2]) == p[0]), losses = fresh.Count(p => p[0] == "loss"), lossesSeen = fresh.Count(p => p[0] == "loss" && Care(p[2]) == "loss");
 Console.WriteLine($"Help and loss: {cases} messages, and {rightCare} of {fresh.Count} unseen ones right by the rules alone ({lossesSeen} of {losses} losses)");
-Check(rightCare >= 50 && lossesSeen >= 18, "the rules for help and loss got worse on unseen messages");
+Check(rightCare >= 89 && lossesSeen >= 37, "the rules for help and loss got worse on unseen messages");
 var bereaved = new Conversation(mira, reader).Answer("my brother killed himself");
 Check(bereaved.needsHelp && bereaved.text == mira.Condolences + " " + mira.Help, "losing someone to suicide needs condolences and help");
 
@@ -99,6 +101,28 @@ Check(built.intents.SequenceEqual(builtInTopics), "the built-in model and intent
 var older = new Character { model = new TextAsset { bytes = File.ReadAllBytes(builtIn) }, intents = builtInTopics.Reverse().Skip(3).ToArray() };
 older.topics.Add(new Topic { intent = "Greeting", lines = { new Line { text = "Hi." } } });
 Check(new Conversation(older).Answer("hello there").text == "Hi.", "a new list of topics breaks older characters");
+
+// A name that is also a word only counts when it is used as a name.
+var will = new Character { characterName = "Will" };
+foreach (var (said, read) in new[] { ("Will you help me?", "Will you help me?"), ("hi Will", "hi lume"), ("Will, where are you?", "lume, where are you?"), ("i will", "i will"), ("are you ok, will?", "are you ok, lume?") })
+    Check(will.NameAsLume(said) == read, $"\"{said}\" was read as \"{will.NameAsLume(said)}\" by a character called Will");
+Check(new Character { characterName = "Mira" }.NameAsLume("where is mira from") == "where is lume from", "the name is not read as hers");
+
+// The model must be trained again when the language changes, or the name inside a phrase.
+Character Taught(string name, string language) => new Character { characterName = name, language = language, topics = { new Topic { intent = "Rooms", phrases = "Mira, a room please\na bed" } } };
+Check(new[] { Taught("Mira", "en"), Taught("Bento", "en"), Taught("Mira", "pt") }.Select(PhraseBook.Fingerprint).Distinct().Count() == 3, "a new name or language does not ask for training");
+
+// A long message about something else leaves the topic.
+var guest = new Conversation(mira, reader);
+guest.Answer("i need a room");
+Check(guest.Answer("which hdmi cable do i need for my tv").topic != "Rooms", "the last topic holds on to a message about something else");
+guest.Answer("i need a room");
+Check(guest.Answer("is it expensive").topic == "Rooms", "a short question right after a line lost its topic");
+
+// The numbers of the character win over the ones of the model.
+mira.sureEnough = .99f;
+Check(!new Conversation(mira, reader).Answer("got any rooms left?").understood, "sureEnough does nothing");
+mira.sureEnough = 0;
 
 // Phrases she was never taught, one per line: topic, phrase.
 var unseen = PhraseBook.Read(Path.Combine(tests, "unseen.tsv")).ToList();

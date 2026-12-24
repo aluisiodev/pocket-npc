@@ -28,8 +28,7 @@ namespace PocketNpc
     /// </summary>
     public sealed class Conversation
     {
-        const double StaysOnTopic = 3;     // a message is more likely to be about the same topic as the last line
-        const double MaybeCrisis = 0.25;   // offering help by mistake is better than joking by mistake
+        internal const double MaybeCrisis = 0.25;   // offering help by mistake is better than joking by mistake
         const double AskWhichTopic = 0.08; // a guess this weak becomes "is it about {a} or {b}?"
         const double RareWord = 8.5;       // only a word this rare is worth giving back
 
@@ -75,7 +74,9 @@ namespace PocketNpc
             var chances = reader.Chances(character.NameAsLume(message));
             int crisis = Array.IndexOf(reader.intents, "Crisis"), same = Array.IndexOf(reader.intents, lastTopic);
             double danger = crisis < 0 ? 0 : chances[crisis];
-            if (same >= 0 && Array.IndexOf(QuickTopics, lastTopic) < 0) chances[same] = Math.Min(1, chances[same] * StaysOnTopic);
+            // A message is more likely to be about the same topic as the last line. A long one that points nowhere must show it.
+            bool leans = LeansBack(plain) || same >= 0 && chances[same] * 2 >= chances.Max();
+            if (same >= 0 && leans && Array.IndexOf(QuickTopics, lastTopic) < 0) chances[same] = Math.Min(1, chances[same] * character.staysOnTopic);
             int best = 0;
             for (int i = 1; i < chances.Length; i++) if (chances[i] > chances[best]) best = i;
             if (danger > MaybeCrisis || best == crisis) return Help((float)danger);
@@ -84,7 +85,7 @@ namespace PocketNpc
 
             string topic = reader.intents[best];
             float chance = (float)chances[best];
-            if (topic == Character.Unknown || chance < reader.minScore) return StillAboutLast(message, chance) ?? AskWhich(chances, best) ?? NotUnderstood(message, chance);
+            if (topic == Character.Unknown || chance < (character.sureEnough > 0 ? character.sureEnough : reader.minScore)) return StillAboutLast(message, chance) ?? AskWhich(chances, best) ?? NotUnderstood(message, chance);
             if (plain.Split(' ').Length <= 5 && FollowUp(topic == "Agree" ? "Yes" : topic == "Refuse" ? "No" : null) is Line follow) return Say(follow, lastTopic, chance);
             return AnswerAbout(topic, message, chance);
         }
@@ -102,9 +103,12 @@ namespace PocketNpc
         /// <summary>"Where is it?" says nothing about a dragon, but right after a dragon line, another one written for "where" fits.</summary>
         Reply? StillAboutLast(string message, float chance)
         {
-            var lines = lastTopic == null || lastTopic == Character.Unknown ? null : WrittenFor(message, LinesOf(lastTopic));
+            var lines = lastTopic == null || lastTopic == Character.Unknown || !LeansBack(Rules.Plain(message)) ? null : WrittenFor(message, LinesOf(lastTopic));
             return lines == null || lines.Count == 0 ? (Reply?)null : Say(Choose(lines, message), lastTopic, chance);
         }
+
+        /// <summary>Short, or with a word such as "it": a message that may be about whatever was said last.</summary>
+        static bool LeansBack(string plain) => Rules.PointsBack(plain) || plain.Split(' ').Length <= 5;
 
         Reply NotUnderstood(string message, float chance)
         {

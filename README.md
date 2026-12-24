@@ -1,5 +1,7 @@
 # Pocket NPC
 
+[Português](Documentation~/README.pt-BR.md) · [Tutorial](Documentation~/tutorial.md) · [Reference](Documentation~/reference.md) · [Contributing](.github/CONTRIBUTING.md)
+
 Open-source AI for game characters, **already trained**. Your player types anything, and the character understands what it is about and answers with a line **you** wrote.
 
 ```
@@ -27,10 +29,10 @@ Made for Unity 2021.3 or newer. Tested in Unity 2021.3 and 6.7, in the editor an
 In **Window > Package Manager**, press **+**, choose **Add package from git URL** and paste:
 
 ```
-https://github.com/aluisiodev/pocket-npc.git#v0.2.2
+https://github.com/aluisiodev/pocket-npc.git#v0.3.0
 ```
 
-`#v0.2.2` keeps your project on that version. To update, paste the address again with a newer one from [Releases](https://github.com/aluisiodev/pocket-npc/releases). Without it, you get whatever is newest.
+`#v0.3.0` keeps your project on that version. To update, paste the address again with a newer one from [Releases](https://github.com/aluisiodev/pocket-npc/releases). Without it, you get whatever is newest.
 
 Then open the **Samples** tab of the package, import **Innkeeper**, open its scene and press Play.
 
@@ -40,6 +42,8 @@ Then open the **Samples** tab of the package, import **Innkeeper**, open its sce
 2. Write a few lines for each topic in the list. **Add topic** has the built-in ones.
 3. For something only your game has, type a name next to **New**. Write about 30 ways a player would say it, one per line, and press **Train**.
 4. Talk to the character on the right side of the window.
+
+The [tutorial](Documentation~/tutorial.md) makes a whole character this way, from nothing.
 
 Three lines or more per topic keep a character from sounding like a machine. It does not repeat one until the topic runs out.
 
@@ -76,26 +80,31 @@ It reads words, not meaning. A sentence with no familiar words is not understood
 
 ## How good is it
 
-The right topic, measured on messages that were not used for training:
+Each phrase of the package, read by a model that was trained without it:
 
-| Test | English | Portuguese |
+| | English | Portuguese |
 |---|---|---|
-| Conversations with 40 invented players, 102 topics | 63% | 64% |
-| Slang, swear words and words with two meanings | 70% | 87% |
-| 1,780 real messages about other subjects, noticed as not understood | 77% | 89% |
+| Right topic | 63% | 63% |
+| Not understood, but should be | 16% | 17% |
+| Wrong topic | 22% | 20% |
+| Messages about something else, noticed | 94% | 95% |
+| Messages asking for help, noticed | 88% | 78% |
 
 In other words, about one in three messages does not reach the right topic. It also does not read "not": "I don't want a room" sounds like "I want a room".
 
-The first two tests were written by the same author as the phrases, so expect a little less with real players. The more you play and teach, the better your character gets.
+To get these numbers yourself, use `dotnet run -c Release -- measure` inside `Tests~`. It takes less than a minute. [measurements.md](Tests~/measurements.md) has every topic, and a second test with invented players.
+
+No real player is in these tests. All the phrases and messages were written for this project, by the same author, so expect less with your players. The more you play and teach, the better your character gets.
 
 ## When a player is not well
 
-If a message sounds like the player may hurt themselves, the character stops acting and `needsHelp` is true. The text tells where to find real help. Show it plainly, and never remove it. This is not a medical tool and it will miss some messages. The original text is in English, or in Portuguese for characters whose language is `pt`. Check it for every country where your game is sold, and write your own for other languages. If a player says someone died, the character uses its condolences instead of a joke.
+If a message sounds like the player may hurt themselves, the character stops acting and `needsHelp` is true. The text tells where to find real help. Show it plainly, and never remove it. This is not a medical tool and it will miss some messages: in our own test, 12% in English and 22% in Portuguese. The original text is in English, or in Portuguese for characters whose language is `pt`. Check it for every country where your game is sold, and write your own for other languages. If a player says someone died, the character uses its condolences instead of a joke.
 
 ## Good to know
 
 - The phrases include insults and swear words, because players use them. Slurs were left out.
 - The phrases talk to a character called Lume, from the game this started in. Your character's name is read in her place.
+- Each model takes about 7 MB of memory. Characters that share a reader share it.
 - For another language, write phrases in it for every topic you want. The built-in phrases are only in English and Portuguese.
 - The reader and the trainer are plain C# and also run outside Unity. Take `Runtime/WordReader.cs`, `Runtime/OlderUnity.cs` and `Editor/Trainer.cs`.
 - Every change is tested on Linux, Mac and Windows, without Unity. To run the same test, use `dotnet run -c Release` inside `Tests~`.

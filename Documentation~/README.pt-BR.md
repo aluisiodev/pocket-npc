@@ -1,0 +1,100 @@
+# Pocket NPC
+
+[English](../README.md)
+
+IA de código aberto para personagens de jogo, **já treinada**. O jogador digita qualquer coisa, e o personagem entende o assunto e responde com uma fala que **você** escreveu.
+
+```
+> tem quarto livre?
+Mira: Sobrou um, em cima da cozinha. Quatro moedas, e cheira a pão. Você quer?
+> quero
+Mira: É seu. Segunda porta. Não abra a primeira.
+```
+
+O exemplo que vem no pacote está em inglês. As falas acima são uma tradução.
+
+- **Já reconhece 100 assuntos.** O personagem responde aos que tiverem falas suas. Oi, piada, xingamento, "você está vivo?", comida, clima... em português do Brasil e em inglês, do jeito que as pessoas digitam: com gíria, erro e palavrão.
+- **Você ensina os seus.** Crie um assunto, escreva umas 30 frases e aperte Train. Leva segundos, dentro da Unity.
+- **Mostra o que não entendeu.** Enquanto você testa no editor, cada mensagem que ele não entendeu vai para uma lista, e um clique ensina.
+- **Não é generativa.** Nunca inventa uma fala, então o personagem nunca diz algo que você não escreveu.
+- **Funciona sem internet.** Um arquivo de 7 MB e C# puro. Sem servidor, sem chave, sem conta, sem placa de vídeo.
+- **É aberta.** O código, o modelo e as 21 mil frases do treino estão aqui, tudo em MIT.
+
+## Instalar
+
+Feito para a Unity 2021.3 ou mais nova. Testado na Unity 2021.3 e na 6.7, no editor e em jogos exportados para Windows com Mono e IL2CPP.
+
+Em **Window > Package Manager**, aperte **+**, escolha **Add package from git URL** e cole:
+
+```
+https://github.com/aluisiodev/pocket-npc.git#v0.3.0
+```
+
+O `#v0.3.0` mantém o seu projeto nessa versão. Para atualizar, cole o endereço de novo com uma versão mais nova da página [Releases](https://github.com/aluisiodev/pocket-npc/releases).
+
+Depois abra a aba **Samples** do pacote, importe o **Innkeeper**, abra a cena dele e aperte Play.
+
+## Criar um personagem
+
+1. **Assets > Create > Pocket NPC > Character** e depois **Open in Pocket NPC**, no Inspector.
+2. Em **Language**, escreva `pt`. Assim a mensagem de ajuda, as condolências e a pergunta "É sobre...?" saem em português.
+3. Escreva algumas falas para cada assunto da lista. **Add topic** tem os que já vêm prontos.
+4. Para algo que só o seu jogo tem, escreva um nome ao lado de **New**. Escreva umas 30 maneiras de um jogador dizer aquilo, uma por linha, e aperte **Train**.
+5. Converse com o personagem no lado direito da janela.
+
+Com três falas ou mais por assunto, o personagem não parece uma máquina. Ele não repete nenhuma até o assunto acabar.
+
+| Uma fala pode ter | Para que serve |
+|---|---|
+| When | Palavras como `onde, caverna`. A fala vem primeiro quando a mensagem tem uma delas |
+| Mood | Qualquer palavra que o seu jogo entenda, como o nome de um rosto |
+| If Yes, If No, If Why | O que o personagem diz se o jogador responder sim, não ou por quê |
+| `{word}` | Só em "Does not understand": uma palavra rara que o jogador usou |
+
+O [tutorial](tutorial.md) (em inglês) faz um personagem inteiro desse jeito, do zero.
+
+## Colocar no jogo
+
+Sem código: ponha o **Character Chat** em um objeto, escolha o personagem, chame `Send` a partir do seu campo de texto e ligue o `On Reply` ao texto da tela. Ligue também o `On Needs Help`, para mostrar as mensagens de ajuda fora da voz do personagem. Se ficar vazio, elas vão para o `On Reply`.
+
+Com código:
+
+```csharp
+using PocketNpc;
+
+var talk = new Conversation(character);
+Reply reply = talk.Answer("tem quarto livre?");
+// reply.text, reply.mood, reply.topic, reply.chance, reply.understood, reply.needsHelp
+```
+
+A [referência](reference.md) (em inglês) tem tudo o que você pode chamar.
+
+## Quanto acerta
+
+Cada frase do pacote, lida por um modelo treinado sem ela:
+
+| | Inglês | Português |
+|---|---|---|
+| Assunto certo | 63% | 63% |
+| Não entendeu, mas deveria | 16% | 17% |
+| Assunto errado | 22% | 20% |
+| Mensagens sobre outra coisa, percebidas | 94% | 95% |
+| Pedidos de ajuda percebidos | 88% | 78% |
+
+Ou seja, cerca de uma em cada três mensagens não chega ao assunto certo. Ele também não entende o "não": "não quero um quarto" soa como "quero um quarto".
+
+Para repetir esses números, use `dotnet run -c Release -- measure` dentro de `Tests~`. O arquivo [measurements.md](../Tests~/measurements.md) tem o resultado de cada assunto.
+
+Nenhum jogador real está nesses testes. Todas as frases foram escritas para este projeto, pelo mesmo autor, então espere menos com os seus jogadores.
+
+## Quando um jogador não está bem
+
+Se a mensagem parece de alguém que pode se machucar, o personagem para de atuar e `needsHelp` fica verdadeiro. O texto diz onde encontrar ajuda de verdade. Mostre com clareza e nunca remova. Em português, ele indica o 188 (CVV) e o 192.
+
+Isto não é uma ferramenta médica e vai deixar passar algumas mensagens: no nosso teste, 12% em inglês e 22% em português. Se o jogador conta que alguém morreu, o personagem usa as condolências em vez de uma piada.
+
+## Licença
+
+[MIT](../LICENSE.md). Livre para qualquer uso, inclusive em jogos que você vende. Por favor, mantenha o aviso de autoria.
+
+O Pocket NPC não é patrocinado pela Unity Technologies nem ligado a ela. Unity é uma marca da Unity Technologies.

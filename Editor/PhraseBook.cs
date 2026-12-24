@@ -40,13 +40,14 @@ namespace PocketNpc.Editor
                 .Concat(fromPackage.Where(p => seen.Add(WordReader.Clean(p.text)) || p.intent == "Crisis")).ToList();
         }
 
-        /// <summary>Changes when the phrases of the character change. Empty when it needs no training.</summary>
+        /// <summary>Changes when something the model learns changes: the phrases, their language or the name inside them. Empty when it needs no training.</summary>
         public static string Fingerprint(Character character)
         {
             uint h = 2166136261;
             var yours = Of(character);
-            foreach (var p in yours) foreach (char c in p.intent + "\t" + p.text + "\n") h = unchecked((h ^ c) * 16777619);
-            return yours.Count == 0 ? "" : yours.Count + "-" + h.ToString("x8");
+            foreach (var p in yours) foreach (char c in p.intent + "\t" + character.NameAsLume(p.text) + "\n") h = unchecked((h ^ c) * 16777619);
+            string language = (character.language ?? "").Trim().ToLowerInvariant();
+            return yours.Count == 0 ? "" : yours.Count + "-" + h.ToString("x8") + (language == "en" ? "" : "-" + language); // characters in English keep the one they have
         }
     }
 }

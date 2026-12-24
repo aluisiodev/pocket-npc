@@ -1,0 +1,142 @@
+# Your first character
+
+A lighthouse keeper who talks about the light, the sea and a missing boat. No code until the last step.
+
+## 1. Install
+
+In **Window > Package Manager**, press **+**, choose **Add package from git URL** and paste the address from the [README](../README.md#install).
+
+## 2. Create the character
+
+1. In the Project window, right-click and choose **Create > Pocket NPC > Character**. Name the file `Keeper`.
+2. In the Inspector, press **Open in Pocket NPC**. The window has the topics on the left and a chat on the right.
+3. In **Character Name**, write `Tomas`. Players will call him by this name.
+4. In **Language**, keep `en`. Use `pt` if his lines are in Portuguese: the help message changes with it.
+
+## 3. Write lines for topics it already knows
+
+A new character starts with the topics that come up in almost every talk. They already understand players, and only need your lines. Open **Greeting** and add three:
+
+```
+Mind the step. Everyone finds it with their knee.
+Evening. If you came for the view, it's fog until Thursday.
+You climbed all of it? Sit down before you fall down.
+```
+
+Do the same for **Identity** ("who are you?") and for **Does not understand**. That last one is what players will see most at first, so make it sound like him:
+
+```
+The wind took that. Say it again?
+"{word}"? Not a word we use up here.
+```
+
+`{word}` becomes a rare word the player used.
+
+Say hello in the chat. He already answers.
+
+## 4. Teach a topic only your game has
+
+Nobody taught the package about your missing boat.
+
+1. Next to **New**, write `MissingBoat` and add it.
+2. In **What players say**, write about 30 ways to ask about it, one per line. Different words help more than the same sentence turned around. You can paste these:
+
+```
+what happened to the boat
+any news about the marigold
+did you see a boat leave that night
+who was on board
+i'm looking for my brother's boat
+why did the light go out
+where is the marigold
+did they find the boat
+is the crew alive
+the missing boat
+tell me about the marigold
+when did the boat leave
+was there a storm that night
+my brother was on that boat
+how many people were on the boat
+do you know who took the boat
+what time did the marigold go out
+did the boat sink
+have you heard from the crew
+someone said a boat went missing
+who was the captain
+where did they sail to
+was the light on when they left
+why did nobody look for them
+the marigold never came back
+i want to know about the boat
+is it true the light was off
+what did you see that night
+was anyone rescued
+can you help me find the crew
+```
+
+3. In **What the character says**, add his lines:
+
+```
+The Marigold went out at nine. The light went out at ten. Do you want to know which one I noticed first?
+Four on board. I count them every night. It's still four.
+```
+
+4. Open the first line and fill in the answers to his question:
+   - **If Yes**: `The quiet. You notice the quiet before the dark.`
+   - **If No**: `Good. Then sleep well tonight.`
+5. Press **Train**. It takes a few seconds.
+
+Ask him "is there any word on the marigold?". It is not in your list, and he should still understand.
+
+## 5. Lines for one word
+
+Add another line to `MissingBoat`, and write `brother, sister` in **When**:
+
+```
+Your family? Then sit. This takes longer.
+```
+
+This line comes first when the message has one of those words.
+
+## 6. Teach what he missed
+
+Talk to him for a few minutes, the way a player would: in a hurry, with typos, about anything. Every message he did not understand goes to a list in the window. Choose the topic it belongs to and teach it with one click. Train again when you are done.
+
+This step makes more difference than any setting. Ask somebody else to do it too. You already know what he can answer, and they don't.
+
+## 7. Put him in a scene
+
+1. Create an empty object and add **Pocket NPC > Character Chat**. Choose `Keeper`.
+2. Connect the **On Submit** (or **On End Edit**) event of your input field to `CharacterChat.Send`. Choose it under **Dynamic string**, so it gets what the player typed.
+3. Connect **On Reply** to the `text` of your text object, also under **Dynamic string**.
+4. Connect **On Needs Help** to a plain text, away from his voice. It is used when a message sounds like the player may hurt themselves.
+
+To make something happen in the game when he talks about a topic, use a little code:
+
+```csharp
+using PocketNpc;
+using UnityEngine;
+
+public class Lighthouse : MonoBehaviour
+{
+    [SerializeField] CharacterChat chat;
+    [SerializeField] GameObject oldMap;
+
+    void Start() => chat.onReply.AddListener(_ =>
+    {
+        if (chat.LastReply.topic == "MissingBoat") oldMap.SetActive(true);
+    });
+}
+```
+
+He will sometimes read the wrong topic, so do not hang the only way forward on one message. Give the player a second way.
+
+## When something is off
+
+| What you see | What to do |
+|---|---|
+| He says he does not understand too often | Teach the messages of the list. Then try a lower **Sure Enough**, such as 0.1 |
+| He answers about the wrong thing | Add phrases to the right topic with the words he got wrong. Or try a higher **Sure Enough**, such as 0.2 |
+| He keeps going back to the last topic | Lower **Stays On Topic**. 1 turns it off |
+| The window says "You changed phrases" | Press **Train** |
+| He understands, but has nothing to say | The topic has no lines. `Reply.missingTopic` tells which one |

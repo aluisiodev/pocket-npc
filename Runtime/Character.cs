@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Text.RegularExpressions;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 
 namespace PocketNpc
@@ -68,6 +69,11 @@ namespace PocketNpc
         string InLanguage(string text, string english, string portuguese) =>
             text == english && (language ?? "").Trim().StartsWith("pt", StringComparison.OrdinalIgnoreCase) ? portuguese : text;
 
+        [Tooltip("How sure the model must be to answer, from 0 to 1. Higher: fewer wrong answers and more \"I don't understand\". 0 uses the value that came with the model (0.13)."), Range(0, 1)]
+        public float sureEnough = 0;
+        [Tooltip("How much a message leans towards the topic of the last line. 1 turns it off."), Range(1, 6)]
+        public float staysOnTopic = 3;
+
         [Tooltip("The trained model. The Train button fills it in.")]
         public TextAsset model;
         /// <summary>Only read for models made before 0.2.0. Newer ones carry the names of their own topics.</summary>
@@ -85,8 +91,20 @@ namespace PocketNpc
         }
 
         /// <summary>The phrases of the package talk to a character called Lume, so this character's name is read as hers.</summary>
-        internal string NameAsLume(string message) => string.IsNullOrWhiteSpace(characterName) ? message
-            : Regex.Replace(message, @"\b" + Regex.Escape(characterName.Trim()) + @"\b", "lume", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+        internal string NameAsLume(string message)
+        {
+            if (string.IsNullOrWhiteSpace(characterName)) return message;
+            string name = characterName.Trim(), pattern = @"\b" + Regex.Escape(name) + @"\b";
+            // "Will you help me?" is not about a character called Will, but "hi Will" and "Will, help me" are.
+            if (Array.IndexOf(AlsoWords, name.ToLowerInvariant()) >= 0) pattern = @"(?<!\b(?:an?|the|my|your|his|her|their|this|that|no|good|free|i|you|he|she|it|we|they|in|on|o|um|uma|meu|minha|seu|sua|de|da|do|na|no|em) )" + pattern + @"(?=\s*(?:[,.!?;:]|$))";
+            return Regex.Replace(message, pattern, "lume", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+        }
+
+        /// <summary>Names that are also everyday words, in English or Portuguese.</summary>
+        [NoAutoStaticsCleanup]
+        static readonly string[] AlsoWords = ("will|may|mark|bill|hope|rose|grace|faith|joy|dawn|summer|autumn|april|june|august|art|jack|rich|frank|hunter|chase|angel|sunny|sky|star|rusty|" +
+            "melody|harmony|destiny|major|king|prince|duke|baker|smith|cook|iris|ruby|pearl|amber|crystal|ivy|lily|daisy|ash|clay|river|storm|raven|robin|jay|rob|pat|drew|don|sue|gene|dean|chip|" +
+            "rosa|luz|sol|lua|estrela|mar|flor|clara|branca|bela|linda|serena|vitoria|vitória|gloria|glória|esperança|pilar|leão|lobo|pedra|rocha|dourado|preto|branco|bento|franco|justo|felicidade|aurora").Split('|');
 
 #if UNITY_EDITOR
         /// <summary>A new character starts with the topics that come up in almost every talk, waiting for lines.</summary>
