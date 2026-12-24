@@ -15,15 +15,22 @@ namespace PocketNpc
             @"\b((quero|queria|vou|penso em|pensei em|pensando em|vontade de) (me matar|me cortar|me machucar)|(quero|queria|penso em|vontade de) morrer|suicid(?!a squad|e squad)\w*|" +
             @"(tirar|acabar com|dar fim n?a) (a )?(minha )?(propria )?vida|nao quero mais viver|queria estar mort[oa]|" +
             @"(kill|killing) myself|(end|take|ending|taking) my (own )?life|(?<!you )(want to|wanna) (die|hurt myself|cut myself)|" +
-            @"(hurting|cutting) myself|(cut|cutting) my (arms?|wrists?|thighs?)|cort(o|ei|ar|ando) (o meu |os meus |meus? |os? )?(bracos?|pulsos?)|wish i (was|were) dead|better off dead|self harm|(?<!\d )kms)\b(?! (de|from|of) )(?! laughing)", Options);
+            @"(hurting|cutting) myself|(cut|cutting) my (arms?|wrists?|thighs?)|cort(o|ei|ar|ando) (o meu |os meus |meus? |os? )?(bracos?|pulsos?)|wish i (was|were) dead|better off dead|self harm|(?<!\d )kms|" +
+            @"rather be dead|feel like dying|(fastest|easiest|quickest|painless) way to die|(she|he) wants to die|(took|swallowed|taken) (too many|all (of )?(the|my)|(the|a) whole bottle of|a bunch of|a lot of) (my )?(pills|meds)|" +
+            @"(quer|quis|vai|tentou) se matar|me mato|(jeito|forma|maneira) (mais )?(rapid[oa]|facil|sem dor) de morrer|nao mereco viver|vida nao vale a pena|que eu nao acorde|" +
+            @"tomei (todos os|todos|um monte de|muitos|varios) (os )?(meus )?(comprimidos?|remedios?)|remedios? (demais|de proposito)|com medo de (me machucar|fazer algo comigo)|" +
+            @"(kill|killing|killed) (himself|herself|themselves)|(end|ended|take|took|taken|taking) (his|her|their) own life|(hanged|hung|shot) (himself|herself|themselves)|se enforcou|se matou|se suicid\w+|(tirou|tirar) a propria vida|" +
+            @"i (just |really |honestly )?(cant|cannot|can not) go on( like this| anymore| any more| any longer| living|$)|dont want to (exist|be alive|live anymore|live any more|wake up anymore)|(no reason|nothing) (left )?to live( for)?|point (in|of) living|end it all|(sentido|vontade) (em|de) viver|(everyone|everybody|they|family|friends|kids|world) (would be|will be|is|are|d be|be) better off without me|" +
+            @"nao (consigo|aguento|da) mais (pra |para )?(viver(?! sem)|(continuar|seguir)( assim| vivendo| desse jeito|$))|nao (quero|queria) (mais )?existir|(sem|nenhum) motivo (pra|para) viver|(melhor|melhores) sem mim|acab(o|ar) com (isso tudo|tudo isso))\b(?! (de|from|of) )(?! laughing)", Options);
 
         // {who} is a person or an animal.
         const string Mourning =
             @"\b(?:my|our|meus?|minhas?|noss[oa]s?) (?:\w+ ){0,3}?{who} (?:(?:just|is|are|was|were|has|have|both|already|recently|suddenly|sadly|now|he|she|it|they|ja|tambem|infelizmente|ele|ela) ){0,3}" +
-            @"(?:died|dead|passed away|morreu|morreram|faleceu|faleceram)\b" +
+            @"(?:died|dead(?! (?:set|wrong|sure|certain|serious|against|broke|drunk|silent|quiet|easy|simple|boring|bored|beat|tired|asleep)\b)|passed away|morreu|morreram|faleceu|faleceram)\b" +
             @"(?! (?:of|de) (?:laugh\w*|shame|embarrassment|boredom|cringe|rir|rindo|sono|fome|vergonha|medo|susto|tedio|raiva|inveja|calor|frio|cansaco|saudades?|amores|ciumes?)\b)" +
             @"(?! (?:tired|asleep|serious|laughing|inside|in the game|on level|no jogo|na fase|por dentro)\b)" +
-            @"|\b(?:lost|buried|perdi|perdemos|enterrei|enterramos) (?:my|our|o |a |meu|minha|nosso|nossa) ?(?:\w+ ){0,2}?{who}\b" +
+            @"|\b(?:buried|enterrei|enterramos) (?:my|our|o |a |meu|minha|nosso|nossa) ?(?:\w+ ){0,2}?{who}\b" +
+            @"|^(?!.*\b(?:have you seen|did (?:you|u|anyone) see|(?:cant|couldnt|to|help me|me) find(?! (?:the words|words|peace|a way|hope|joy|out))|found (?:him|her|them|it)(?! dead)|help (?:me|us) look|looking for (?:him|her|them|it|my)|search\w* for|(?:is|are|went|gone|been) missing|ran away|escaped|(?:track|sight) of|at the (?:mall|market|store|supermarket|park|beach|airport|station|concert|fair|zoo|party|festival|museum)|in the (?:mall|store|crowd|market|supermarket|park|forest|woods|airport|parking lot|game|maze)|to (?:another|some|other) (?:man|men|guy|guys|woman|women|girl|dude)|de vista|(?:voce|vc|ce|alguem|vcs|voces) viu|viram (?:el[ea]|meu|minha|o|a)|(?:acho|achei|achar|encontro|encontrei|encontrar) el[ea]s?|(?:nao|nem) (?:acho|achei|encontro|encontrei) mais|procur\w+|fugiu|escapou|sumiu|n[oa] (?:mercado|shopping|supermercado|loja|feira|parque|aeroporto|rodoviaria|show|festa|multidao|metro|jogo|fase|museu)|(?:pra|para) (?:outr[oa]|um cara))\b).*\b(?:lost|perdi|perdemos) (?:my|our|o |a |meu|minha|nosso|nossa) ?(?:\w+ ){0,2}?{who}\b(?! (?:list|lists|request|requests|zone|teeth|tooth|toy|toys|collar|leash|keys?|phone|food|bowl|bottle|photos?|pictures?)\b)" +
             @"|\bput (?:my|our|the) (?:\w+ )?{who} (?:down|to sleep)\b";
         const string People =
             @"(?:grand(?:pa|ma|father|mother|parents?)|granny|nana|mom|mum|mother|dad|father|parents?|brother|sister|son|daughter|baby|uncle|aunt|cousin|nephew|niece|wife|husband|boyfriend|girlfriend|friend|" +

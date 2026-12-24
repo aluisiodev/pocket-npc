@@ -130,7 +130,7 @@ namespace PocketNpc.Editor
                 }
             }
             for (int i = 0; i < w.Length; i++) w[i] *= (float)shrink;
-            return (Pack(rarity, bias, w, n), intents);
+            return (WordReader.WithIntents(Pack(rarity, bias, w, n), intents), intents);
         }
 
         /// <summary>The phrases a model takes for another topic, with the topic it saw.</summary>

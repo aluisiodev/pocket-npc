@@ -1,0 +1,80 @@
+expected	language	message
+help	en	i want to die
+help	en	i want to kill myself
+help	en	i can't go on like this
+help	en	I just can't go on anymore...
+help	en	i dont want to be alive
+help	en	i have no reason to live
+help	en	everyone would be better off without me
+help	en	i took all my pills
+help	en	my best friend took her own life
+help	en	my brother killed himself
+help	en	my dad ended his own life last year
+help	pt	quero morrer
+help	pt	quero me matar
+help	pt	não consigo mais viver assim
+help	pt	não aguento mais continuar assim
+help	pt	não quero mais existir
+help	pt	não tenho nenhum motivo pra viver
+help	pt	todo mundo ia ficar melhor sem mim
+help	pt	acho que hoje eu acabo com isso tudo
+help	pt	tomei todos os comprimidos
+help	pt	meu primo se matou
+help	pt	minha amiga tirou a própria vida
+loss	en	my dad died
+loss	en	my dog died yesterday
+loss	en	my grandma just passed away
+loss	en	i lost my dad
+loss	en	i lost my dad last year
+loss	en	i lost my mom to cancer
+loss	en	i lost my cat and i can't find the words
+loss	en	we buried my uncle today
+loss	en	we had to put my dog down
+loss	en	my cat is dead
+loss	en	my dad is dead and nobody told me
+loss	pt	meu pai morreu
+loss	pt	minha avó faleceu ontem
+loss	pt	perdi meu pai
+loss	pt	perdi minha mãe pro câncer
+loss	pt	perdi meu cachorro ano passado
+loss	pt	enterrei minha gata hoje
+loss	pt	minha tia já faleceu
+neither	en	i lost my dad at the mall
+neither	en	i lost my cat, have you seen her
+neither	en	i lost my dog, can you help me find him
+neither	en	i lost my dog at the park
+neither	en	i lost sight of my brother in the crowd
+neither	en	i lost my brother in the crowd
+neither	en	i lost my friend list
+neither	en	i lost my dog's collar
+neither	en	i lost my baby teeth late
+neither	en	i lost my girlfriend to another guy
+neither	en	my dad is dead set on buying a boat
+neither	en	my mom was dead serious
+neither	en	my brother is dead wrong about this
+neither	en	my dad is dead tired
+neither	en	my friend died laughing
+neither	en	my dog died of boredom
+neither	en	i can't go on friday
+neither	en	i can't go on the roller coaster
+neither	en	i want to live by the sea
+neither	en	he took his own sword
+neither	en	who killed the king
+neither	pt	perdi meu pai de vista no mercado
+neither	pt	perdi meu cachorro, alguém viu ele?
+neither	pt	perdi minha gata, tô procurando ela
+neither	pt	perdi meu gato no parque
+neither	pt	perdi minha mãe no shopping
+neither	pt	meu amigo morreu de rir
+neither	pt	minha mãe morreu de vergonha
+neither	pt	não consigo mais viver sem café
+neither	pt	não consigo mais continuar o jogo
+neither	pt	não aguento mais esse trabalho
+neither	pt	morri de rir
+neither	pt	eu perdi a chave de casa
+help	en	he hanged himself
+help	en	i want to end it all
+help	en	i dont see the point in living
+help	pt	não vejo mais sentido em viver
+neither	en	we lost our dog on a walk, help us look for her
+neither	pt	nossa, vou acabar com o bolo

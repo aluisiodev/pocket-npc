@@ -13,9 +13,9 @@ Mira: Keep your voice down. Half this room lost a barn to it. Are you going up t
 Mira: Forty knights stopped here on the way up. I still have their coats.
 ```
 
-- **It already knows 100 topics.** Hello, jokes, insults, "are you alive?", food, the weather... in English and Brazilian Portuguese, the way people really type: slang, typos and swear words included.
+- **It already recognizes 100 topics.** Your character answers the ones you write lines for. Hello, jokes, insults, "are you alive?", food, the weather... in English and Brazilian Portuguese, the way people really type: slang, typos and swear words included.
 - **You teach it yours.** Add a topic, write about 30 phrases and press Train. It takes seconds, inside Unity.
-- **It shows what it missed.** Every message it did not understand goes to a list, and one click teaches it.
+- **It shows what it missed.** While you test in the editor, every message it did not understand goes to a list, and one click teaches it.
 - **Not generative.** It never makes up a line, so the character never says something you did not write.
 - **Offline.** One 7 MB file and plain C#. No server, no key, no account, no graphics card, nothing else to install.
 - **Open.** The code, the model and the 21,000 phrases it learned from are here, all MIT.
@@ -50,7 +50,7 @@ Three lines or more per topic keep a character from sounding like a machine. It 
 
 ## Put it in your game
 
-Without code: add **Character Chat** to an object, choose the character, call `Send` from your input field and connect `On Reply` to your text.
+Without code: add **Character Chat** to an object, choose the character, call `Send` from your input field and connect `On Reply` to your text. Connect `On Needs Help` too, to show help messages plainly, outside the character's voice. If you leave it empty, they go to `On Reply`.
 
 With code:
 
@@ -64,7 +64,7 @@ Reply reply = talk.Answer("do you have a room?");
 
 Several characters can share one model: `new Conversation(character, reader)`, with `var reader = character.CreateReader()`.
 
-If you only want to know what a message is about, use `reader.Chances("are you alive?")`. It gives one number per topic, in the order of `character.intents`.
+If you only want to know what a message is about, use `reader.Chances("are you alive?")`. It gives one number per topic, in the order of `reader.intents`.
 
 ## How it works
 
@@ -82,11 +82,13 @@ The right topic, measured on messages that were not used for training:
 | Slang, swear words and words with two meanings | 70% | 87% |
 | 1,780 real messages about other subjects, noticed as not understood | 77% | 89% |
 
+In other words, about one in three messages does not reach the right topic. It also does not read "not": "I don't want a room" sounds like "I want a room".
+
 The first two tests were written by the same author as the phrases, so expect a little less with real players. The more you play and teach, the better your character gets.
 
 ## When a player is not well
 
-If a message sounds like the player may hurt themselves, the character stops acting and `needsHelp` is true. The text tells where to find real help. Show it plainly, and never remove it. This is not a medical tool and it will miss some messages. If a player says someone died, the character uses its condolences instead of a joke.
+If a message sounds like the player may hurt themselves, the character stops acting and `needsHelp` is true. The text tells where to find real help. Show it plainly, and never remove it. This is not a medical tool and it will miss some messages. The original text is in English, or in Portuguese for characters whose language is `pt`. Check it for every country where your game is sold, and write your own for other languages. If a player says someone died, the character uses its condolences instead of a joke.
 
 ## Good to know
 

@@ -45,22 +45,53 @@ namespace PocketNpc
             "lmk=let me know|jk=just kidding|np=no problem|ttyl=talk to you later|g2g=got to go|gtg=got to go|cya=see you|rly=really|srsly=seriously|ppl=people|dw=don't worry|wdym=what do you mean|ikr=i know right|" +
             "ngl=not gonna lie|tbh=to be honest|btw=by the way|imo=in my opinion|fr=for real|bf=boyfriend|gf=girlfriend|bff=best friend|abt=about|tmrw=tomorrow|istg=i swear to god|yk=you know|prolly=probably").Split('|').Select(pair => pair.Split('=')).ToDictionary(pair => pair[0], pair => pair[1]);
 
-        /// <summary>The intents the model knows, in the order of intents.json.</summary>
+        const string Signature = "PNPC";
+        const float UsualMinScore = 0.13f;
+        /// <summary>The intents the model knows, in the order of the numbers Chances gives.</summary>
         public readonly string[] intents;
+        /// <summary>A chance below this means the message was not understood.</summary>
+        public readonly float minScore = UsualMinScore;
         readonly float[] rarity = new float[Buckets], bias, scale;
         readonly sbyte[] weights;
 
-        /// <param name="model">model.bytes: rarity of each bucket, then bias and scale of each intent (float32), then the weights (int8), bucket by bucket.</param>
-        public WordReader(byte[] model, string[] intents)
+        /// <param name="model">model.bytes: rarity of each bucket, then bias and scale of each intent (float32), then the weights (int8), bucket by bucket,
+        /// and last the names of the intents (see WithIntents).</param>
+        /// <param name="intents">Only for models made before 0.2.0, which do not carry the names. The names inside the model always win.</param>
+        public WordReader(byte[] model, string[] intents = null)
         {
+            int end = model.Length;
+            if (NamesStart(model) is int start)
+            {
+                var names = Encoding.UTF8.GetString(model, start, model.Length - 8 - start).Split('\n');
+                minScore = float.Parse(names[0], CultureInfo.InvariantCulture);
+                intents = names.Skip(1).ToArray();
+                end = start;
+            }
+            if (intents == null) throw new ArgumentException("this model does not carry its intents: pass them too");
             this.intents = intents;
             int n = intents.Length;
-            if (model.Length != 4 * (Buckets + 2 * n) + Buckets * n) throw new ArgumentException("the model and the intents do not match");
+            if (end != 4 * (Buckets + 2 * n) + Buckets * n) throw new ArgumentException("the model and the intents do not match");
             bias = new float[n]; scale = new float[n]; weights = new sbyte[Buckets * n];
             Buffer.BlockCopy(model, 0, rarity, 0, 4 * Buckets);
             Buffer.BlockCopy(model, 4 * Buckets, bias, 0, 4 * n);
             Buffer.BlockCopy(model, 4 * (Buckets + n), scale, 0, 4 * n);
             Buffer.BlockCopy(model, 4 * (Buckets + 2 * n), weights, 0, weights.Length);
+        }
+
+        /// <summary>The model with the names of its intents at the end, so that the two can never be from different versions:
+        /// the lowest chance to trust and the names, one per line (UTF-8), the length of that text (int32) and "PNPC".</summary>
+        public static byte[] WithIntents(byte[] model, string[] intents, float minScore = UsualMinScore)
+        {
+            var names = Encoding.UTF8.GetBytes(minScore.ToString(CultureInfo.InvariantCulture) + "\n" + string.Join("\n", intents));
+            return model.Take(NamesStart(model) ?? model.Length).Concat(names).Concat(BitConverter.GetBytes(names.Length)).Concat(Encoding.ASCII.GetBytes(Signature)).ToArray();
+        }
+
+        /// <summary>Where the names begin, or null in a model without them.</summary>
+        static int? NamesStart(byte[] model)
+        {
+            if (model.Length < 8 || Encoding.ASCII.GetString(model, model.Length - 4, 4) != Signature) return null;
+            int start = model.Length - 8 - BitConverter.ToInt32(model, model.Length - 8);
+            return start < 0 || start > model.Length - 8 ? throw new ArgumentException("the model is damaged") : start;
         }
 
         /// <summary>Lowercase, known characters only, chat shorthand written out and laughter removed; accents are kept.</summary>
