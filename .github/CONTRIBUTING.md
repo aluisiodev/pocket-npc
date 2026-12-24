@@ -15,7 +15,7 @@ Slurs are left out. Common swear words are in, because players use them.
 
 ## Before a pull request
 
-You need the .NET SDK, version 8 or newer. Unity is not needed.
+You need the .NET SDK, version 8 or newer. Unity is not needed. The checks made inside Unity before a release are in `Tests~/Unity`.
 
 ```
 cd Tests~
