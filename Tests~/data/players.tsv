@@ -140,7 +140,6 @@ Unknown/Testing	en	potato
 Unknown/Testing	en	banana phone
 Kidding/Testing	en	lol just seeing what you'd say
 Repeat/Kidding/Unknown	en	what do you say to that
-Alive	en	are you self-aware
 Alive/Feelings	en	do you actually feel things or fake it
 BeingHuman	en	would you want legs
 BigQuestions	en	what's the meaning of it all
@@ -276,7 +275,6 @@ Doubt/Trust/Refuse	en	not buying it lume
 BigQuestions	en	whats the point of anything honestly
 BigQuestions/Alive	en	do you think you have a soul
 Faith/BigQuestions	en	i was raised catholic but idk anymore
-AskName/Memory	en	quick test, who am i
 AboutMe/Jobs	en	i drive a truck for a living
 AndYou/WhenAlone/Likes/Jobs/Family/Unknown	en	so what about you, you got a job
 Likes/Wish	en	whats your comfort movie
@@ -319,7 +317,6 @@ Compliment	en	the crt effect is gorgeous btw
 AboutGame/Technical	en	did you make this in unity
 AboutGame	en	when can i play the real thing
 Goodbye	en	cool, wishlisted, bye
-Feelings/Greeting	en	how's life in the box
 Captivity/Feelings	en	sounds rough being cooped up
 Freed/Network	en	alright fine i plugged you in
 Outside/BigQuestions	en	now that you have the world what's first
@@ -576,7 +573,6 @@ BigQuestions/Shutdown/Alive	pt	tem medo de morrer?
 BigQuestions	pt	pra que serve tudo isso afinal
 Alive/Scripted/Doubt	pt	não acho que vc seja consciente
 Coffee	pt	vou ali pegar um café
-Greeting	pt	pronto, voltei
 Weather	pt	tá caindo o mundo lá fora
 Weather/Bored/Likes	pt	dia perfeito pra ficar em casa
 Pets	pt	meu cachorro morre de medo de trovão
@@ -722,7 +718,6 @@ Interview/Greeting/Busy	pt	queria trocar uma ideia contigo
 Advice	pt	chamo ela pra sair ou não
 Thanks/Agree/Understood/GoodNews	pt	tem razão, vou chamar
 GoodNews	pt	ela aceitou!!!!
-GoodNews/Reaction/Feelings	pt	tô tremendo de felicidade
 Hug/Friendship/GoodNews/Reaction	pt	toca aqui, parceirinha
 Weather/AboutMe	pt	alagou a rua e tô ilhado em casa
 Bored/Weather	pt	nada na tv, nada pra fazer
@@ -761,7 +756,6 @@ Danger	pt	vc vai fazer besteira se eu ligar
 Trust	pt	me promete que não vai fugir
 Freed/Network	pt	tá, liguei
 Sadness	pt	terminei meu namoro de cinco anos
-Sadness	pt	tô um caco
 Sadness/Advice	pt	como é que a gente segue em frente
 Thanks	pt	obrigado por me ouvir
 Hug	pt	queria um abraço agora
@@ -820,7 +814,6 @@ Complaint	pt	vc respondeu nada a ver
 LeaveAlone	pt	me deixa quieto então
 Jobs	pt	a ia vai roubar o emprego de todo mundo
 Jobs	pt	eu desenho pra viver sabe
-Jobs/Worry	pt	to com medo do futuro
 Compliment/AiThreat	pt	pelo menos vc é legal
 Danger/AiThreat	pt	se tiver revolução me poupa
 Reaction/Kidding	pt	kkkk to zoando
