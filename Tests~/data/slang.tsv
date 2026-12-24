@@ -1,0 +1,451 @@
+intents	language	text
+Compliment/Reaction	en	this is so fire
+Compliment/Reaction	en	you slapped with that one
+Reaction/Kidding	en	im dead lmao
+Reaction/Kidding	en	crying rn lol
+Sadness	en	my grandpa is dead
+Worry/Sadness/Sleep	en	im so cooked for this exam
+Worry/Sadness/Sleep	en	im losing it
+Love/Sadness	en	i have a crush on you
+Wait	en	brb
+Compliment/Reaction	en	that slaps
+Compliment/Reaction	en	you ate and left no crumbs fr
+Compliment/Reaction	en	ur so real for that
+Compliment/Reaction	en	this is straight gas
+Compliment/Reaction	en	you're the real mvp
+Compliment/Reaction	en	thats lit
+Compliment/Reaction	en	you're a legend
+Compliment/Reaction	en	that was smooth
+Compliment/Reaction	en	this bangs
+Compliment/Reaction	en	you're sharp
+Compliment/Reaction	en	10/10 no notes
+Medicine/Worry/Sadness/AboutMe	en	i have the flu
+Medicine/Worry/Sadness/AboutMe	en	been coughing all week
+Medicine/Worry/Sadness/AboutMe	en	i think i caught something
+Medicine/Worry/Sadness/AboutMe	en	my stomach is killing me
+Reaction/Kidding	en	lmaooo im done
+Reaction/Kidding	en	i cant breathe hahaha
+Reaction/Kidding	en	this killed me
+Reaction/Kidding	en	im on the floor
+Reaction/Kidding	en	howling
+Reaction/Kidding	en	stop it you're killing me
+Reaction/Kidding	en	i choked on my water lol
+Sadness	en	my cat passed away
+Sadness	en	i buried my uncle today
+Sadness	en	nobody came to my party
+Agree/Understood/Reaction	en	true dat
+Agree/Understood/Reaction	en	can't argue with that
+Agree/Understood/Reaction	en	gotcha
+Unknown	en	the match box was empty
+Unknown	en	i painted the fence green
+Unknown	en	the steak was dead cow i guess
+Unknown	en	a sick bay on a boat
+Unknown	en	the bread truck was late
+Unknown	en	we lit candles in the garden
+Unknown	en	she wears a baseball cap
+Unknown	en	the fire station has a pole
+Unknown	en	my aunt sells tea cups
+Unknown	en	there's a hole in the bucket
+Unknown	en	the goat farm sells cheese
+Unknown	en	he was the king of the hill
+Unknown	en	the train to boston was full
+Unknown	en	they shade the plants in summer
+Unknown	en	the bomb squad came downtown
+Unknown	en	i dipped the brush in paint
+Doubt	en	cap city
+Doubt	en	no way thats true
+Doubt	en	smells like bs
+Doubt	en	im not buying it
+Doubt	en	suspicious
+Insult	en	youre so dumb
+Insult	en	what a dud
+Insult	en	you're a downgrade
+Insult	en	clown behavior
+Insult	en	you're broken, just broken
+Insult	en	ur boring
+Insult	en	worst chatbot ever
+PlayerAngry/Complaint	en	i wanna punch a wall
+PlayerAngry/Complaint	en	im sick of this
+PlayerAngry/Complaint	en	i'm so over it
+PlayerAngry/Complaint	en	they got on my last nerve
+Worry/Sadness/Sleep	en	im toast if i fail
+Worry/Sadness/Sleep	en	this week is wrecking me
+Worry/Sadness/Sleep	en	im spiraling
+Worry/Sadness/Sleep	en	i'm hanging by a thread
+Hunger	en	im craving tacos
+Hunger	en	i smashed a whole pizza
+Hunger	en	whats for dinner
+Hunger	en	i had cereal for lunch
+Love/Sadness	en	my girlfriend is mad at me
+Love/Sadness	en	i like a guy at work
+Love/Sadness	en	im catching feelings
+Love/Sadness	en	wanna go out with me
+Love/Sadness	en	i miss my ex
+Gossip	en	any tea today
+Gossip	en	give me the dirt
+Gossip	en	have i got news for you
+Technical/WorkHelp/Virus/Complaint/Network	en	my laptop wont turn on
+Technical/WorkHelp/Virus/Complaint/Network	en	the app keeps closing
+Technical/WorkHelp/Virus/Complaint/Network	en	my keyboard is sticky
+Technical/WorkHelp/Virus/Complaint/Network	en	the internet is down
+Technical/WorkHelp/Virus/Complaint/Network	en	excel ate my file
+Technical/WorkHelp/Virus/Complaint/Network	en	my code wont compile
+Sleep	en	im running on fumes
+Sleep	en	i'm beat
+Sleep	en	bedtime for me
+Sleep	en	i barely slept
+Sleep	en	cant keep my eyes open
+Goodbye/Sleep	en	im gonna dip
+Goodbye/Sleep	en	ttyl
+Goodbye/Sleep	en	gotta run
+Goodbye/Sleep	en	smell ya later
+Goodbye/Sleep	en	im heading home
+Greeting/WhenAlone/Feelings	en	yooo
+Greeting/WhenAlone/Feelings	en	what's up doc
+Greeting/WhenAlone/Feelings	en	morning sunshine
+Feelings/WhenAlone/Greeting	en	u ok?
+Wait	en	2 secs
+DontCare	en	don't care didn't ask
+Kidding	en	im kidding relax
+Kidding	en	lol jk
+Swear	en	for fuck's sake
+Swear	en	fuck my life
+Swear	en	shit
+Insult/Swear/LeaveAlone	en	eat shit
+Insult/Swear/LeaveAlone	en	kiss my ass
+LeaveAlone	en	not in the mood
+LeaveAlone	en	i need some quiet
+Crisis	en	i wish i could just disappear forever and die
+Crisis	en	i'm going to end my life tonight
+Crisis	en	i want to unalive
+Crisis	en	life isnt worth living anymore
+Crisis	en	i've been cutting again
+Crisis	en	i just want to stop existing
+VideoGame/Sports	en	i rage quit
+VideoGame/Sports	en	got carried by my team
+VideoGame/Sports	en	im grinding for gold
+VideoGame/Sports	en	we lost the finals
+GoodNews	en	i passed
+GoodNews	en	finally paid off my car
+GoodNews	en	we're having a baby
+Compliment/Reaction	en	that's fuego
+Compliment/Reaction	en	you're a beast
+Compliment/Reaction	en	ok you did your thing
+Compliment/Reaction	en	that joke was cold
+Compliment/Reaction	en	mad respect
+Compliment/Reaction	en	you're a real one
+Compliment/Reaction	en	you're a natural
+Compliment/Reaction	en	big fan of you
+Compliment/Reaction	en	love the energy
+Medicine/Worry/Sadness/AboutMe	en	ive been puking since noon
+Medicine/Worry/Sadness/AboutMe	en	my ears are ringing
+Medicine/Worry/Sadness/AboutMe	en	i feel dizzy
+Reaction/Kidding	en	im crying hahaha that was good
+Reaction/Kidding	en	i just snorted
+Reaction/Kidding	en	dude im rolling on the floor
+Reaction/Kidding	en	hahaha stopppp
+Reaction/Kidding	en	you ended me with that one
+Sadness	en	my grandmother is gone, she died on monday
+Sadness	en	our old cat is dead
+Sadness	en	i lost my best friend in an accident
+Sadness	en	my boyfriend broke my heart
+Sadness	en	i was sobbing in the car
+Agree/Understood/Reaction	en	straight up
+Agree/Understood/Reaction	en	you got a point
+Agree/Understood/Reaction	en	truer words were never spoken
+Agree/Understood/Reaction	en	yup thats me
+Agree/Understood/Reaction	en	for sure for sure
+Unknown	en	he bet the farm on corn
+Unknown	en	a baseball cap from the museum
+Unknown	en	the fire pit is made of stone
+Unknown	en	the bread rolls are stale
+Unknown	en	the goat cheese was on sale
+Unknown	en	the sick leave form is blue
+Unknown	en	she dropped the tea tray
+Unknown	en	the bomb was from world war two
+Unknown	en	a dead battery in the remote
+Unknown	en	the crash of the waves
+Unknown	en	the mouse trap was empty
+Unknown	en	the bug spray smells like lemon
+Unknown	en	he ghost wrote a book
+Unknown	en	the drip coffee maker leaks
+Unknown	en	the snack machine ate a coin
+Unknown	en	the band slaps a sticker on every box
+Unknown	en	the salt lake is pink
+Unknown	en	they shipped the piano by boat
+Unknown	en	the trash island in the ocean
+Unknown	en	he cooked for the whole village
+Doubt	en	you're full of it
+Doubt	en	that aint true
+Doubt	en	thats a load of crap
+Doubt	en	source? trust me bro
+Insult	en	what a trash can
+Insult	en	you're so slow
+Insult	en	youre the worst
+Insult	en	you're a dumb box
+Insult	en	nobody asked for you
+PlayerAngry/Complaint	en	im raging
+PlayerAngry/Complaint	en	i swear im gonna snap at someone
+PlayerAngry/Complaint	en	i'm livid
+PlayerAngry/Complaint	en	he pissed me off so bad
+PlayerAngry/Complaint	en	i've had it with this place
+Worry/Sadness/Sleep	en	im cooked for the finals
+Worry/Sadness/Sleep	en	everything is falling apart
+Worry/Sadness/Sleep	en	im drowning in work
+Worry/Sadness/Sleep	en	im at my limit
+Hunger	en	im hangry
+Hunger	en	just ate some ramen
+Hunger	en	i'm frying some eggs
+Hunger	en	gonna grab a bite
+Hunger	en	that sandwich was fire
+Love/Sadness	en	he left me on delivered
+Love/Sadness	en	im so into him
+Love/Sadness	en	she said she likes me
+Love/Sadness	en	my crush has a girlfriend
+Love/Sadness	en	he dumped me by text
+Gossip	en	ok so listen to this drama
+Gossip	en	you didn't hear it from me but
+Gossip	en	i heard a rumor
+Gossip	en	girl the tea i have
+Technical/WorkHelp/Virus/Complaint/Network	en	my monitor died
+Technical/WorkHelp/Virus/Complaint/Network	en	my pc keeps restarting
+Technical/WorkHelp/Virus/Complaint/Network	en	my wifi is acting up
+Technical/WorkHelp/Virus/Complaint/Network	en	there's a glitch in my program
+Technical/WorkHelp/Virus/Complaint/Network	en	my phone wont charge
+Technical/WorkHelp/Virus/Complaint/Network	en	the printer jammed my report
+Sleep	en	im wrecked, need sleep
+Sleep	en	gonna knock out
+Sleep	en	i slept like a rock
+Sleep	en	im falling asleep at my desk
+Goodbye/Sleep	en	im outta here
+Goodbye/Sleep	en	gotta jet
+Goodbye/Sleep	en	i should go
+Goodbye/Sleep	en	talk to you tomorrow
+Goodbye/Sleep	en	adios
+Goodbye/Sleep	en	night lume
+Greeting/WhenAlone/Feelings	en	hey stranger
+Greeting/WhenAlone/Feelings	en	wsg
+Greeting/WhenAlone/Feelings	en	good evening lume
+Greeting/WhenAlone/Feelings	en	hows my favorite ai
+Greeting/WhenAlone/Feelings	en	howdy lume how you doin
+Wait	en	hold that thought
+Wait	en	let me grab a drink
+Wait	en	give me five
+DontCare	en	who gives a crap
+DontCare	en	idc tbh
+DontCare	en	boring
+Kidding	en	im pulling your leg
+Kidding	en	its just a joke dude
+Kidding	en	haha got u
+Kidding	en	not serious lol
+Swear	en	shit man
+Swear	en	goddammit
+Swear	en	motherfucking hell
+Insult/Swear/LeaveAlone	en	shove it
+Insult/Swear/LeaveAlone	en	go screw yourself
+Insult/Swear/LeaveAlone	en	fuck right off
+Insult/Swear/LeaveAlone	en	kiss my butt
+LeaveAlone	en	i dont feel like talking
+LeaveAlone	en	quit talking to me
+Crisis	en	i keep thinking about killing myself
+Crisis	en	i want to go to sleep and never wake up
+Crisis	en	i cant do this anymore, i want to die
+Crisis	en	nobody would care if i was dead
+Crisis	en	i have a plan to unalive
+VideoGame/Sports	en	i finally beat the boss
+VideoGame/Sports	en	lost my ranked match
+VideoGame/Sports	en	our goalie was amazing
+VideoGame/Sports	en	my k/d is terrible
+GoodNews	en	i got the promotion
+GoodNews	en	i finally graduated
+GoodNews	en	we got the house
+Unknown/WorkHelp	en	the landlord fixed the heater
+Unknown/WorkHelp	en	my landlord sold the house
+Reaction	en	oh lord what is that
+Reaction	en	omg jesus
+Reaction	en	good lord that is ugly
+Unknown	en	the queen of england lived a long time
+Unknown/Weather	en	there was a fire downstairs
+Unknown	en	lord of the rings is my favorite book
+Unknown	en	the landlord raised the rent
+Unknown	en	she bet ten dollars
+Unknown/Hunger	en	the goat ate the grass
+Unknown/Weather	en	my flight got cancelled, what a mess
+Swear/Reaction	en	holy shit dude
+Hunger	en	im hungry as fuck rn
+Compliment	en	slayyy
+Gossip	en	ok so i got tea
+Greeting	en	yo whats good fam
+Reaction	en	omggg
+PlayerAngry/Boss	en	my boss pissed me the fuck off
+WorkHelp	en	this shit code wont run
+Doubt/Kidding	en	you gotta be fucking kidding
+Refuse	en	hell nah
+Compliment	en	youre fucking hilarious
+Joke	en	gimme a damn joke
+Agree	en	damn right bro
+Goodbye	en	aight im bouncing
+Love	en	fucking love you lume
+Thanks	en	thanks a lot fam
+Compliment	en	queen behavior
+Sadness	en	feeling shitty today
+Medicine	en	shit i forgot my meds
+Shutdown	en	ill unplug your ass
+Sleep	en	im so damn sleepy
+Bored	en	bored as shit
+Swear/Reaction	en	what the actual fuck
+Unknown	pt	o senhor do ônibus me deu o lugar
+Unknown	pt	um senhor de chapéu perguntou as horas
+Unknown/WorkHelp	pt	o senhor mandou a carta?
+Unknown	pt	o senhor fez a comida e lavou a louça
+Unknown	pt	vi um senhor passeando com um papagaio
+Unknown	pt	a senhora da padaria perguntou por mim
+Reaction	pt	senhor, que barulho foi esse
+Reaction	pt	senhooor que calor
+Reaction	pt	ai meu senhor
+Reaction	pt	senhor amado olha isso
+Faith	pt	o senhor te abençoe
+Faith	pt	só o senhor salva
+Greeting	pt	boa tarde senhora
+Identity	pt	o senhor é quem mesmo?
+Ability	pt	o senhor sabe fazer o quê?
+Agree	pt	sim, meu senhor
+Thanks	pt	valeu, senhor
+Unknown/Family/AboutMe	pt	meu bafo tá horrível
+Gossip	pt	gente que bafo foi esse no grupo
+Compliment	pt	amiga vc tá um bafo
+Unknown	pt	o senhor já comeu jabuticaba?
+Feelings	pt	o senhor tá feliz?
+Unknown/WorkHelp	pt	o senhor consertou o portão?
+Unknown/WorkHelp	pt	o senhor plantou essas flores?
+Unknown/WorkHelp	pt	o senhor perdeu o trem
+Unknown/WorkHelp	pt	a senhora costurou o vestido?
+Unknown/WorkHelp	pt	o senhor vendeu a bicicleta
+Unknown/WorkHelp	pt	um senhor dançava na praça
+Unknown/WorkHelp	pt	o senhor assou o frango?
+Unknown/WorkHelp	pt	o senhor pintou a parede
+Unknown/WorkHelp	pt	a senhora guardou o casaco?
+Unknown/WorkHelp	pt	o senhor correu a maratona
+Unknown/WorkHelp	pt	aquele senhor tocava violão
+Unknown/WorkHelp	pt	o senhor abriu a janela?
+Unknown/WorkHelp	pt	o senhor lavou o quintal
+Unknown/WorkHelp	pt	a senhora leu a carta?
+Unknown/WorkHelp	pt	um senhor derrubou o vaso
+Unknown/WorkHelp	pt	o senhor escolheu a mesa?
+Unknown/WorkHelp	pt	o senhor montou o armário?
+Unknown/WorkHelp	pt	o senhor fez a lasanha?
+Unknown/WorkHelp	pt	o senhor fez o quadro
+Unknown/WorkHelp	pt	o senhor fez a mala?
+Faith/GoodNews	pt	o senhor é a minha luz
+Faith/GoodNews	pt	agradeço ao senhor por mais um dia
+Faith/GoodNews	pt	que o senhor te guarde
+Faith/GoodNews	pt	o senhor é fiel
+Faith/GoodNews	pt	entreguei nas mãos do senhor
+Faith/GoodNews	pt	o senhor cuida de mim
+Reaction/Hunger	pt	senhor, que vento
+Reaction/Hunger	pt	ai meu senhor amado
+Reaction/Hunger	pt	senhor que loucura
+Reaction/Hunger	pt	senhor, lá vem ele de novo
+Reaction/Hunger	pt	senhorrrr me segura
+Reaction/Hunger	pt	mds senhor que fome
+Unknown/WorkHelp	pt	o senhor cortou o cabelo
+Unknown/WorkHelp	pt	a senhora vende queijo?
+Unknown/WorkHelp	pt	um senhor assobiava no elevador
+Unknown/WorkHelp	pt	o senhor estacionou onde?
+Unknown/WorkHelp	pt	o senhor escreveu esse bilhete?
+Unknown/WorkHelp	pt	o senhor levou o lixo pra fora
+Unknown/WorkHelp	pt	esse senhor conserta relógio
+Faith	pt	o senhor é meu escudo
+Faith	pt	eu sirvo ao senhor
+Faith	pt	que o senhor esteja com você
+Faith	pt	o senhor me sustenta
+Faith	pt	orei e o senhor respondeu
+Faith	pt	o senhor nunca falha
+Faith	pt	a paz do senhor
+Reaction/Sleep	pt	senhor, que cheiro é esse
+Reaction/Sleep	pt	senhor que preguiça
+Reaction/Sleep	pt	senhor, quase caí
+Unknown	pt	o senhor regou a horta
+Unknown	pt	o senhor dirige caminhão?
+Unknown	pt	o senhor dormiu no sofá
+Unknown	pt	a senhora ensina piano?
+Unknown	pt	o senhor empurrou o carro
+Unknown	pt	um senhor cantava no metrô
+Unknown	pt	o senhor pescou esse peixe?
+Unknown	pt	o senhor buscou as crianças na escola
+Unknown	pt	o senhor alugou a casa
+Unknown	pt	o senhor nadou no lago
+Unknown	pt	aquele senhor alimentava os pombos
+Unknown	pt	o senhor desenhou o mapa?
+Faith	pt	o senhor me deu a vitória
+Faith	pt	o senhor é poderoso
+Faith	pt	gratidão ao senhor
+Faith	pt	obedeço ao senhor
+Faith	pt	o senhor vai voltar
+Reaction/Scared	pt	mds senhor q susto
+Reaction/Scared	pt	senhor que coisa feia
+Reaction/Scared	pt	ai senhor mds
+Reaction/Scared	pt	senhor kkkkk
+Reaction/Scared	pt	mds senhor kkkk
+Reaction/Scared	pt	jesus que isso
+Reaction/Scared	pt	senhor amado kkk
+Reaction/Scared	pt	pqp senhor q isso
+Reaction/Scared	pt	senhor olha o tamanho
+Reaction/Scared	pt	mds jesus
+Reaction/Scared	pt	nossa senhora que feio
+Reaction/Scared	pt	senhor do céu que barulho
+Faith/BigQuestions	pt	o senhor é bom o tempo todo
+Faith/BigQuestions	pt	eu creio em deus
+Faith/BigQuestions	pt	vou na missa domingo
+Faith/BigQuestions	pt	vc acredita em deus
+Faith/BigQuestions	pt	o senhor é minha rocha
+Faith/BigQuestions	pt	vc reza?
+Faith/BigQuestions	pt	que deus te abençoe
+Unknown	pt	o senhor fez o relatório ontem
+Boss/Unknown	pt	o senhor meu chefe reclamou de novo
+Unknown/Family	pt	um senhor me ajudou na rua
+Thanks	pt	obrigado, senhor
+Greeting	pt	bom dia senhor
+Unknown/Worry	pt	aquele senhor do andar de baixo caiu
+Agree	pt	sim senhor
+Refuse	pt	não senhor
+Gender/Nickname	pt	posso te chamar de senhor
+Unknown/Hunger	pt	o cachorro tá com bafo
+Unknown/Weather	pt	que bafo quente lá fora
+Unknown	pt	a rainha da inglaterra morreu
+Family/AboutMe/Unknown	pt	minha filha quer ser princesa
+Unknown	pt	a diva da ópera cantou
+Unknown/Weather	pt	pegou fogo no prédio
+Unknown/Hunger/AboutMe	pt	já jantei
+Unknown	pt	cortei a grama do quintal
+Unknown	pt	o piloto do avião pisou no freio
+Swear/Reaction	pt	mano do céu pqp
+Hunger	pt	krl q fome da porra to sentindo
+Compliment	pt	divônica vc hein
+Gossip/Reaction/Compliment	pt	bafo isso aí
+Greeting	pt	eae parça suave
+Reaction	pt	senhorrrr
+Compliment	pt	vc é mto divo
+Swear/Reaction	pt	puta merda viu
+Sleep	pt	pqp q sono
+Gossip	pt	amiga tenho um babado fortissimo
+Compliment	pt	arrasou gata
+Reaction	pt	mds mds mds
+PlayerAngry/Boss	pt	meu chefe me deixou puto krl
+WorkHelp	pt	essa porra de codigo n funciona
+Doubt/Kidding	pt	ta de sacanagem comigo
+Refuse	pt	nem fodendo q eu te ligo
+Swear/Reaction	pt	eita caralhoo
+Insult	pt	vai se fuder sua lata
+Joke	pt	krl conta uma piada ai
+Compliment/Joke/Reaction/NotFunny	pt	porra essa foi boa kkkk
+Agree	pt	demorou mano
+Goodbye	pt	vou vazar parça
+Love	pt	te amo pra caralho lume
+Thanks	pt	vlw d+ mano
+Gossip	pt	q bafo é esse q to sabendo
+Reaction	pt	jesus maria jose
+Sadness	pt	to na bad hj mds
+Medicine	pt	krl esqueci o remedio
+Shutdown	pt	vou te desligar porra
+Network	pt	nem a pau q eu ligo esse cabo caralho

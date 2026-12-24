@@ -12,6 +12,7 @@ namespace UnityEngine
     public class SerializeField : Attribute { }
     public class HideInInspector : Attribute { }
     public class TooltipAttribute : Attribute { public TooltipAttribute(string text) { } }
+    public sealed class RangeAttribute : Attribute { public RangeAttribute(float min, float max) { } }
     public class TextAreaAttribute : Attribute { public TextAreaAttribute(int min, int max) { } }
     public class CreateAssetMenuAttribute : Attribute { public string fileName, menuName; }
     public class AddComponentMenu : Attribute { public AddComponentMenu(string path) { } }

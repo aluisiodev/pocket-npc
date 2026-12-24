@@ -181,7 +181,7 @@ namespace PocketNpc.Editor
             topicScroll = EditorGUILayout.BeginScrollView(topicScroll);
             if (chosen < 0 || topics.arraySize == 0)
             {
-                foreach (string field in new[] { "characterName", "language", "askWhich", "condolences", "help" }) EditorGUILayout.PropertyField(edited.FindProperty(field));
+                foreach (string field in new[] { "characterName", "language", "askWhich", "condolences", "help", "sureEnough", "staysOnTopic" }) EditorGUILayout.PropertyField(edited.FindProperty(field));
                 if (character.Help != character.help && !string.IsNullOrWhiteSpace(character.help)) EditorGUILayout.HelpBox("Players will read: " + character.Help, MessageType.Info);
                 if (string.IsNullOrWhiteSpace(character.help)) EditorGUILayout.HelpBox("Say where a player in danger can find real help.", MessageType.Error);
                 EditorGUILayout.EndScrollView();
