@@ -21,7 +21,15 @@ O exemplo que vem no pacote está em inglês. O personagem também entende portu
 
 Feito para a Unity 2021.3 ou mais nova. Testado na Unity 2021.3 e na 6.7, no editor e em jogos exportados para Windows com Mono e IL2CPP.
 
-Em **Window > Package Manager**, aperte **+**, escolha **Add package from git URL** e cole:
+**Pelo OpenUPM**, onde a Unity mostra as versões novas e atualiza com um clique. Com a [linha de comando do OpenUPM](https://openupm.com/docs/getting-started.html):
+
+```
+openupm add com.aluisiodev.pocket-npc
+```
+
+Ou à mão: em **Edit > Project Settings > Package Manager**, adicione um scoped registry chamado `OpenUPM`, com a URL `https://package.openupm.com` e o scope `com.aluisiodev`. Depois, em **Window > Package Manager**, abra **My Registries** e instale o Pocket NPC.
+
+**Pelo GitHub:** em **Window > Package Manager**, aperte **+**, escolha **Add package from git URL** e cole:
 
 ```
 https://github.com/aluisiodev/pocket-npc.git#v0.3.0

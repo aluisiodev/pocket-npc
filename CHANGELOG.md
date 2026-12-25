@@ -2,6 +2,7 @@
 
 ## Not released yet
 
+- On OpenUPM: the README shows how to install and update from there.
 - A demo in the browser: an inn with Mira and Pip, a pocket dragon, and a guest book that shows what the package understood. Visitors who tick a box send what they type, to help the package understand people better.
 - 77 test messages were also in the phrases, or differed only by an accent, a comma or a hyphen: they left `Tests~/data`, and the test now checks for it. The numbers stay about the same.
 - The README says that indirect ways of talking about a death are often missed.

@@ -19,7 +19,15 @@ Open-source AI for game characters, **already trained**. Your player types anyth
 
 Made for Unity 2021.3 or newer. Tested in Unity 2021.3 and 6.7, in the editor and in Windows builds with Mono and IL2CPP. If it fails in your version, please open an issue.
 
-In **Window > Package Manager**, press **+**, choose **Add package from git URL** and paste:
+**From OpenUPM**, where Unity shows new versions and updates them with a click. With the [OpenUPM command line](https://openupm.com/docs/getting-started.html):
+
+```
+openupm add com.aluisiodev.pocket-npc
+```
+
+Or by hand: in **Edit > Project Settings > Package Manager**, add a scoped registry named `OpenUPM`, with the URL `https://package.openupm.com` and the scope `com.aluisiodev`. Then, in **Window > Package Manager**, open **My Registries** and install Pocket NPC.
+
+**From GitHub:** in **Window > Package Manager**, press **+**, choose **Add package from git URL** and paste:
 
 ```
 https://github.com/aluisiodev/pocket-npc.git#v0.3.0
