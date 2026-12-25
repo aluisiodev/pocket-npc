@@ -14,7 +14,7 @@ header{display:flex;justify-content:space-between;align-items:center;gap:12px;fl
 h1,h2{font:400 32px/1.05 Workbench,monospace;margin:0}h2{font-size:24px}
 p{margin:0}
 #intro{max-width:70ch}
-#play{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:14px;height:calc(100dvh - 190px);min-height:480px;max-height:760px}
+#play{display:grid;grid-template-columns:minmax(0,1fr) 320px;grid-template-rows:minmax(0,1fr);gap:14px;height:calc(100dvh - 190px);min-height:480px;max-height:760px}
 .case{background:var(--case);border-radius:18px 18px 26px 26px;padding:18px;box-shadow:inset 0 3px #cfc6b2,inset 0 -8px #7d7566;display:flex}
 .screen{flex:1;background:var(--screen);border-radius:14px;box-shadow:inset 0 0 0 3px #2a2721;padding:14px;display:flex;flex-direction:column;gap:10px}
 .face{display:flex;gap:14px;align-items:center;border-bottom:2px solid var(--line);padding-bottom:10px}
@@ -40,7 +40,7 @@ aside p,.soft{color:var(--soft);font-size:15px}
 #guesses{display:grid;gap:8px;margin:0;padding:0;list-style:none;font-size:15px}
 #guesses span{display:flex;justify-content:space-between;gap:10px}
 footer{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.go{text-decoration:none;display:inline-flex;align-items:center}
-@media(max-width:820px){#play{grid-template-columns:minmax(0,1fr);height:auto;max-height:none}.case{height:calc(100dvh - 40px);max-height:640px}aside{overflow:visible}}
+@media(max-width:820px){#play{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;height:auto;max-height:none}.case{height:calc(100dvh - 40px);max-height:640px}aside{overflow:visible}}
 @media(max-width:480px){h1{font-size:26px}.case{padding:12px 12px 16px}.screen{padding:10px}.face{padding-bottom:6px}.face img{width:64px;height:64px}#intro{font-size:15px}}
 </style></head><body><main>
 <header><h1 id="title"></h1><div><button id="en" type="button">English</button> <button id="pt" type="button">Português</button></div></header>
