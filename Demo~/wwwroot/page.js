@@ -6,7 +6,7 @@ const TEXT = {
     title: 'The Last Lantern', intro: 'Talk to Mira, the innkeeper, or to Pip, the dragon on the counter. Type anything: Pocket NPC works out what you mean and picks a line written by hand. No generative AI, no server.',
     first: {Mira: "Come in, come in. Close the door, the cold is free but the fire isn't.", Pip: 'Psst. Down here. Next to the beer.'},
     hint: 'say something…', send: 'Say', loading: 'lighting the fire…', failed: 'The inn did not open. Reload the page.', with: 'Talk to', you: 'You',
-    tries: {Mira: ['do you have a room?', 'tell me about the dragon', 'what can i eat here?', 'any gossip?'], Pip: ['are you a real dragon?', 'give me a coin', 'what do you eat?', 'tell me a joke']},
+    tries: {Mira: ['do you have a room?', 'tell me about the dragon', 'what is on the menu?', 'any gossip?'], Pip: ['are you a real dragon?', 'give me a coin', 'what do you eat?', 'tell me a joke']},
     panel: 'Guest book', label: 'What was understood', others: 'Best guesses of the model', nothing: 'Say something and watch this page.', sure: n => `${n}% sure`, rule: 'A rule decided, not the model.',
     lost: 'Not sure enough to answer', missing: who => `Understood, but nobody wrote lines about it for ${who}.`, how: 'In your game, the characters, topics and lines are yours. This is the same code that runs in Unity.',
     get: 'Get Pocket NPC free on GitHub', private: 'Nothing you type leaves this page.'
