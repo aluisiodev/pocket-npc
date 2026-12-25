@@ -12,6 +12,7 @@ using PocketNpc.Editor;
 using UnityEngine;
 
 // To measure how well it reads (measurements.md): dotnet run -c Release -- measure
+// To train the model of the page in Demo~: dotnet run -c Release -- demo
 // To put new topic names into the built-in model and the sample after replacing them: dotnet run -c Release -- names
 string package = Directory.GetCurrentDirectory();
 while (!File.Exists(Path.Combine(package, "package.json"))) package = Path.GetDirectoryName(package) ?? throw new Exception("Run this inside the package folder.");
@@ -27,6 +28,15 @@ if (args.Contains("names"))
     File.WriteAllBytes(builtIn, WordReader.WithIntents(File.ReadAllBytes(builtIn), builtInTopics, info.RootElement.GetProperty("minScore").GetSingle()));
     string hers = Path.Combine(sample, "Innkeeper model.bytes");
     File.WriteAllBytes(hers, WordReader.WithIntents(File.ReadAllBytes(hers), ReadCharacter(Path.Combine(sample, "Innkeeper.asset")).intents));
+    return 0;
+}
+
+if (args.Contains("demo"))
+{
+    var taught = PhraseBook.Read(Path.Combine(package, "Demo~", "phrases.tsv")).ToList();
+    var (trained, topics) = Trainer.Train(PhraseBook.Together(taught, PhraseBook.FromPackage()));
+    File.WriteAllBytes(Path.Combine(package, "Demo~", "wwwroot", "model.bytes"), WordReader.WithIntents(trained, topics));
+    Console.WriteLine($"The demo's model is ready: {Trainer.Misread(new WordReader(trained, topics), topics, taught).Count} of {taught.Count} phrases misread");
     return 0;
 }
 

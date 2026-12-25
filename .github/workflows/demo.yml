@@ -1,0 +1,31 @@
+name: Demo
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: demo
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 8.0.x
+      - run: dotnet run -c Release -- demo
+        working-directory: Tests~
+      - run: dotnet publish -c Release -o "$RUNNER_TEMP/demo"
+        working-directory: Demo~
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/demo/wwwroot
+      - id: publish
+        uses: actions/deploy-pages@v4

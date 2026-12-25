@@ -2,6 +2,7 @@
 
 ## Not released yet
 
+- A demo in the browser: Pip, a pocket dragon, and a panel that shows what the package understood.
 - 77 test messages were also in the phrases, or differed only by an accent, a comma or a hyphen: they left `Tests~/data`, and the test now checks for it. The numbers stay about the same.
 - The README says that indirect ways of talking about a death are often missed.
 - About 0.3.0: the README used to cite 1,780 real messages. They belong to other people and cannot be published, so nobody could repeat that number, and it left.

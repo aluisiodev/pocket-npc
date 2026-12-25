@@ -1,2 +1,5 @@
 Tests~/bin/
 Tests~/obj/
+Demo~/bin/
+Demo~/obj/
+Demo~/wwwroot/model.bytes
