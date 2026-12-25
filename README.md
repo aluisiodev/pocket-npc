@@ -4,7 +4,7 @@
 
 Open-source AI for game characters, **already trained**. Your player types anything, and the character understands what it is about and answers with a line **you** wrote.
 
-**[Talk to Pip in your browser](https://aluisiodev.github.io/pocket-npc/)**, without installing anything.
+**[Talk to Mira and Pip in your browser](https://aluisiodev.github.io/pocket-npc/)**, without installing anything.
 
 ![A player types to Mira, the innkeeper of the sample, and she answers](Documentation~/talk.gif)
 

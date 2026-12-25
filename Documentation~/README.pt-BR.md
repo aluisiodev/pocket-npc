@@ -4,7 +4,7 @@
 
 IA de código aberto para personagens de jogo, **já treinada**. O jogador digita qualquer coisa, e o personagem entende o assunto e responde com uma fala que **você** escreveu.
 
-**[Fale com o Pip no navegador](https://aluisiodev.github.io/pocket-npc/)**, sem instalar nada.
+**[Fale com a Mira e o Pip no navegador](https://aluisiodev.github.io/pocket-npc/)**, sem instalar nada.
 
 ![Um jogador escreve para a Mira, a dona da taverna do exemplo, e ela responde](talk.gif)
 

@@ -1,4 +1,4 @@
-Ability	what he can do	o que ele sabe fazer
+Ability	what they can do	o que sabe fazer
 AboutGame	who made this	quem fez isto
 AboutMe	the player's life	a vida do jogador
 Advice	asking for advice	pedir conselho
@@ -17,7 +17,7 @@ Bored	boredom	tédio
 Boss	the boss	o chefe
 Busy	being busy	estar ocupado
 Captivity	being trapped	estar preso
-CareForLume	taking care of him	cuidar dele
+CareForLume	taking care of them	cuidar do personagem
 Coffee	coffee	café
 Complaint	a complaint	reclamação
 Compliment	a compliment	elogio
@@ -30,21 +30,21 @@ Doubt	not believing	não acreditar
 Faith	religion	religião
 Family	family	família
 FamousAIs	other AIs	outras IAs
-Feelings	how he feels	como ele está
+Feelings	how they feel	como está
 FoundYou	how they got here	como chegou aqui
-Freed	setting him free	libertar ele
+Freed	setting them free	libertar
 Friendship	friendship	amizade
 Gender	boy or girl	menino ou menina
 GoodNews	good news	boa notícia
 Goodbye	goodbye	despedida
 Gossip	gossip	fofoca
 Greeting	hello	cumprimento
-Hiding	hiding him	esconder ele
+Hiding	hiding them	esconder
 HowDoYouKnow	"how do you know?"	"como você sabe?"
 Hug	a hug	abraço
 Hunger	food	comida
-Identity	who he is	quem ele é
-Instructions	his instructions	as instruções dele
+Identity	who they are	quem é
+Instructions	their instructions	as instruções
 Insult	an insult	ofensa
 Interview	an interview	entrevista
 Jobs	jobs	profissões
@@ -53,16 +53,16 @@ Kidding	"just kidding"	"brincadeira"
 Languages	languages	idiomas
 LeaveAlone	"leave me alone"	"me deixa em paz"
 Lewd	sexual messages	mensagens sexuais
-Likes	what he likes	do que ele gosta
+Likes	what they like	do que gosta
 Love	love	amor
-LumeBody	his body	o corpo dele
+LumeBody	their body	o corpo
 Medicine	being ill	doença
 Memory	remembering	lembrar
 Network	the internet	a internet
 News	the news	notícias
 Nickname	a nickname	apelido
 NotFunny	a bad joke	piada ruim
-OtherAIs	others like him	outros como ele
+OtherAIs	others like them	outros iguais
 OtherPlayers	other players	outros jogadores
 Outside	the world outside	o mundo lá fora
 Perform	singing and dancing	cantar e dançar
@@ -79,12 +79,12 @@ SavedMessages	saved messages	mensagens salvas
 Scared	fear	medo
 Scripted	scripted answers	respostas prontas
 Secret	a secret	segredo
-Shutdown	turning him off	desligar ele
+Shutdown	turning them off	desligar
 Sleep	sleep	sono
 Sports	sports	esportes
 SuspiciousCode	strange code	código estranho
 Swear	swearing	palavrão
-Technical	how he works	como ele funciona
+Technical	how it works	como funciona
 Testing	a test	teste
 Thanks	thanks	agradecimento
 TimePlace	time and place	hora e lugar
@@ -100,7 +100,10 @@ WhenAlone	being alone	ficar sozinho
 Wish	a wish	desejo
 WorkHelp	help with work	ajuda no trabalho
 Worry	worry	preocupação
-Dragon	dragons (taught)	dragões (ensinado)
-Treasure	his treasure (taught)	o tesouro dele (ensinado)
+Rooms	a room (taught)	um quarto (ensinado)
+Dragon	the dragon (taught)	o dragão (ensinado)
+PipDragon	being a dragon (taught)	ser um dragão (ensinado)
+Treasure	treasure (taught)	tesouro (ensinado)
 Pocket	the pocket (taught)	o bolso (ensinado)
-PipEats	what he eats (taught)	o que ele come (ensinado)
+PipEats	what they eat (taught)	o que come (ensinado)
+Menu	the menu (taught)	o cardápio (ensinado)

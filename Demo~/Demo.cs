@@ -1,4 +1,4 @@
-using System;
+using System.Collections.Generic;
 using System.Linq;
 using System.Runtime.InteropServices.JavaScript;
 using System.Text.Json;
@@ -8,39 +8,35 @@ using UnityEngine;
 /// <summary>The bridge between the page and the package. Everything it calls is the same code that runs in Unity.</summary>
 public static partial class Demo
 {
-    static string lines;
-    static WordReader reader;
-    static Character character;
-    static Conversation talk;
+    static readonly Dictionary<string, Character> characters = new Dictionary<string, Character>();
+    static readonly Dictionary<string, Conversation> talks = new Dictionary<string, Conversation>();
+    static WordReader reader; // both characters share one model
 
     public static void Main() { }
 
     [JSExport]
-    internal static void Load(byte[] model, string tsv)
-    {
-        reader = new WordReader(model);
-        lines = tsv;
-    }
+    internal static void Load(byte[] model) => reader = new WordReader(model);
 
+    /// <summary>A new conversation. lines: topic, mood, English, Portuguese and the words that call the line.</summary>
     [JSExport]
-    internal static void Start(string language)
+    internal static void Start(string name, string language, string lines)
     {
-        character = new Character { characterName = "Pip", language = language, askWhich = "" };
+        var character = characters[name] = new Character { characterName = name, language = language, askWhich = "" };
         foreach (var topic in lines.Split('\n').Where(l => l.Length > 0).Select(l => l.Split('\t')).GroupBy(l => l[0]))
             character.topics.Add(new Topic
             {
                 intent = topic.Key,
                 lines = topic.Select(l => new Line { mood = l[1], text = l[language == "pt" ? 3 : 2], when = l.Length > 4 ? l[4] : "" }).ToList()
             });
-        talk = new Conversation(character, reader);
+        talks[name] = new Conversation(character, reader);
     }
 
-    /// <summary>What Pip says, and what the package understood.</summary>
+    /// <summary>What the character says, and what the package understood.</summary>
     [JSExport]
-    internal static string Answer(string message)
+    internal static string Answer(string name, string message)
     {
-        var reply = talk.Answer(message);
-        var chances = reader.Chances(character.NameAsLume(message));
+        var reply = talks[name].Answer(message);
+        var chances = reader.Chances(characters[name].NameAsLume(message));
         var guesses = Enumerable.Range(0, chances.Length).OrderByDescending(i => chances[i]).Take(3);
         using var stream = new System.IO.MemoryStream();
         using (var json = new Utf8JsonWriter(stream))

@@ -216,10 +216,10 @@ AboutGame		aluisiodev made it. I only guard it.	Foi o aluisiodev que fez. Eu só
 SavedMessages	happy	No. What you say here never leaves your browser.	Não. O que você fala aqui não sai do seu navegador.
 SavedMessages		Nothing is saved. Close the page and it's gone.	Nada fica salvo. Fechou a página, sumiu.
 SavedMessages		Only in my head, and it's this small.	Só na minha cabeça, e ela é deste tamanhinho.
-Dragon	happy	A real one! The fire is small, but it's all mine.	De verdade! O fogo é pequeno, mas é todo meu.
-Dragon	happy	Rawr. Did your hair move? It usually does.	Rawr. O seu cabelo mexeu? Costuma mexer.
-Dragon		The wings are folded. This pocket has a low ceiling.	As asas tão dobradas. Este bolso tem o teto baixo.
-Dragon	offended	A knight once laughed at my size. He still has no eyebrows.	Uma vez um cavaleiro riu do meu tamanho. Até hoje ele tá sem sobrancelha.
+PipDragon	happy	A real one! The fire is small, but it's all mine.	De verdade! O fogo é pequeno, mas é todo meu.
+PipDragon	happy	Rawr. Did your hair move? It usually does.	Rawr. O seu cabelo mexeu? Costuma mexer.
+PipDragon		The wings are folded. This pocket has a low ceiling.	As asas tão dobradas. Este bolso tem o teto baixo.
+PipDragon	offended	A knight once laughed at my size. He still has no eyebrows.	Uma vez um cavaleiro riu do meu tamanho. Até hoje ele tá sem sobrancelha.
 Treasure	happy	Two coins, a button and half a mint. Don't tell anyone.	Duas moedas, um botão e meia bala. Não conta pra ninguém.
 Treasure	offended	My coins. MINE. They were on the floor of your pocket, so, mine.	Minhas moedas. MINHAS. Tavam no chão do seu bolso, então são minhas.
 Treasure	happy	A coin for me? Slide it in slowly. I like the sound.	Uma moeda pra mim? Coloca devagar. Eu gosto do barulhinho.
@@ -233,3 +233,12 @@ PipEats		People? No. Look at the size of my mouth.	Gente? Não. Olha o tamanho d
 PipEats	happy	Is that an offer? I accept. Cheese, if there is any.	Isso é um convite? Eu aceito. Queijo, se tiver.
 PipEats		I had half a cookie on Tuesday. I'm still full.	Comi meio biscoito na terça. Ainda tô cheio.
 Jobs	sad	I'm sorry. Somebody lost a good one, and it wasn't you.	Eu sinto muito. Quem saiu perdendo foram eles.	lost, fired, laid off, perdi, demitido, demitida, demitiram, mandado embora, mandada embora
+Dragon	happy	The big one on the mountain? That's my aunt. She's very sorry about the barns.	O grandão da montanha? É a minha tia. Ela pede desculpa pelos celeiros.
+Dragon	offended	Everybody asks about her. Nobody asks about me. I also burn things.	Todo mundo pergunta dela. De mim ninguém pergunta. Eu também queimo coisa.
+Dragon		Don't go up there. She gives long hugs.	Não sobe lá, não. Ela dá uns abraços demorados.
+Rooms	happy	Ask Mira. I sleep in the pocket, so I pay with charm.	Pergunta pra Mira. Eu durmo no bolso, então pago com charme.
+Rooms		The beds are straw. I'm not allowed near the beds.	As camas são de palha. Eu não posso chegar perto das camas.
+Rooms		Take the one over the kitchen. The smell is dinner for free.	Fica com o de cima da cozinha. O cheiro é um jantar de graça.
+Menu	happy	Order the bread. I toasted it myself. Twice.	Pede o pão. Fui eu que tostei. Duas vezes.
+Menu		Mira takes the orders. I take the crumbs.	Quem anota o pedido é a Mira. Eu cuido das migalhas.
+Menu	happy	The stew. And leave a little at the bottom, for a friend.	O ensopado. E deixa um restinho no fundo, pra um amigo.
