@@ -48,6 +48,7 @@ aside p{color:var(--faded);font-size:15px}
 #guesses{display:grid;gap:8px;margin:4px 0 0;padding:0;list-style:none;font-size:15px}
 #guesses span{display:flex;justify-content:space-between;gap:10px}
 footer{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;color:var(--soft);font-size:15px}.go{text-decoration:none;display:inline-flex;align-items:center;font-size:17px}
+footer label{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer;color:var(--ink);flex:1 1 320px}#share{flex:none;width:24px;height:24px;margin:0;accent-color:var(--fire)}
 @media(max-width:860px){#play{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){body{padding:10px}h1{font-size:36px}#intro{font-size:15px}#scene{aspect-ratio:176/116}#stage{position:absolute;height:100%;aspect-ratio:256/116;right:0}#log{height:230px}}
 @media(min-width:561px){#stage{position:absolute;inset:0}}
@@ -68,5 +69,5 @@ footer{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;color:var(--
 <div><p id="others"></p><ul id="guesses"></ul></div>
 <p id="how"></p></aside>
 </div>
-<footer><a class="go" id="get" href="https://github.com/aluisiodev/pocket-npc"></a><span id="private"></span></footer>
+<footer><a class="go" id="get" href="https://github.com/aluisiodev/pocket-npc"></a><label><input id="share" type="checkbox" autocomplete="off"><span id="consent"></span></label><span id="shared" role="status"></span><span id="private"></span></footer>
 </main><script type="module" src="page.js"></script></body></html>

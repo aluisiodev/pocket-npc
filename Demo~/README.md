@@ -4,7 +4,7 @@ The Last Lantern, an inn in a web page: https://aluisiodev.github.io/pocket-npc/
 
 Visitors talk to Mira, the innkeeper of the sample, or to Pip, the small dragon on the counter. The guest book shows what the package understood.
 
-The page runs the package's own C# (`Runtime/`) in the browser, without Unity and without a server. `Tests~/UnityStandIns.cs` takes the place of the few parts of Unity it needs. Nothing the visitor types leaves the page.
+The page runs the package's own C# (`Runtime/`) in the browser, without Unity and without a server. `Tests~/UnityStandIns.cs` takes the place of the few parts of Unity it needs. Nothing the visitor types leaves the page, unless the visitor ticks the box under the inn. Then what they type, and the topic it got, goes to the server of [lume-playtest](https://github.com/aluisiodev/lume-playtest), which erases the names it finds. Messages where someone may be in danger are never sent, and unticking the box deletes the rest.
 
 - `wwwroot/mira.tsv` and `wwwroot/pip.tsv`: their lines. Topic, mood, English, Portuguese and, sometimes, the words that call the line.
 - `phrases.tsv`: the topics they were taught, the same way you teach yours. Both share one model.
