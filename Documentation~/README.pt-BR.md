@@ -4,6 +4,8 @@
 
 IA de código aberto para personagens de jogo, **já treinada**. O jogador digita qualquer coisa, e o personagem entende o assunto e responde com uma fala que **você** escreveu.
 
+**[Fale com a Mira e o Pip no navegador](https://aluisiodev.github.io/pocket-npc/)**, sem instalar nada.
+
 ![Um jogador escreve para a Mira, a dona da taverna do exemplo, e ela responde](talk.gif)
 
 O exemplo que vem no pacote está em inglês. O personagem também entende português, e as falas são as que você escrever.

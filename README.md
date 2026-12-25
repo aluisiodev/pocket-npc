@@ -4,6 +4,8 @@
 
 Open-source AI for game characters, **already trained**. Your player types anything, and the character understands what it is about and answers with a line **you** wrote.
 
+**[Talk to Mira and Pip in your browser](https://aluisiodev.github.io/pocket-npc/)**, without installing anything.
+
 ![A player types to Mira, the innkeeper of the sample, and she answers](Documentation~/talk.gif)
 
 - **It already recognizes 100 topics.** Your character answers the ones you write lines for. Hello, jokes, insults, "are you alive?", food, the weather... in English and Brazilian Portuguese, the way people really type: slang, typos and swear words included.

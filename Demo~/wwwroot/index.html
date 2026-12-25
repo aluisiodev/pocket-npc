@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Pocket NPC: The Last Lantern</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Game characters that understand what you type, with no generative AI and no server.">
+<link rel="icon" href="pip-normal.png">
+<style>
+@font-face{font-family:DotGothic16;src:url(dotgothic16.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Jacquard;src:url(jacquard12.woff2) format("woff2");font-display:swap}
+:root{color-scheme:dark;--night:#1c1016;--wood:#4b2d23;--plank:#5f3a27;--edge:#a8744c;--ink:#f4e6cc;--soft:#d3b595;--fire:#ff9b54;--paper:#ecdcb8;--pen:#3a2118;--faded:#6b4a35;--green:#3f7a5a;--red:#a8402f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--night);color:var(--ink);font:17px/1.5 DotGothic16,monospace;padding:14px 16px}
+main{width:100%;max-width:1120px;margin:auto;display:grid;gap:12px}
+h1,h2{font-family:Jacquard,serif;font-weight:400;line-height:1;margin:0}h1{font-size:46px;color:#ffd27a}h2{font-size:34px}
+p{margin:0}
+header{display:flex;justify-content:space-between;align-items:center;gap:8px 16px;flex-wrap:wrap}
+button,.go{font:inherit;color:var(--ink);background:var(--wood);border:2px solid var(--edge);min-height:44px;min-width:44px;padding:4px 12px;cursor:pointer}
+button:hover,button[aria-pressed=true]{background:#7a4d35;border-color:#ffd27a}
+button:disabled,input:disabled{opacity:.6;cursor:default}
+:focus-visible{outline:3px solid #ffd27a;outline-offset:2px}
+#play{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:14px;align-items:stretch}
+#inn{border:4px solid var(--plank);outline:2px solid #0e080b;background:var(--night);display:flex;flex-direction:column}
+#scene{position:relative;overflow:hidden;aspect-ratio:256/116;flex:none}
+#scene img,#fire{image-rendering:pixelated;position:absolute;display:block}
+#mira{inset:0;width:100%;height:100%}
+#pip{width:12.5%;left:67.5%;top:55%}
+#fire{left:10.2%;top:56.9%;width:17.19%;height:25.86%;background:url(fire.png) 0 0/400% 100%;animation:burn .56s steps(4) infinite}
+@keyframes burn{to{background-position:133.33% 0}}
+@media(prefers-reduced-motion:reduce){#fire{animation:none}}
+#scene button{position:absolute;background:none;border:0;padding:0}
+#pick-mira{left:42%;top:10%;width:23%;height:72%}#pick-pip{left:66.5%;top:54%;width:14%;height:28%}
+#talk{background:var(--plank);border-top:4px solid var(--edge);padding:12px 14px;display:flex;flex-direction:column;gap:10px}
+#who{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#log{background:var(--night);border:2px solid #0e080b;padding:10px 12px;height:164px;overflow-y:auto;overflow-wrap:anywhere}
+#log>div{margin-bottom:8px}
+#log b{font-weight:400;color:#ffd27a}#log .Pip b{color:#9be08a}
+.me{color:var(--soft)}
+.help{border:2px solid var(--fire);padding:10px 12px;font-family:system-ui,sans-serif}
+#try{display:flex;flex-wrap:wrap;gap:6px}#try button{font-size:14px;padding:0 10px}
+form{display:flex;gap:8px}
+form input{flex:1;background:var(--night);color:var(--ink);border:2px solid var(--edge);font:inherit;padding:0 12px;height:48px}
+form input::placeholder{color:var(--soft);opacity:1}
+form button,form button:hover,.go{background:var(--fire);border-color:#ffd27a;color:#1b1206}
+aside{background:var(--paper);color:var(--pen);padding:18px;display:flex;flex-direction:column;gap:14px;border:4px solid #c9a978;outline:2px solid #0e080b;box-shadow:inset 0 0 0 2px #d8c08a}
+aside p{color:var(--faded);font-size:15px}
+#topic{font-size:23px;line-height:1.25;overflow-wrap:anywhere}
+.bar{height:12px;background:#d3bd90}.bar i{display:block;height:100%;background:var(--green)}
+.unsure+div .bar i{background:var(--red)}
+#guesses{display:grid;gap:8px;margin:4px 0 0;padding:0;list-style:none;font-size:15px}
+#guesses span{display:flex;justify-content:space-between;gap:10px}
+footer{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;color:var(--soft);font-size:15px}.go{text-decoration:none;display:inline-flex;align-items:center;font-size:17px}
+@media(max-width:860px){#play{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){body{padding:10px}h1{font-size:36px}#intro{font-size:15px}#scene{aspect-ratio:176/116}#stage{position:absolute;height:100%;aspect-ratio:256/116;right:0}#log{height:230px}}
+@media(min-width:561px){#stage{position:absolute;inset:0}}
+</style></head><body><main>
+<header><h1 id="title"></h1><div><button id="en" type="button">English</button> <button id="pt" type="button">Português</button></div></header>
+<p id="intro"></p>
+<div id="play">
+<div id="inn">
+<div id="scene"><div id="stage"><img id="mira" src="mira-normal.png" alt=""><div id="fire"></div><img id="pip" src="pip-normal.png" alt=""><button id="pick-mira" type="button" tabindex="-1" aria-hidden="true"></button><button id="pick-pip" type="button" tabindex="-1" aria-hidden="true"></button></div></div>
+<div id="talk">
+<div id="who"><span id="with"></span><button id="to-mira" type="button">Mira</button><button id="to-pip" type="button">Pip</button><span id="state" role="status"></span></div>
+<div id="log" aria-live="polite"></div>
+<div id="try"></div>
+<form id="form"><input id="text" autocomplete="off" maxlength="200" disabled><button id="send" disabled></button></form>
+</div></div>
+<aside><h2 id="panel"></h2>
+<div id="read"><p id="label"></p><div id="topic"></div><p id="sure"></p></div>
+<div><p id="others"></p><ul id="guesses"></ul></div>
+<p id="how"></p></aside>
+</div>
+<footer><a class="go" id="get" href="https://github.com/aluisiodev/pocket-npc"></a><span id="private"></span></footer>
+</main><script type="module" src="page.js"></script></body></html>

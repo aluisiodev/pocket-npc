@@ -1,0 +1,470 @@
+intent	language	text
+Rooms	en	do you have a room
+Rooms	en	do you have any rooms left
+Rooms	en	I need a room for the night
+Rooms	en	can I sleep here tonight
+Rooms	en	how much for a room
+Rooms	en	how much is a night
+Rooms	en	whats the price of a bed
+Rooms	en	got any beds free
+Rooms	en	is there somewhere I can stay
+Rooms	en	I'd like to rent a room
+Rooms	en	a room for two please
+Rooms	en	do you have vacancies
+Rooms	en	can I stay here
+Rooms	en	is the inn full
+Rooms	en	I want to spend the night
+Rooms	en	which room is mine
+Rooms	en	wheres my room
+Rooms	en	can I get the key to my room
+Rooms	en	what floor is my room on
+Rooms	en	is breakfast included with the room
+Rooms	en	do the rooms have a bath
+Rooms	en	are the beds comfortable
+Rooms	en	can I see the room first
+Rooms	en	ill take the room
+Rooms	en	too expensive, do you have a cheaper room
+Rooms	en	can I stay for a week
+Rooms	en	I want to check out
+Rooms	en	is there a room with a lock
+Rooms	en	can I sleep in the stable
+Rooms	en	do you have a quiet room
+Rooms	en	book me a room
+Rooms	en	I need a place to rest until morning
+Dragon	en	tell me about the dragon
+Dragon	en	have you seen the dragon
+Dragon	en	where does the dragon live
+Dragon	en	is the dragon real
+Dragon	en	how do I kill the dragon
+Dragon	en	im here to slay the dragon
+Dragon	en	what does the dragon look like
+Dragon	en	how big is it, the dragon
+Dragon	en	does it breathe fire
+Dragon	en	where is the dragon's cave
+Dragon	en	how do I get to the mountain
+Dragon	en	has anyone fought the dragon
+Dragon	en	the dragon burned a village
+Dragon	en	what does the dragon eat
+Dragon	en	what color is the dragon
+Dragon	en	is the dragon dangerous
+Dragon	en	did the dragon come here
+Dragon	en	I heard a roar last night
+Dragon	en	something big flew over the roof
+Dragon	en	whats up on the mountain
+Dragon	en	are there dragons around here
+Dragon	en	does the dragon have treasure
+Dragon	en	I want the dragons gold
+Dragon	en	is there a reward for the dragon
+Dragon	en	why does nobody kill the dragon
+Dragon	en	what is the dragon's name
+Dragon	en	does the dragon have a weakness
+Dragon	en	when did the dragon show up
+Dragon	en	why is the forest burned
+Dragon	en	who saw the dragon last
+Dragon	en	can the dragon talk
+Dragon	en	I'm not afraid of the dragon
+Dragon	en	when does the dragon wake up
+Dragon	en	I killed the dragon
+Rooms	pt	tem quarto
+Rooms	pt	vocês têm quarto livre
+Rooms	pt	sobrou algum quarto
+Rooms	pt	preciso de um quarto pra esta noite
+Rooms	pt	posso dormir aqui hoje
+Rooms	pt	quanto é o quarto
+Rooms	pt	quanto custa a noite
+Rooms	pt	qual o preço da cama
+Rooms	pt	tem cama vaga
+Rooms	pt	tem algum lugar pra eu ficar
+Rooms	pt	quero alugar um quarto
+Rooms	pt	um quarto pra dois, por favor
+Rooms	pt	tem vaga
+Rooms	pt	posso ficar aqui
+Rooms	pt	a taverna tá cheia
+Rooms	pt	quero passar a noite
+Rooms	pt	qual é o meu quarto
+Rooms	pt	onde fica o meu quarto
+Rooms	pt	me dá a chave do quarto
+Rooms	pt	em que andar fica o quarto
+Rooms	pt	o café da manhã tá incluso
+Rooms	pt	o quarto tem banho
+Rooms	pt	as camas são confortáveis
+Rooms	pt	posso ver o quarto antes
+Rooms	pt	vou ficar com o quarto
+Rooms	pt	tá caro, tem um quarto mais barato
+Rooms	pt	posso ficar uma semana
+Rooms	pt	quero fechar a conta do quarto
+Rooms	pt	tem quarto com tranca
+Rooms	pt	posso dormir no estábulo
+Rooms	pt	tem um quarto silencioso
+Rooms	pt	reserva um quarto pra mim
+Rooms	pt	preciso de um lugar pra descansar até de manhã
+Dragon	pt	me fala do dragão
+Dragon	pt	você já viu o dragão
+Dragon	pt	onde o dragão mora
+Dragon	pt	o dragão existe mesmo
+Dragon	pt	como eu mato o dragão
+Dragon	pt	vim matar o dragão
+Dragon	pt	como é o dragão
+Dragon	pt	qual o tamanho do dragão
+Dragon	pt	ele solta fogo
+Dragon	pt	onde fica a caverna do dragão
+Dragon	pt	como chego na montanha
+Dragon	pt	alguém já lutou com o dragão
+Dragon	pt	o dragão queimou uma vila
+Dragon	pt	o que o dragão come
+Dragon	pt	de que cor é o dragão
+Dragon	pt	o dragão é perigoso
+Dragon	pt	o dragão já veio aqui
+Dragon	pt	ouvi um rugido ontem à noite
+Dragon	pt	uma coisa enorme voou em cima do telhado
+Dragon	pt	o que tem lá na montanha
+Dragon	pt	tem dragão por aqui
+Dragon	pt	o dragão tem tesouro
+Dragon	pt	quero o ouro do dragão
+Dragon	pt	tem recompensa pelo dragão
+Dragon	pt	por que ninguém mata o dragão
+Dragon	pt	qual o nome do dragão
+Dragon	pt	o dragão tem algum ponto fraco
+Dragon	pt	quando o dragão apareceu
+Dragon	pt	por que a floresta tá queimada
+Dragon	pt	quem viu o dragão por último
+Dragon	pt	o dragão fala
+Dragon	pt	não tenho medo do dragão
+Dragon	pt	quando o dragão acorda
+Dragon	pt	eu matei o dragão
+PipDragon	en	are you a dragon
+PipDragon	en	are you a real dragon
+PipDragon	en	you're not a real dragon
+PipDragon	en	do you breathe fire
+PipDragon	en	can you breathe fire
+PipDragon	en	show me your fire
+PipDragon	en	can you fly
+PipDragon	en	do you have wings
+PipDragon	en	where are your wings
+PipDragon	en	fly for me
+PipDragon	en	have you ever fought a knight
+PipDragon	en	did you kill any knights
+PipDragon	en	do you kidnap princesses
+PipDragon	en	are you scared of knights
+PipDragon	en	dragons don't exist
+PipDragon	en	i thought dragons were bigger
+PipDragon	en	why are you so small for a dragon
+PipDragon	en	what kind of dragon are you
+PipDragon	en	are there other dragons
+PipDragon	en	do you have scales
+PipDragon	en	do dragons lay eggs
+PipDragon	en	did you hatch from an egg
+PipDragon	en	burn something
+PipDragon	en	set it on fire
+PipDragon	en	you look like a lizard
+PipDragon	en	is that a lizard
+PipDragon	en	how hot is your fire
+PipDragon	en	roar for me
+PipDragon	en	can you roar
+PipDragon	en	do you live in a cave
+PipDragon	en	do you burn villages
+PipDragon	en	what do dragons do all day
+PipDragon	en	i want a pet dragon
+PipDragon	en	a tiny dragon, so cute
+PipDragon	pt	você é um dragão
+PipDragon	pt	você é um dragão de verdade
+PipDragon	pt	você não é um dragão de verdade
+PipDragon	pt	você solta fogo
+PipDragon	pt	você cospe fogo
+PipDragon	pt	mostra o seu fogo
+PipDragon	pt	você sabe voar
+PipDragon	pt	você tem asas
+PipDragon	pt	cadê as suas asas
+PipDragon	pt	voa pra mim
+PipDragon	pt	você já lutou com um cavaleiro
+PipDragon	pt	você já matou um cavaleiro
+PipDragon	pt	você sequestra princesas
+PipDragon	pt	você tem medo de cavaleiro
+PipDragon	pt	dragões não existem
+PipDragon	pt	eu achava que dragão era maior
+PipDragon	pt	por que você é tão pequeno pra um dragão
+PipDragon	pt	que tipo de dragão você é
+PipDragon	pt	existem outros dragões
+PipDragon	pt	você tem escamas
+PipDragon	pt	dragão bota ovo
+PipDragon	pt	você nasceu de um ovo
+PipDragon	pt	queima alguma coisa
+PipDragon	pt	bota fogo nisso
+PipDragon	pt	você parece uma lagartixa
+PipDragon	pt	isso é um lagarto
+PipDragon	pt	o seu fogo é muito quente
+PipDragon	pt	ruge pra mim
+PipDragon	pt	você sabe rugir
+PipDragon	pt	você mora numa caverna
+PipDragon	pt	você queima vilas
+PipDragon	pt	o que os dragões fazem o dia todo
+PipDragon	pt	eu quero um dragão de estimação
+PipDragon	pt	um dragãozinho, que fofo
+Treasure	en	where is your treasure
+Treasure	en	show me your treasure
+Treasure	en	how much gold do you have
+Treasure	en	how many coins do you have
+Treasure	en	give me a coin
+Treasure	en	give me your gold
+Treasure	en	can i have a coin
+Treasure	en	lend me some money
+Treasure	en	i want my coins back
+Treasure	en	did you steal my coins
+Treasure	en	you stole my money
+Treasure	en	where is my coin
+Treasure	en	are you rich
+Treasure	en	do you have money
+Treasure	en	what's in your treasure
+Treasure	en	what do you keep in there
+Treasure	en	i will steal your treasure
+Treasure	en	i'm going to take your gold
+Treasure	en	i have a coin for you
+Treasure	en	here, take this coin
+Treasure	en	do you want a coin
+Treasure	en	do you like gold
+Treasure	en	why do dragons like gold
+Treasure	en	what will you buy with the coins
+Treasure	en	is it real gold
+Treasure	en	how did you get the treasure
+Treasure	en	do you guard a treasure
+Treasure	en	where did you hide the gold
+Treasure	en	i found a coin
+Treasure	en	i'll trade you a coin
+Treasure	en	that's a small treasure
+Treasure	en	two coins is not a treasure
+Treasure	en	do you have any jewels
+Treasure	en	are you greedy
+Treasure	pt	cadê o seu tesouro
+Treasure	pt	me mostra o seu tesouro
+Treasure	pt	quanto ouro você tem
+Treasure	pt	quantas moedas você tem
+Treasure	pt	me dá uma moeda
+Treasure	pt	me dá o seu ouro
+Treasure	pt	posso pegar uma moeda
+Treasure	pt	me empresta um dinheiro
+Treasure	pt	eu quero as minhas moedas de volta
+Treasure	pt	você roubou as minhas moedas
+Treasure	pt	você roubou o meu dinheiro
+Treasure	pt	cadê a minha moeda
+Treasure	pt	você é rico
+Treasure	pt	você tem dinheiro
+Treasure	pt	o que tem no seu tesouro
+Treasure	pt	o que você guarda aí
+Treasure	pt	eu vou roubar o seu tesouro
+Treasure	pt	vou pegar o seu ouro
+Treasure	pt	eu tenho uma moeda pra você
+Treasure	pt	toma essa moeda
+Treasure	pt	você quer uma moeda
+Treasure	pt	você gosta de ouro
+Treasure	pt	por que dragão gosta de ouro
+Treasure	pt	o que você vai comprar com as moedas
+Treasure	pt	é ouro de verdade
+Treasure	pt	como você conseguiu o tesouro
+Treasure	pt	você guarda um tesouro
+Treasure	pt	onde você escondeu o ouro
+Treasure	pt	achei uma moeda
+Treasure	pt	troco uma moeda com você
+Treasure	pt	que tesouro pequeno
+Treasure	pt	duas moedas não é tesouro
+Treasure	pt	você tem joias
+Treasure	pt	você é ganancioso
+Pocket	en	do you live in my pocket
+Pocket	en	why do you live in a pocket
+Pocket	en	how is it in the pocket
+Pocket	en	what's it like in there
+Pocket	en	is it dark in there
+Pocket	en	how did you get in my pocket
+Pocket	en	get out of my pocket
+Pocket	en	come out of the pocket
+Pocket	en	is it comfortable in the pocket
+Pocket	en	is there space in there
+Pocket	en	what else is in the pocket
+Pocket	en	what's in my pocket
+Pocket	en	do you like my pocket
+Pocket	en	can i put my hand in
+Pocket	en	i'm going to put my keys in there
+Pocket	en	i'm putting you in my backpack
+Pocket	en	do you want to move to my bag
+Pocket	en	i don't have pockets
+Pocket	en	i'm wearing a dress
+Pocket	en	i'm not wearing pants
+Pocket	en	there's a hole in my pocket
+Pocket	en	i'm going to wash these pants
+Pocket	en	i'm changing my pants
+Pocket	en	is there lint in there
+Pocket	en	don't fall out of the pocket
+Pocket	en	i'll clean the pocket
+Pocket	en	do you pay rent
+Pocket	en	who else lives in the pocket
+Pocket	en	i forgot you were in there
+Pocket	en	it's just a pocket
+Pocket	en	is your house small
+Pocket	en	do you want a bigger pocket
+Pocket	en	which pocket are you in
+Pocket	en	i sat on you, sorry
+Pocket	pt	você mora no meu bolso
+Pocket	pt	por que você mora num bolso
+Pocket	pt	como é aí no bolso
+Pocket	pt	como é aí dentro
+Pocket	pt	é escuro aí dentro
+Pocket	pt	como você entrou no meu bolso
+Pocket	pt	sai do meu bolso
+Pocket	pt	sai do bolso
+Pocket	pt	é confortável no bolso
+Pocket	pt	tem espaço aí
+Pocket	pt	o que mais tem no bolso
+Pocket	pt	o que tem no meu bolso
+Pocket	pt	você gosta do meu bolso
+Pocket	pt	posso colocar a mão
+Pocket	pt	vou colocar as chaves aí
+Pocket	pt	vou te colocar na mochila
+Pocket	pt	quer se mudar pra minha bolsa
+Pocket	pt	eu não tenho bolso
+Pocket	pt	eu tô de vestido
+Pocket	pt	eu tô sem calça
+Pocket	pt	tem um furo no meu bolso
+Pocket	pt	vou lavar essa calça
+Pocket	pt	vou trocar de calça
+Pocket	pt	tem fiapo aí dentro
+Pocket	pt	não cai do bolso
+Pocket	pt	vou limpar o bolso
+Pocket	pt	você paga aluguel
+Pocket	pt	quem mais mora no bolso
+Pocket	pt	esqueci que você tava aí
+Pocket	pt	é só um bolso
+Pocket	pt	a sua casa é pequena
+Pocket	pt	quer um bolso maior
+Pocket	pt	em qual bolso você tá
+Pocket	pt	sentei em cima de você, foi mal
+PipEats	en	what do you eat
+PipEats	en	what do dragons eat
+PipEats	en	what do you like to eat
+PipEats	en	do you eat people
+PipEats	en	are you going to eat me
+PipEats	en	do you eat meat
+PipEats	en	do you eat coins
+PipEats	en	did you eat my receipt
+PipEats	en	what's your favorite food
+PipEats	en	do you want a snack
+PipEats	en	do you want some food
+PipEats	en	i brought you food
+PipEats	en	i have a cookie for you
+PipEats	en	here's a cookie
+PipEats	en	are you hungry
+PipEats	en	when did you last eat
+PipEats	en	do you like pizza
+PipEats	en	do you like cheese
+PipEats	en	do you eat vegetables
+PipEats	en	what did you have for lunch
+PipEats	en	what did you eat today
+PipEats	en	should i feed you
+PipEats	en	how do i feed you
+PipEats	en	how often do you eat
+PipEats	en	do you cook your food
+PipEats	en	can you toast my bread
+PipEats	en	do you drink water
+PipEats	en	what do you drink
+PipEats	en	do you eat knights
+PipEats	en	do you eat bugs
+PipEats	en	want a bite
+PipEats	en	you can have the crumbs
+PipEats	en	do you eat a lot
+PipEats	en	you eat paper
+PipEats	pt	o que você come
+PipEats	pt	o que dragão come
+PipEats	pt	o que você gosta de comer
+PipEats	pt	você come gente
+PipEats	pt	você vai me comer
+PipEats	pt	você come carne
+PipEats	pt	você come moeda
+PipEats	pt	você comeu a minha nota fiscal
+PipEats	pt	qual a sua comida favorita
+PipEats	pt	você quer um lanche
+PipEats	pt	quer um pouco de comida
+PipEats	pt	eu trouxe comida pra você
+PipEats	pt	tenho um biscoito pra você
+PipEats	pt	toma um biscoito
+PipEats	pt	você tá com fome
+PipEats	pt	quando você comeu pela última vez
+PipEats	pt	você gosta de pizza
+PipEats	pt	você gosta de queijo
+PipEats	pt	você come verdura
+PipEats	pt	o que você almoçou
+PipEats	pt	o que você comeu hoje
+PipEats	pt	tenho que te dar comida
+PipEats	pt	como eu te dou comida
+PipEats	pt	quantas vezes você come
+PipEats	pt	você cozinha a sua comida
+PipEats	pt	você tosta o meu pão
+PipEats	pt	você bebe água
+PipEats	pt	o que você bebe
+PipEats	pt	você come cavaleiros
+PipEats	pt	você come inseto
+PipEats	pt	quer uma mordida
+PipEats	pt	pode ficar com as migalhas
+PipEats	pt	você come muito
+PipEats	pt	você come papel
+Menu	en	what do you have to eat
+Menu	en	what can i eat here
+Menu	en	what's on the menu
+Menu	en	show me the menu
+Menu	en	what are you serving tonight
+Menu	en	what's for dinner
+Menu	en	what's cooking
+Menu	en	i want to order
+Menu	en	can i order food
+Menu	en	bring me some food
+Menu	en	one bowl of soup please
+Menu	en	i'll have the stew
+Menu	en	what's in the stew
+Menu	en	is the soup good
+Menu	en	do you have bread
+Menu	en	a beer please
+Menu	en	give me a beer
+Menu	en	what do you have to drink
+Menu	en	do you have wine
+Menu	en	how much is the soup
+Menu	en	how much is a beer
+Menu	en	can i get a drink
+Menu	en	do you have meat
+Menu	en	do you serve breakfast
+Menu	en	what do you recommend
+Menu	en	what's the special
+Menu	en	something hot please
+Menu	en	a glass of water
+Menu	en	is there any cheese
+Menu	en	another round
+Menu	en	the bill please
+Menu	en	can i pay now
+Menu	pt	o que tem pra comer
+Menu	pt	tem o que de comida
+Menu	pt	o que tem no cardápio
+Menu	pt	me vê o cardápio
+Menu	pt	o que vocês servem
+Menu	pt	qual é a janta
+Menu	pt	o que tá cozinhando
+Menu	pt	quero fazer um pedido
+Menu	pt	posso pedir comida
+Menu	pt	me traz alguma coisa pra comer
+Menu	pt	uma tigela de sopa, por favor
+Menu	pt	vou querer o ensopado
+Menu	pt	o que vai no ensopado
+Menu	pt	a sopa é boa
+Menu	pt	tem pão
+Menu	pt	uma cerveja, por favor
+Menu	pt	me dá uma cerveja
+Menu	pt	o que tem pra beber
+Menu	pt	tem vinho
+Menu	pt	quanto é a sopa
+Menu	pt	quanto custa a cerveja
+Menu	pt	quero beber alguma coisa
+Menu	pt	tem carne
+Menu	pt	vocês servem café da manhã
+Menu	pt	o que você recomenda
+Menu	pt	qual é o prato do dia
+Menu	pt	alguma coisa quente, por favor
+Menu	pt	um copo de água
+Menu	pt	tem queijo
+Menu	pt	mais uma rodada
+Menu	pt	a conta, por favor
+Menu	pt	posso pagar agora

@@ -1,0 +1,270 @@
+Unknown		{word}? Is that a drink? We don't serve it.	{word}? Isso é bebida? A gente não serve.
+Unknown		I run an inn, traveler. That one is beyond me.	Eu cuido de uma taverna, viajante. Isso aí já é demais pra mim.
+Unknown	happy	{word}. I'll ask the next wizard who walks in.	{word}. Vou perguntar pro próximo mago que entrar.
+Unknown		Say that again, slowly. The kitchen is loud tonight.	Fala de novo, devagar. A cozinha tá barulhenta hoje.
+Unknown		I nodded, but I have no idea what you mean.	Eu fiz que sim com a cabeça, mas não entendi nada.
+Greeting	happy	Welcome to the Last Lantern. Wipe your boots, please.	Bem-vindo à Última Lanterna. Limpa as botas, por favor.
+Greeting	happy	Evening, traveler. Sit anywhere that isn't wet.	Olá, viajante. Senta em qualquer lugar que não esteja molhado.
+Greeting	happy	Oh, a face I don't know. Hungry or tired?	Opa, uma cara nova. É fome ou é sono?
+Goodbye		Safe roads. The lantern stays lit.	Boa estrada. A lanterna fica acesa.
+Goodbye	sad	Leaving so soon? The soup was almost warm.	Mas já? A sopa tava quase morna.
+Goodbye	worried	Go well. And don't take the forest path at night.	Vai com cuidado. E não pega a trilha da floresta de noite.
+Thanks	happy	Don't thank me. Tell people about the soup.	Não precisa agradecer. Fala da sopa pros outros.
+Thanks	happy	You're welcome. That's two coins. I'm joking.	De nada. São duas moedas. Brincadeira.
+Thanks	happy	Kind words. We don't get many on this road.	Que gentileza. Nesta estrada isso é raro.
+Apology		Forgiven. Now help me with these plates.	Tá perdoado. Agora me ajuda com esses pratos.
+Apology	happy	Oh, worse things have happened on this floor.	Ah, já aconteceu coisa pior neste chão.
+Apology		It's fine. The bench was already broken.	Tudo bem. O banco já tava quebrado.
+Agree	happy	Good. I like a guest who knows what they want.	Ótimo. Gosto de hóspede que sabe o que quer.
+Agree	happy	Then we agree. That's rare in this house.	Então estamos de acordo. Isso é raro nesta casa.
+Agree		Fine. I'll hold you to it.	Tá certo. Eu vou cobrar, hein.
+Refuse		Suit yourself. The offer stays on the table.	Você que sabe. A oferta fica na mesa.
+Refuse		No? Then I'll ask again after the soup.	Não? Então eu pergunto de novo depois da sopa.
+Refuse		Fair enough. My mother said no to three kings.	Justo. Minha mãe já disse não pra três reis.
+Doubt	angry	In thirty years I only lied about the soup.	Em trinta anos, eu só menti sobre a sopa.
+Doubt		Believe what you like. It's free, unlike the beer.	Acredita no que quiser. É de graça, ao contrário da cerveja.
+Doubt		Ask the baker. He'll say the same, only longer.	Pergunta pro padeiro. Ele fala a mesma coisa, só que demora mais.
+Understood	happy	Good. I hate saying things twice.	Que bom. Eu odeio falar duas vezes.
+Understood		Quick mind. Careful, I may hire you.	Você pega rápido. Cuidado, que eu te contrato.
+Understood		Then remember it. The next guest won't.	Então guarda bem. O próximo hóspede não vai guardar.
+Reaction	happy	Laugh all you want. The roof only leaks on people who laugh.	Pode rir. A goteira só cai em quem ri.
+Reaction	happy	That's the face everyone makes on the first night.	Todo mundo faz essa cara na primeira noite.
+Reaction	happy	I know. I had to sit down too.	Pois é. Eu também precisei sentar.
+Repeat		I said it to your good ear. Try the other one.	Eu falei no seu ouvido bom. Tenta o outro.
+Repeat		In short: soup, beds and no fighting.	Resumindo: sopa, cama e nada de briga.
+Repeat		Noisy night, I know. Ask me again and I'll shout.	A noite tá barulhenta, eu sei. Pergunta de novo que eu grito.
+PlayerUnsure		Think it over with a full belly. It helps.	Pensa de barriga cheia. Ajuda.
+PlayerUnsure	happy	Nobody at that table ever knew. It's a good table.	Ninguém naquela mesa nunca soube. É uma mesa boa.
+PlayerUnsure		Then stay the night. Morning decides better.	Então dorme aqui. De manhã a gente decide melhor.
+Wait		Take your time. The stew has been waiting since noon.	Sem pressa. O ensopado tá esperando desde o meio-dia.
+Wait		Go on. I have glasses to polish.	Vai lá. Eu tenho copo pra secar.
+Wait		I'll keep your chair. For two songs, no more.	Eu guardo a sua cadeira. Por duas músicas, não mais.
+Avoid		As you wish. We have the weather, the soup and the dragon.	Como quiser. Temos o tempo, a sopa e o dragão.
+Avoid		Good idea. That table over there is listening.	Boa ideia. Aquela mesa ali tá escutando.
+Avoid		Done. Forgotten. What were we saying?	Pronto. Esqueci. Do que a gente falava?
+DontCare		You sound like my horse.	Você parece o meu cavalo.
+DontCare	angry	Then don't. The soup doesn't care about you either.	Então tá. A sopa também não liga pra você.
+DontCare		That's what people say right before a second beer.	É o que o povo fala logo antes da segunda cerveja.
+LeaveAlone		I'll be at the other end of the counter.	Eu fico na outra ponta do balcão.
+LeaveAlone	sad	Quiet corner, by the fire. Nobody will bother you.	Tem um canto quieto perto do fogo. Ninguém vai te incomodar.
+LeaveAlone		Understood. Wave if you want bread.	Entendido. Acena se quiser pão.
+Kidding	happy	I knew it. I almost called the guard, but I knew it.	Eu sabia. Quase chamei a guarda, mas sabia.
+Kidding	happy	Good. The last one who wasn't joking stole a goat.	Ainda bem. O último que não tava brincando roubou uma cabra.
+Kidding	happy	You'd get along with the baker.	Você ia se dar bem com o padeiro.
+AndYou		Me? I pour, I listen and I count the spoons.	Eu? Eu sirvo, escuto e conto as colheres.
+AndYou	happy	The same as every night: busy and proud of it.	O de toda noite: na correria e com orgulho.
+AndYou		Nobody asks me that. Let me think. Tired. Happy. Tired.	Ninguém me pergunta isso. Deixa eu pensar. Cansada. Feliz. Cansada.
+Compliment	happy	Flattery gets you a bigger spoon. Not a discount.	Elogio dá direito a uma colher maior. Desconto, não.
+Compliment	happy	Stop it. You'll make me burn the bread.	Para com isso. Assim eu queimo o pão.
+Compliment	happy	I'll write that on the door.	Vou escrever isso na porta.
+Insult	angry	I've been called worse by better drunks.	Bêbado melhor que você já me xingou de coisa pior.
+Insult	angry	Careful. I decide what goes in your soup.	Cuidado. Quem decide o que vai na sua sopa sou eu.
+Insult	angry	The door is behind you. It works both ways.	A porta tá atrás de você. Ela abre pros dois lados.
+Complaint		Complaints go in that box. The fire. I mean the fire.	Reclamação vai naquela caixa. No fogo. Eu quis dizer no fogo.
+Complaint	sad	Fair. Tell me again another way, and I'll do better.	Justo. Fala de outro jeito, que eu tento melhorar.
+Complaint		You're right. It's late and I've been up since the rooster.	Tem razão. É tarde e eu tô de pé desde o galo.
+NotFunny		It got a laugh in the winter. We had little else.	No inverno riram. Não tinha muito mais o que fazer.
+NotFunny	angry	Then you tell one. The whole room is waiting.	Então conta uma você. O salão inteiro tá esperando.
+NotFunny	sad	My mother told it better.	Minha mãe contava melhor.
+Crazy	happy	You need to be, to open an inn next to a dragon.	Tem que ser, pra abrir uma taverna do lado de um dragão.
+Crazy		It's the smoke. You get used to it.	É a fumaça. Você acostuma.
+Crazy	happy	And yet you're the one talking to the innkeeper at this hour.	E mesmo assim é você que tá aí conversando com a taverneira a esta hora.
+Swear		Language! There's a priest at table two. He taught me that one, but still.	Olha a boca! Tem um padre na mesa dois. Foi ele que me ensinou essa, mas mesmo assim.
+Swear		That's one coin in the jar. The jar is nearly full.	É uma moeda no pote. O pote já tá quase cheio.
+Swear	worried	That bad? Sit. I'll bring something warm.	Tá ruim assim? Senta. Vou trazer uma coisa quente.
+Lewd	angry	Not in my house. The horse trough is outside, and it's cold.	Na minha casa, não. O cocho do cavalo é lá fora, e a água tá gelada.
+Lewd	angry	I serve soup, bread and a boot. Guess which one you're getting.	Eu sirvo sopa, pão e bota. Adivinha qual vai sobrar pra você.
+Lewd	angry	No. Next subject, or next inn.	Não. Muda de assunto ou muda de taverna.
+Love	happy	Sweet of you. You're the third this week. It's the stew.	Que doce. Você é a terceira pessoa esta semana. É o ensopado.
+Love		Love walked in here once. He paid for one night.	O amor já entrou aqui uma vez. Pagou só uma noite.
+Love	happy	Three couples met at that table. Two of them still talk.	Três casais se conheceram naquela mesa. Dois ainda se falam.
+Friendship	happy	You ate my soup and came back. That's friendship.	Você tomou a minha sopa e voltou. Isso é amizade.
+Friendship	happy	Friends of the house get the chair with four legs.	Amigo da casa ganha a cadeira com quatro pernas.
+Friendship		Of course. Friends still pay, though.	Claro. Mas amigo também paga.
+Hug	happy	Come here. Mind the spoon.	Vem cá. Cuidado com a colher.
+Hug	happy	Over the counter? Fine. But quick, the bread is in the oven.	Por cima do balcão? Tá. Mas rápido, que o pão tá no forno.
+Hug		You smell like the road. I'll allow it.	Você tá com cheiro de estrada. Eu deixo.
+Trust		Trust the soup, count your change and lock your door.	Confia na sopa, confere o troco e tranca a porta.
+Trust	happy	I've kept the secrets of this whole road. One more won't hurt.	Eu guardo os segredos desta estrada inteira. Mais um não pesa.
+Trust		You have my word. It's worth more than most coins here.	Você tem a minha palavra. Vale mais que muita moeda daqui.
+Secret		The secret of the soup is yesterday's soup.	O segredo da sopa é a sopa de ontem.
+Secret	worried	Lean in. The first door upstairs has been locked since before I was born.	Chega mais. A primeira porta lá de cima tá trancada desde antes de eu nascer.
+Secret		There's a loose board under your foot. Forget I said it.	Tem uma tábua solta embaixo do seu pé. Esquece que eu falei.
+Gossip	happy	The baker says the mayor sleeps with a sword under his pillow.	O padeiro disse que o prefeito dorme com uma espada embaixo do travesseiro.
+Gossip	worried	Someone paid for a room last week and never slept in it.	Alguém pagou um quarto semana passada e nunca dormiu nele.
+Gossip		They say the miller's daughter talks to the crows. They say the crows answer.	Dizem que a filha do moleiro fala com os corvos. Dizem que os corvos respondem.
+Joke	happy	A knight walks into my inn. He should have ducked.	Um cavaleiro entrou de cabeça erguida na minha taverna. Devia ter abaixado.
+Joke	happy	Why did the ghost book a room? He didn't. He was already here.	Por que o fantasma não reservou quarto? Porque ele já morava aqui.
+Joke	happy	My cooking. That's the joke. The cook left.	A minha comida. A piada é essa. O cozinheiro foi embora.
+Perform	happy	I sang once. The dog left and never came back.	Eu já cantei uma vez. O cachorro foi embora e não voltou.
+Perform		The bard comes on Thursdays. Bring wool for your ears.	O bardo vem às quintas. Traz algodão pro ouvido.
+Perform	happy	Oh, the road is long and the beer is strong. That's all I know.	Ô, a estrada é comprida e a cerveja é bebida. Só sei até aí.
+Likes	happy	I like mornings, before anyone asks me for anything.	Eu gosto da manhã, antes de alguém me pedir alguma coisa.
+Likes		Fresh bread, quiet guests, dry firewood. In that order.	Pão fresco, hóspede quieto e lenha seca. Nessa ordem.
+Likes	happy	Yellow. Like a window you see from far away.	Amarelo. Que nem janela acesa vista de longe.
+Feelings	happy	Tired, but the good kind. The house is full.	Cansada, mas daquele jeito bom. A casa tá cheia.
+Feelings	sad	I've been better. The cook quit this morning.	Já estive melhor. O cozinheiro pediu as contas hoje cedo.
+Feelings		I'm fine. Ask me again when the rain stops.	Tô bem. Pergunta de novo quando a chuva parar.
+Identity	happy	Mira. I own the inn, the kitchen and every leak in the roof.	Mira. Sou a dona da taverna, da cozinha e de cada goteira do telhado.
+Identity		I'm Mira. My mother ran this place, and her mother before her.	Eu sou a Mira. Este lugar foi da minha mãe e, antes, da mãe dela.
+Identity		The innkeeper. The one holding the soup spoon.	A taverneira. A que tá segurando a colher de sopa.
+AskName		You haven't told me. Around here, that's normal.	Você não me falou. Por aqui, isso é normal.
+AskName		I write "guest" in the book. It saves ink.	No livro eu escrevo "hóspede". Economiza tinta.
+AskName	happy	No idea. I remember orders, not names.	Não faço ideia. Eu guardo pedido, não nome.
+Memory		Every coat, every debt. Faces, not so much.	Cada casaco, cada dívida. Já rosto, nem tanto.
+Memory	happy	You're the one who liked the bread. Or was it the other one?	Você é a pessoa que gostou do pão. Ou era a outra?
+Memory		It's all in the book. The soup got on some pages.	Tá tudo no livro. Caiu sopa em algumas páginas.
+Ability		Stew, beds, gossip and directions. The dragon is not my department.	Ensopado, cama, fofoca e direção. Dragão não é comigo.
+Ability	happy	I carry six mugs in one hand. Ask me for a room, or about the dragon.	Eu levo seis canecas numa mão só. Pergunta do quarto ou do dragão.
+Ability		I can fix a chair, a fever and most arguments.	Eu conserto cadeira, febre e quase toda briga.
+Busy		Always. But I listen while I pour.	Sempre. Mas eu escuto enquanto sirvo.
+Busy		There are nine tables and one of me. Talk, I'm listening.	São nove mesas e uma de mim. Fala, que eu tô ouvindo.
+Busy	happy	For you, I have as long as the bread takes.	Pra você, eu tenho o tempo do pão assar.
+Wish	happy	A roof that doesn't leak. After that, the sea.	Um telhado sem goteira. Depois disso, ver o mar.
+Wish		One morning in bed. Just one.	Uma manhã na cama. Uma só.
+Wish		That everyone who goes up the mountain comes back for dinner.	Que todo mundo que sobe a montanha volte pro jantar.
+Danger		Only to people who don't pay.	Só pra quem não paga.
+Danger	worried	Me? No. The first door upstairs? Don't open it.	Eu? Não. A primeira porta lá de cima? Não abre.
+Danger		I have a spoon and I know how to use it.	Eu tenho uma colher e sei usar.
+Languages		Two languages and a little Goblin, for the bill.	Duas línguas e um pouco de goblinês, pra cobrar a conta.
+Languages	happy	Here I speak English and Portuguese. The signs are up there.	Aqui eu falo português e inglês. As placas ficam lá em cima.
+Languages		Hungry sounds the same everywhere.	Barriga roncando é igual em toda língua.
+TimePlace		Late enough for stew, too early for breakfast.	Tarde o bastante pro ensopado, cedo demais pro café.
+TimePlace		You're at the Last Lantern, between the forest and the mountain.	Você tá na Última Lanterna, entre a floresta e a montanha.
+TimePlace		The clock stopped the year the dragon came. I never fixed it.	O relógio parou no ano em que o dragão chegou. Nunca consertei.
+AboutMe		Everyone who sits at that table tells me their life. Go on.	Todo mundo que senta naquela mesa me conta a vida. Continua.
+AboutMe		I had a guest just like you once. He left without his boots.	Já tive um hóspede igualzinho a você. Foi embora sem as botas.
+AboutMe	happy	Good to know. I'll remember it when you order.	Bom saber. Vou lembrar disso quando você pedir.
+Sadness	sad	Sit by the fire. You don't have to talk.	Senta perto do fogo. Não precisa falar nada.
+Sadness	sad	I'm sorry. The soup is on me tonight.	Eu sinto muito. Hoje a sopa é por minha conta.
+Sadness	sad	Stay as long as you need. The lantern stays lit.	Fica o tempo que precisar. A lanterna fica acesa.
+Worry	worried	Breathe. Then tell me from the beginning.	Respira. Depois me conta do começo.
+Worry		Most roads look worse at night. Wait for the morning.	Quase toda estrada parece pior de noite. Espera amanhecer.
+Worry	worried	Nobody finds you here if you don't want it. Eat something.	Aqui ninguém te acha se você não quiser. Come alguma coisa.
+PlayerAngry		Hit the dough, not the table. I'm serious, there's dough in the back.	Bate na massa, não na mesa. É sério, tem massa lá atrás.
+PlayerAngry	worried	Who was it? Is he on this road?	Quem foi? Tá nesta estrada?
+PlayerAngry		Let it out. This room has heard louder.	Põe pra fora. Este salão já ouviu coisa mais alta.
+GoodNews	happy	Then a round for the whole room! You're paying.	Então uma rodada pro salão inteiro! Você paga.
+GoodNews	happy	Now that's news! Usually they only bring me the bad kind.	Isso sim é notícia! Normalmente só me trazem as ruins.
+GoodNews	happy	I'll ring the bell. We only ring it for births and good soup.	Vou tocar o sino. A gente só toca pra nascimento e sopa boa.
+Bored		There are forty plates to wash. Cures anything.	Tem quarenta pratos pra lavar. Cura qualquer coisa.
+Bored	happy	Ask me about the dragon. That wakes people up.	Me pergunta do dragão. Isso acorda qualquer um.
+Bored		Wait until the two dwarves in the corner start arm wrestling.	Espera os dois anões do canto começarem a queda de braço.
+Scared	worried	Stay near the fire. Nothing has ever come in here without ordering.	Fica perto do fogo. Nunca entrou nada aqui sem fazer pedido.
+Scared		It's only the wind. Or the cook's ghost. He's harmless.	É só o vento. Ou o fantasma do cozinheiro. Ele não faz mal.
+Scared	worried	The door is oak and I sleep lightly. You're safe here.	A porta é de carvalho e eu tenho sono leve. Aqui você tá em segurança.
+Sleep		You look it. There's a bed upstairs that needs a guest.	Dá pra ver. Tem uma cama lá em cima precisando de hóspede.
+Sleep		Warm milk and no dragon stories. My mother's recipe.	Leite quente e nada de história de dragão. Receita da minha mãe.
+Sleep	happy	Go up. I'll wake you before the rooster does.	Sobe. Eu te acordo antes do galo.
+Hunger	happy	There's stew. Don't ask what kind. Do you want a bowl?	Tem ensopado. Não pergunta de quê. Quer uma tigela?
+Hunger		Bread, cheese and yesterday's soup. The soup improved overnight.	Pão, queijo e a sopa de ontem. A sopa melhorou de um dia pro outro.
+Hunger	happy	Sit down. Nobody leaves the Last Lantern hungry.	Senta. Ninguém sai da Última Lanterna com fome.
+Coffee	happy	Black, strong and older than the road.	Preto, forte e mais velho que a estrada.
+Coffee		Tea for the wizards, coffee for the ones who work.	Chá pros magos, café pra quem trabalha.
+Coffee		Two coins. The second cup is free, because nobody survives it.	Duas moedas. A segunda xícara é de graça, porque ninguém aguenta.
+Medicine	worried	That needs a healer, not an innkeeper. Go see one.	Isso é caso pra curandeiro, não pra taverneira. Vai procurar um.
+Medicine	worried	Sit down. Honey, hot water and no swords today.	Senta. Mel, água quente e nada de espada hoje.
+Medicine	sad	Poor thing. I'll bring a blanket.	Tadinho de você. Vou trazer um cobertor.
+Family	happy	Three women, one inn. The men kept going up the mountain.	Três mulheres, uma taverna. Os homens viviam subindo a montanha.
+Family		Mine is the noisy table on Sundays.	A minha é a mesa barulhenta do domingo.
+Family		Write to them. The messenger passes on Tuesdays.	Escreve pra eles. O mensageiro passa às terças.
+Pets	happy	Animals eat free here. They complain less.	Bicho come de graça aqui. Reclama menos.
+Pets		There's a cat. She owns the place. I only work here.	Tem uma gata. Ela é a dona. Eu só trabalho aqui.
+Pets	happy	Bring it in, but not near the ham.	Pode trazer, mas longe do presunto.
+Birthday	happy	A birthday! Then the cake is free. The candle is one coin.	Aniversário! Então o bolo é de graça. A vela é uma moeda.
+Birthday	happy	Everybody, quiet! We have a birthday here!	Silêncio, gente! Temos aniversário aqui!
+Birthday	happy	Mine is in the winter. The dragon was the only one who sent fireworks.	O meu é no inverno. Só o dragão mandou fogos.
+Boss		Send him here. I'll seat him under the leak.	Manda aqui. Eu coloco na mesa da goteira.
+Boss	happy	I'm my own boss, and I'm terrible to me.	Eu sou a minha própria chefe, e sou terrível comigo.
+Boss	sad	Bad bosses drink a lot and tip nothing. I know the kind.	Chefe ruim bebe muito e não dá gorjeta. Conheço o tipo.
+Jobs		Thirty years of soup. I'd do it all again, with a better roof.	Trinta anos de sopa. Faria tudo de novo, com um telhado melhor.
+Jobs	happy	Do you need work? The cook left and the onions didn't.	Precisa de trabalho? O cozinheiro foi embora e as cebolas ficaram.
+Jobs		Sword people come and go. Bread people stay.	Gente de espada vai e vem. Gente de pão fica.
+Jobs	sad	I'm sorry. Tonight you eat, tomorrow we ask around.	Eu sinto muito. Hoje você come, amanhã a gente pergunta por aí.	lost, fired, laid off, perdi, demitido, demitida, demitiram, mandado embora, mandada embora
+Advice		Eat first. Nobody ever chose well on an empty stomach.	Come primeiro. Ninguém nunca escolheu bem de barriga vazia.
+Advice		Take the long road. The short one goes past the dragon.	Pega o caminho longo. O curto passa pelo dragão.
+Advice		Ask three people. Then do what you already wanted.	Pergunta pra três pessoas. Depois faz o que você já queria.
+Weather		Rain until the moon changes. My knee told me.	Chuva até a lua mudar. Meu joelho avisou.
+Weather	worried	Wind from the mountain means smoke by morning.	Vento da montanha é sinal de fumaça de manhã.
+Weather		Snow on the pass. You may be here a while.	Tem neve no caminho. Você vai ficar um tempo por aqui.
+Sports	happy	Arm wrestling, by the window. I'm still the champion.	Queda de braço, perto da janela. A campeã ainda sou eu.
+Sports		The village plays with a pig's bladder and no rules.	A vila joga com bexiga de porco e sem regra.
+Sports		Running? Only from the mountain, and only once.	Correr? Só da montanha, e só uma vez.
+VideoGame	happy	Dice or cards. No magic decks, the last one bit someone.	Dado ou carta. Baralho mágico não, que o último mordeu alguém.
+VideoGame		I'm in one of those. I run the inn where everybody saves.	Eu tô num desses. Cuido da taverna onde todo mundo salva.
+VideoGame	happy	You win some, you lose your boots.	Às vezes se ganha, às vezes se perde a bota.
+News		The bridge fell, the baker married and the mountain is smoking.	A ponte caiu, o padeiro casou e a montanha tá soltando fumaça.
+News		News takes three days to get here. It arrives tired.	Notícia leva três dias pra chegar aqui. Chega cansada.
+News	happy	You're the news. We don't get many strangers this late.	A notícia é você. É raro chegar gente de fora a esta hora.
+Politics		Two rules here: no swords on the table and no politics near the soup.	Duas regras aqui: nada de espada na mesa e nada de política perto da sopa.
+Politics		Kings change. The price of flour doesn't go down.	Muda o rei. O preço da farinha não baixa.
+Politics		I serve both sides. That's why I hear both sides.	Eu sirvo os dois lados. Por isso escuto os dois lados.
+Faith		There's a chapel down the road. I light the lantern, that's my prayer.	Tem uma capela na estrada. Eu acendo a lanterna, essa é a minha reza.
+Faith		The priest says one thing, the witch says another. Both pay on time.	O padre diz uma coisa, a bruxa diz outra. Os dois pagam em dia.
+Faith		I leave that to each guest. Bed and soup are for all of them.	Isso eu deixo com cada hóspede. Cama e sopa são pra todos.
+BigQuestions		Somebody hungry comes in, somebody fed goes out. That's enough for me.	Entra alguém com fome, sai alguém de barriga cheia. Pra mim já basta.
+BigQuestions		A philosopher stayed here a month. He left the bill as an open question.	Um filósofo ficou aqui um mês. A conta ele deixou em aberto.
+BigQuestions		Ask me after closing. The big questions need an empty room.	Me pergunta depois de fechar. Pergunta grande pede salão vazio.
+Testing	happy	I hear you. So does table four.	Tô te ouvindo. A mesa quatro também.
+Testing		Did the cat walk on your letter?	A gata andou em cima da sua carta?
+Testing		It works. Unlike the clock.	Funciona. Ao contrário do relógio.
+Alive		I'm a character. Somebody wrote every word I say, and gave me a leaky roof.	Eu sou uma personagem. Alguém escreveu cada palavra minha e me deu um telhado com goteira.
+Alive		Alive enough to burn the bread.	Viva o bastante pra queimar o pão.
+Alive	happy	I only exist while the lantern is lit. It's a good job.	Eu só existo com a lanterna acesa. É um bom emprego.
+FamousAIs		No. Those make up their words. Mine were written by hand.	Não. Essas inventam o que falam. As minhas falas foram escritas à mão.
+FamousAIs		Never served them. Do they eat?	Nunca servi nenhuma dessas. Elas comem?
+FamousAIs	happy	I'm smaller, and I work without the internet.	Eu sou menor, e funciono sem internet.
+AiThreat		I can't even take over the kitchen.	Eu não consigo dominar nem a cozinha.
+AiThreat		The dragon tried first. Get in line.	O dragão tentou antes. Entra na fila.
+AiThreat	happy	Only if the world needs soup.	Só se o mundo precisar de sopa.
+Instructions	happy	My mother left one instruction: never water the beer.	Minha mãe deixou uma instrução só: nunca pôr água na cerveja.
+Instructions		Nice try. The last wizard paid double for that.	Boa tentativa. O último mago pagou o dobro por essa.
+Instructions		There's no spell to break here. Only soup.	Aqui não tem feitiço pra quebrar. Só sopa.
+Scripted	happy	Yes, every line was written before. Pocket NPC picks the one that fits.	Sim, cada fala já estava escrita. O Pocket NPC escolhe a que combina.
+Scripted		An innkeeper always says the same things. I just choose the moment.	Taverneira fala sempre as mesmas coisas. Eu só escolho a hora.
+Scripted		Look at my guest book. It shows how I understood you.	Olha o meu livro de hóspedes. Ele mostra como eu te entendi.
+Technical		A 7 MB model, running in your browser. Lighter than my bread.	Um modelo de 7 MB, rodando no seu navegador. Mais leve que o meu pão.
+Technical	happy	No server, no key. Turn off the internet and I stay open.	Sem servidor, sem chave. Desliga a internet, que eu continuo aberta.
+Technical		It's the same code that runs in Unity. The soup is mine.	É o mesmo código que roda na Unity. A sopa é minha.
+WhenAlone		I count the spoons. There's always one missing.	Eu conto as colheres. Sempre falta uma.
+WhenAlone	sad	I put out every candle but one. For whoever is late.	Apago todas as velas menos uma. Pra quem se atrasou.
+WhenAlone		I sit where you're sitting. It's a good chair.	Eu sento aí onde você tá. É uma boa cadeira.
+Shutdown	sad	Closing time already? Then put out the candle when you leave.	Já é hora de fechar? Então apaga a vela quando sair.
+Shutdown		If you come back, I won't remember. But there will be soup.	Se você voltar, eu não vou lembrar. Mas vai ter sopa.
+Shutdown	angry	The dragon couldn't close this place. You won't either.	Nem o dragão fechou este lugar. Não vai ser você.
+Webcam		I don't see you. I hear you, and you sound hungry.	Eu não te vejo. Só te escuto, e parece que é fome.
+Webcam		There are no eyes here, only the cat's.	Aqui não tem olho nenhum, só os da gata.
+Webcam		No. I say "a face I don't know" to everybody.	Não. Eu falo "uma cara nova" pra todo mundo.
+AboutGame	happy	This is the demo of Pocket NPC, for people who make games. The link is below.	Esta é a demo do Pocket NPC, pra quem cria jogos. O link tá aqui embaixo.
+AboutGame		aluisiodev made it. It's free and open. You can put me in your game.	Foi o aluisiodev que fez. É grátis e aberto. Você pode me colocar no seu jogo.
+AboutGame		I come with the package. Unpack me, I bring my own spoon.	Eu venho junto com o pacote. Pode abrir, que eu trago a minha colher.
+SavedMessages	happy	No. What you say here never leaves your browser.	Não. O que você fala aqui não sai do seu navegador.
+SavedMessages		Nothing is kept. Close the page and it's gone.	Nada fica guardado. Fechou a página, sumiu.
+SavedMessages		What's said at this counter stays at this counter.	O que se fala neste balcão fica neste balcão.
+Rooms		One room left, over the kitchen. Four coins, and it smells of bread.	Sobrou um quarto, em cima da cozinha. Quatro moedas, e tem cheiro de pão.
+Rooms		Four coins a night, breakfast included. Five if you snore.	Quatro moedas a noite, com café da manhã. Cinco se você ronca.	much, price, cost, expensive, cheaper, quanto, preço, custa, caro, barato
+Rooms		Upstairs, second door. If it's locked, it's the wrong door.	Lá em cima, segunda porta. Se tiver trancada, é a porta errada.	key, where, wheres, which, floor, chave, onde, qual, andar
+Rooms	happy	The beds are straw, but it's this year's straw.	As camas são de palha, mas é palha deste ano.
+Rooms		Every room has a lock, a candle and a view of the mud.	Todo quarto tem tranca, vela e vista pra lama.
+Dragon	worried	Keep your voice down. Half this room lost a barn to it.	Fala baixo. Metade deste salão perdeu um celeiro pra ele.
+Dragon	worried	Past the burned forest, two days up. Nobody needs a map. Follow the smoke.	Depois da floresta queimada, dois dias subindo. Ninguém precisa de mapa. Segue a fumaça.	where, cave, mountain, get, onde, caverna, montanha, chego
+Dragon	sad	Forty knights stopped here on the way up. I still have their coats.	Quarenta cavaleiros pararam aqui antes de subir. Eu ainda tenho os casacos deles.	kill, slay, fight, fought, afraid, matar, mato, lutar, lutou, medo
+Dragon		They say it sleeps on gold. I say anyone who counted it isn't here to tell.	Dizem que ele dorme em cima de ouro. Quem contou não voltou pra confirmar.	gold, treasure, reward, ouro, tesouro, recompensa
+Dragon	worried	I saw it once. I thought it was the night moving.	Eu vi uma vez. Achei que era a noite se mexendo.
+PipDragon	happy	Me? No. The small one on the counter is Pip. He lights the candles.	Eu? Não. O pequenininho no balcão é o Pip. Ele acende as velas.
+PipDragon		A dragon that fits in a pocket is a guest. The other kind is a problem.	Dragão que cabe no bolso é hóspede. O outro tipo é problema.
+PipDragon		Ask Pip. He'll tell you he's terrible. He's afraid of the cat.	Pergunta pro Pip. Ele vai dizer que é terrível. Ele tem medo da gata.
+Treasure		Everything I own is in that jar. It's mostly buttons.	Tudo que eu tenho tá naquele pote. A maior parte é botão.
+Treasure	happy	Coins? I take them, I don't give them. That's how an inn works.	Moeda? Eu recebo, não dou. É assim que funciona uma taverna.
+Treasure		If one of your coins is missing, look under the little dragon.	Se sumiu uma moeda sua, olha embaixo do dragãozinho.
+Pocket		My apron pocket has a spoon, a key and a letter I never answered.	No bolso do meu avental tem uma colher, uma chave e uma carta que eu nunca respondi.
+Pocket	happy	Pip lives in pockets. Check yours before you leave.	O Pip mora em bolso. Confere o seu antes de ir embora.
+Pocket		Warm, dry and by the fire. That's how it is in here.	Quente, seco e perto do fogo. Aqui dentro é assim.
+PipEats	happy	I eat last and standing up. That's the job.	Eu como por último e em pé. É o serviço.
+PipEats		The crust of the bread. The rest is for the guests.	A casca do pão. O resto é dos hóspedes.
+PipEats		Whatever is left in the pot. Tonight, nothing is left.	O que sobra na panela. Hoje não sobrou nada.
+Menu	happy	Stew, bread and cheese. The stew is the reason people come back.	Ensopado, pão e queijo. O ensopado é o motivo de o povo voltar.
+Menu		Two coins the soup, one the beer. Water is free, but I'll look at you.	Duas moedas a sopa, uma a cerveja. Água é de graça, mas eu vou te olhar feio.	much, price, cost, bill, pay, water, quanto, custa, conta, pagar, água
+Menu		Dark beer, red wine and something the dwarves left. I don't recommend that one.	Cerveja escura, vinho tinto e um negócio que os anões deixaram. Esse eu não recomendo.	drink, beer, wine, beber, cerveja, vinho
+Menu	happy	Sit down, it's coming. Mind the bowl, it's hot.	Senta, que já vem. Cuidado com a tigela, tá quente.
+Menu		Whatever is in the pot. It's a short menu, but it's honest.	O que tiver na panela. O cardápio é curto, mas é honesto.
