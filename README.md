@@ -30,10 +30,10 @@ Or by hand: in **Edit > Project Settings > Package Manager**, add a scoped regis
 **From GitHub:** in **Window > Package Manager**, press **+**, choose **Add package from git URL** and paste:
 
 ```
-https://github.com/aluisiodev/pocket-npc.git#v0.3.0
+https://github.com/aluisiodev/pocket-npc.git#v0.4.0
 ```
 
-`#v0.3.0` keeps your project on that version. To update, paste the address again with a newer one from [Releases](https://github.com/aluisiodev/pocket-npc/releases). Without it, you get whatever is newest.
+`#v0.4.0` keeps your project on that version. To update, paste the address again with a newer one from [Releases](https://github.com/aluisiodev/pocket-npc/releases). Without it, you get whatever is newest.
 
 Then open the **Samples** tab of the package, import **Innkeeper**, open its scene and press Play.
 
@@ -50,10 +50,37 @@ Three lines or more per topic keep a character from sounding like a machine. It 
 
 | A line can have | What it does |
 |---|---|
-| When | Words such as `where, cave`. The line comes first when the message has one of them |
+| When | Words such as `where, cave`. The line comes first when the message has one of them. `why?`, `how much?` and other questions stand for every way of asking, and `not` for any sentence that says no. `baker + where?` needs both |
 | Mood | Any word your game understands, such as the name of a face |
 | If Yes, If No, If Why | What the character says if the player answers this line that way |
+| Follow Ups | What the character says when the player asks about this line |
 | `{word}` | Only in "Does not understand": a rare word the player used |
+
+## Keep the talk going
+
+People ask about what they have just heard. Give a line its own follow-ups, and the character can go on:
+
+> **Player:** who are you?
+> **Pip:** Your dragon! Didn't you read the label on the pants?
+> **Player:** what label?
+> **Pip:** The small one inside: "wash cold, do not iron, contains dragon".
+> **Player:** lol who wrote that?
+> **Pip:** The factory was in a hurry. They sewed the pocket with me inside.
+
+The first line has two **Follow Ups**: one for `label, what?` and one for `who?, wrote`. For every other question, add the topic **About the last line** and write a few answers that fit after anything, such as "Why? Ask my mother, she started it."
+
+Two more topics carry a talk a long way:
+
+- **People and things they know.** The baker, the ghost, the locked door: whatever the player may bring up at any time. A line for `baker/bread + who?` answers "who's the baker?", and one for `baker + where?` answers "and where does he live?". The `+` asks for both, and the `/` for one of them.
+- **Questions they ask.** After an answer, the character asks something back, one question at a time, and each one has follow-ups for what players say:
+
+> **Mira:** Four coins a night, breakfast included. Do you snore? It's for choosing the room.
+> **Player:** my wife says I do
+> **Mira:** There's always a witness. Room at the end of the hall, then, and we protect the innocent.
+
+Write one for `yes`, one for `no/not` and one for `*`, which stands for any other answer.
+
+When a message has more than one sentence, the character answers the last question: "Four coins? That's a lot. Can you do three?". If the first one answers its own question, it replies to both.
 
 ## Put it in your game
 
@@ -75,7 +102,7 @@ If you only want to know what a message is about, use `reader.Chances("are you a
 
 ## How it works
 
-Every message is broken into words, pairs of words and pieces of words. Each one falls into one of 65,536 buckets, and rare ones count more. Every topic has one weight per bucket, learned with logistic regression. A few rules handle what comes right after a line, such as "yes", "why" and "where is it?".
+Every message is broken into words, pairs of words and pieces of words. Each one falls into one of 65,536 buckets, and rare ones count more. Every topic has one weight per bucket, learned with logistic regression. A few rules handle what comes right after a line, such as "yes", "what label?" and "where is it?".
 
 It reads words, not meaning. A sentence with no familiar words is not understood, and that is what the list of missed messages is for.
 
@@ -91,11 +118,13 @@ Each phrase of the package, read by a model that was trained without it:
 | Messages about something else, noticed | 94% | 95% |
 | Messages asking for help, noticed | 88% | 78% |
 
-In other words, about one in three messages does not reach the right topic. It also does not read "not": "I don't want a room" sounds like "I want a room".
+In other words, about one in three messages does not reach the right topic. It reads "not" only when the player turns something down ("I don't want a room") or when you wrote a line for it: "I don't like beer" still sounds like "I like beer".
 
 To get these numbers yourself, use `dotnet run -c Release -- measure` inside `Tests~`. It takes less than a minute. [measurements.md](Tests~/measurements.md) has every topic, and a second test with invented players.
 
 No real player is in these tests. All the phrases and messages were written for this project, by the same author, so expect less with your players. The more you play and teach, the better your character gets.
+
+That is one message at a time. In a talk, follow-ups matter more. We talked to Mira and Pip of the [demo](https://aluisiodev.github.io/pocket-npc/), answering what they said, always in talks they had never seen. With version 0.3.0, 16 of 40 answers made sense. With this one, 69 of 80. The same person wrote the lines, talked and judged, and each of the two has more than a thousand lines. So take it as what many lines can do, not as a promise. A new character starts with a few and grows with the messages it misses.
 
 ## When a player is not well
 

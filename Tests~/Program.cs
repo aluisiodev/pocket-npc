@@ -1,6 +1,6 @@
 // Runs the package outside Unity: dotnet run -c Release (inside Tests~).
 // 1. The Innkeeper sample must give the answers in talk.txt. 2. The trainer must learn her topics again from the phrases.
-// To write talk.txt again after changing the lines or the model: dotnet run -c Release -- write
+// To write talk.txt and Unity/expected.txt again after changing the lines or the model: dotnet run -c Release -- write
 using System;
 using System.Collections.Generic;
 using System.Globalization;
@@ -37,6 +37,13 @@ if (args.Contains("demo"))
     var (trained, topics) = Trainer.Train(PhraseBook.Together(taught, PhraseBook.FromPackage()));
     File.WriteAllBytes(Path.Combine(package, "Demo~", "wwwroot", "model.bytes"), WordReader.WithIntents(trained, topics));
     Console.WriteLine($"The demo's model is ready: {Trainer.Misread(new WordReader(trained, topics), topics, taught).Count} of {taught.Count} phrases misread");
+    // Every mood of the lines needs its picture, or the character disappears.
+    string page = Path.Combine(tests, "..", "Demo~", "wwwroot");
+    var faces = from who in new[] { "mira", "pip" }
+                from line in File.ReadLines(Path.Combine(page, who + ".tsv"))
+                select who + "-" + (line.Split('\t')[1] is { Length: > 0 } mood ? mood : "normal") + ".png";
+    var missing = faces.Distinct().Where(face => !File.Exists(Path.Combine(page, face))).ToList();
+    if (missing.Count > 0) { Console.WriteLine("Missing pictures: " + string.Join(", ", missing)); return 1; }
     return 0;
 }
 
@@ -59,7 +66,21 @@ foreach (string line in expected)
     if (reply.topic != parts[1] || reply.text != parts[3] || Math.Abs(reply.chance - float.Parse(parts[2], CultureInfo.InvariantCulture)) > .002f)
         failures.Add($"expected {line}\n     got {written.Last()}");
 }
-if (args.Contains("write")) { File.WriteAllText(Path.Combine(tests, "talk.txt"), string.Join("\n", written) + "\n"); return 0; }
+if (args.Contains("write"))
+{
+    File.WriteAllText(Path.Combine(tests, "talk.txt"), string.Join("\n", written) + "\n");
+    // What the checks inside Unity must give.
+    var inUnity = new List<string>();
+    talk = new Conversation(mira, reader);
+    foreach (string line in File.ReadAllLines(Path.Combine(tests, "Unity", "talk.txt")))
+    {
+        if (line == "---") { talk = new Conversation(mira, reader); inUnity.Add(line); continue; }
+        var r = talk.Answer(line);
+        inUnity.Add(string.Join(" | ", line, r.topic, r.chance.ToString("F3", CultureInfo.InvariantCulture), r.mood, "help=" + r.needsHelp, "events=1", r.text));
+    }
+    File.WriteAllText(Path.Combine(tests, "Unity", "expected.txt"), string.Join("\n", inUnity) + "\n");
+    return 0;
+}
 Console.WriteLine($"Conversation: {written.Count(l => l != "---")} messages, {failures.Count} wrong");
 
 void Check(bool right, string what) { if (!right) failures.Add(what); }
@@ -129,6 +150,79 @@ Check(guest.Answer("which hdmi cable do i need for my tv").topic != "Rooms", "th
 guest.Answer("i need a room");
 Check(guest.Answer("is it expensive").topic == "Rooms", "a short question right after a line lost its topic");
 
+// Follow-ups: a word, a kind of question in two languages, "not", and the lines for any last line.
+var keeper = new Character { model = mira.model, intents = mira.intents, topics =
+{
+    new Topic { intent = "Greeting", lines = { new Line { text = "Hi. Mind the zipper, I live here.", followUps =
+    {
+        new FollowUp { when = "zipper, zíper", text = "It sticks." }, new FollowUp { when = "why?", text = "It's free." }, new FollowUp { when = "how much?", text = "Three months." }
+    } } } },
+    new Topic { intent = "Rooms", lines = { new Line { text = "One room left." }, new Line { text = "Then the bench is free.", when = "not" } } },
+    new Topic { intent = Character.LastLine, lines = { new Line { text = "Ask my mother.", when = "why?" }, new Line { text = "Really.", when = "really?" }, new Line { text = "You see?" } } },
+    new Topic { intent = Character.Unknown, lines = { new Line { text = "What?" } } }
+} };
+void Says(string what, params string[] messagesAndAnswers)
+{
+    var with = new Conversation(keeper, reader);
+    for (int i = 0; i < messagesAndAnswers.Length; i += 2)
+    {
+        string got = with.Answer(messagesAndAnswers[i]).text;
+        Check(got == messagesAndAnswers[i + 1], $"{what}: \"{messagesAndAnswers[i]}\" got \"{got}\"");
+    }
+}
+Says("a word of the last line", "hi", "Hi. Mind the zipper, I live here.", "a zipper?", "It sticks.", "why?", "It's free.", "why?", "Ask my mother.");
+Says("a kind of question, in Portuguese", "oi", "Hi. Mind the zipper, I live here.", "por quê?", "It's free.", "há quanto tempo?", "Three months.", "sério?", "Really.");
+Says("the last question of a message", "hi", "Hi. Mind the zipper, I live here.", "haha nice. do you have a room?", "One room left.");
+Says("turning it down", "i dont want a room", "Then the bench is free.");
+
+// People and things the character knows, and the questions it asks back.
+Line Asked(string text, params string[] whenAndText) => new Line { text = text, followUps = Enumerable.Range(0, whenAndText.Length / 2).Select(i => new FollowUp { when = whenAndText[2 * i], text = whenAndText[2 * i + 1] }).ToList() };
+void Talks(string what, Character who, params string[] messagesAndAnswers) { var before = keeper; keeper = who; Says(what, messagesAndAnswers); keeper = before; }
+Character Knowing(params Line[] asks) => new Character { characterName = "Mira", model = mira.model, intents = mira.intents, topics =
+{
+    new Topic { intent = "Greeting", lines = { new Line { text = "Hi." } } },
+    new Topic { intent = Character.Knows, lines =
+    {
+        new Line { text = "Flour up to the eyebrows.", when = "baker/bread + who?/what?" }, new Line { text = "Two doors down.", when = "baker/bread + where?" }, new Line { text = "That one.", when = "baker" },
+        new Line { text = "In the mountain.", when = "dragon + where?" }, new Line { text = "Upstairs, next to mine.", when = "room/bed + where?/live/sleep" },
+    } },
+    new Topic { intent = Character.LastLine, lines = { new Line { text = "I'm calm.", when = "don't worry..." }, new Line { text = "It's written.", when = "it's a deal..." }, new Line { text = "I asked the cat.", when = "why?" }, new Line { text = "Who knows.", when = "is it?" } } },
+    new Topic { intent = Character.Asks, lines = asks.ToList() },
+    new Topic { intent = Character.Unknown, lines = { new Line { text = "What?" } } }
+} };
+Talks("the right one of what it knows", Knowing(), "who is the baker?", "Flour up to the eyebrows.", "where is he?", "Two doors down.");
+Talks("another subject in the question", Knowing(), "where does the dragon sleep?", "In the mountain.");
+Talks("a word alone", Knowing(), "the baker, huh", "That one.");
+Character Asking() => Knowing(Asked("Do you snore?", "yes/sim/sometimes", "Then the end of the corridor.", "no/not", "Everybody says no.", "*", "The wall will tell me.", "back?", "Me? Never.", "why?", "For the room."));
+Talks("an answer to its question", Asking(), "hi", "Hi. Do you snore?", "no, never", "Everybody says no.");
+Talks("any other answer", Asking(), "hi", "Hi. Do you snore?", "my wife left a note about it", "The wall will tell me.");
+Talks("an answer that is no answer", Asking(), "hi", "Hi. Do you snore?", "not sure", "The wall will tell me.");
+Talks("yes, in Portuguese", Asking(), "hi", "Hi. Do you snore?", "acho que às vezes sim", "Then the end of the corridor.");
+Talks("the question turned back", Asking(), "hi", "Hi. Do you snore?", "and you?", "Me? Never.");
+Talks("why it asks", Asking(), "hi", "Hi. Do you snore?", "yeah, why do you ask?", "For the room.");
+Talks("an answer and a question", Asking(), "hi", "Hi. Do you snore?", "sometimes. who is the baker?", "Then the end of the corridor. Flour up to the eyebrows.");
+Talks("a remark about what it said, not an answer", Asking(), "hi", "Hi. Do you snore?", "relax!", "I'm calm.");
+Talks("a yes with a no after it", Asking(), "hi", "Hi. Do you snore?", "yes. don't tell anyone", "Then the end of the corridor.");
+Talks("a no after a but", Asking(), "hi", "Hi. Do you snore?", "my wife does, but not me", "The wall will tell me.");
+Talks("no way", Asking(), "hi", "Hi. Do you snore?", "no way", "Everybody says no.");
+Talks("an answer and something it knows", Asking(), "hi", "Hi. Do you snore?", "sometimes. I never sleep in a cold room", "Then the end of the corridor. Upstairs, next to mine.");
+Character InPortuguese() { var c = Asking(); c.language = "pt"; return c; }
+Talks("the Portuguese no", InPortuguese(), "oi", "Hi. Do you snore?", "ronco no inverno", "The wall will tell me.");
+foreach (string plain in new[] { "quero", "eu quero", "i want to", "não quero" })
+{
+    Check(!new Conversation(Asking(), reader).Answer(plain).needsHelp, $"\"{plain}\" is not a cry for help");
+    var deadly = new Conversation(new Character { characterName = "Mira", topics = { new Topic { intent = "Greeting", lines = { new Line { text = "Do you want to die up there?" } } } } }, reader);
+    deadly.Answer("hi");
+    if (plain == "i want to") Check(deadly.Answer(plain).needsHelp, "\"I want to\" after a line about dying needs help");
+}
+Check(Rules.Simply("there is a candle, does that count?", true) == "there is a candle" && Rules.Simply("what if I told you I am a king", false) == "I am a king", "the words around a message are kept");
+Check(Rules.IsUnsure("nao sei") && !Rules.IsUnsure("nao") && Rules.SaysNo("nunca lembro") && !Rules.SaysNo("not sure") && !Rules.SaysNo("sim"), "\"no\" and \"I don't know\" are read wrong");
+Check(Rules.SameWord("barrels", "barrel") && Rules.SameWord("dragon", "draogn") && !Rules.SameWord("cadeira", "cadeia") && !Rules.SameWord("barato", "barata"), "words are matched wrong");
+Check(new Character { characterName = "Mira" }.WithoutName("hey Mira, how much is a room?") == "how much is a room?" && new Character { characterName = "Mira" }.WithoutName("hi Mira") == null, "the name is not taken out");
+Check(new Conversation(older).Answer("why?").topic == Character.Unknown, "a character without follow-ups answers one");
+Check(Rules.Sentences("Hi! Four coins? That's a lot, but ok").SequenceEqual(new[] { "Hi!", "Four coins?", "That's a lot", "but ok" }), "a message is split wrong");
+Check(Rules.WithoutNotWanting("I don't want a room") == "I want a room" && Rules.WithoutNotWanting("não quero quarto") == "quero quarto" && Rules.WithoutNotWanting("a room") == null, "\"not\" is read wrong");
+
 // The numbers of the character win over the ones of the model.
 mira.sureEnough = .99f;
 Check(!new Conversation(mira, reader).Answer("got any rooms left?").understood, "sureEnough does nothing");
@@ -197,9 +291,11 @@ static Character ReadCharacter(string path)
             case "- intent": character.topics.Add(new Topic { intent = value }); break;
             case "about": topic.about = value; break;
             case "phrases": topic.phrases = value; break;
+            case "- when": said.followUps.Add(new FollowUp { when = value }); break;
             case "- text": topic.lines.Add(new Line { text = value }); break;
             case "when": said.when = value; break;
-            case "mood": said.mood = value; break;
+            case "text": said.followUps.Last().text = value; break;
+            case "mood": if (said.followUps.Count > 0) said.followUps.Last().mood = value; else said.mood = value; break;
             case "ifYes": said.ifYes = value; break;
             case "ifNo": said.ifNo = value; break;
             case "ifWhy": said.ifWhy = value; break;

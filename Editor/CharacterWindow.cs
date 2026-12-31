@@ -137,7 +137,7 @@ namespace PocketNpc.Editor
             {
                 string intent = topics.GetArrayElementAtIndex(i).FindPropertyRelative("intent").stringValue;
                 int lines = i < character.topics.Count ? character.topics[i].lines.Count(l => !string.IsNullOrWhiteSpace(l.text)) : 0;
-                string label = (intent == Character.Unknown ? "Does not understand" : intent) + (lines == 0 ? "  (no lines)" : $"  ({lines})");
+                string label = Called(intent) + (lines == 0 ? "  (no lines)" : $"  ({lines})");
                 if (GUILayout.Toggle(chosen == i, label, "Button") && chosen != i) { chosen = i; GUI.FocusControl(null); }
             }
             EditorGUILayout.EndScrollView();
@@ -151,10 +151,21 @@ namespace PocketNpc.Editor
             }
         }
 
+        // The topics nobody has to teach: their lines wait for words, not for phrases.
+        static readonly (string intent, string called, string help)[] OwnTopics =
+        {
+            (Character.Unknown, "Does not understand", "Said when the character does not understand. {word} becomes a word the player used: \"{word}? Never heard of it.\" Lines with {word} are skipped when there is no good word."),
+            (Character.LastLine, "About the last line", "Said when the player asks about whatever the character said last, and that line has no follow-up for it. Write answers that fit after any line: \"Why? Ask my mother, she started it.\" In When, \"why?\" stands for every way of asking why, and \"don't worry...\" for remarks of that kind. Lines with an empty When answer other remarks, such as \"that's a lot\"."),
+            (Character.Knows, "People and things they know", "Said whenever the player brings it up, whatever the talk is about. In When, write who or what it is and what players ask about it: \"baker/bread + who?\", \"baker + where?/live\". The one that fits the message best wins. \"baker\" alone answers everything else about the baker."),
+            (Character.Asks, "Questions they ask", "Asked after an answer that asks nothing, one at a time, so that the talk goes on: \"And what brings you here?\" In When, write the words that bring it up, or leave it empty for any moment. Give each question a follow-up for \"*\" that suits any answer, and others for the answers you expect: \"yes\", \"no/not\", \"dragon/gold\", \"back?\" (\"and you?\") and \"why?\"."),
+        };
+        static string Called(string intent) => OwnTopics.FirstOrDefault(t => t.intent == intent).called ?? intent;
+        static bool Learns(string intent) => intent == Character.Unknown || OwnTopics.All(t => t.intent != intent);
+
         GenericMenu AddMenu()
         {
             var menu = new GenericMenu();
-            if (character.Find(Character.Unknown) == null) menu.AddItem(new GUIContent("Does not understand"), false, () => AddTopic(Character.Unknown));
+            foreach (var own in OwnTopics.Where(t => character.Find(t.intent) == null)) menu.AddItem(new GUIContent(own.called), false, () => AddTopic(own.intent));
             foreach (var b in builtIns)
             {
                 var label = new GUIContent($"{b.group}/{b.intent}: {b.description.Replace("/", " ")}");
@@ -167,7 +178,7 @@ namespace PocketNpc.Editor
         void AddTopic(string intent)
         {
             Undo.RecordObject(character, "Add topic");
-            character.topics.Add(new Topic { intent = intent, lines = { new Line() } });
+            character.topics.Add(new Topic { intent = intent, lines = intent == Character.LastLine ? Character.LastLineQuestions() : new List<Line> { new Line() } });
             EditorUtility.SetDirty(character);
             chosen = character.topics.Count - 1;
             conversation = null;
@@ -194,7 +205,7 @@ namespace PocketNpc.Editor
 
             using (new EditorGUILayout.HorizontalScope())
             {
-                EditorGUILayout.LabelField(intent == Character.Unknown ? "Does not understand" : intent, EditorStyles.boldLabel);
+                EditorGUILayout.LabelField(Called(intent), EditorStyles.boldLabel);
                 if (GUILayout.Button("Remove topic", GUILayout.Width(100)) && EditorUtility.DisplayDialog("Pocket NPC", $"Remove {intent} and its lines?", "Remove", "Keep"))
                 {
                     topics.DeleteArrayElementAtIndex(chosen);
@@ -203,12 +214,13 @@ namespace PocketNpc.Editor
                     return;
                 }
             }
-            if (intent == Character.Unknown)
-                EditorGUILayout.HelpBox("Said when the character does not understand. {word} becomes a word the player used: \"{word}? Never heard of it.\" Lines with {word} are skipped when there is no good word.", MessageType.Info);
+            var own = OwnTopics.FirstOrDefault(t => t.intent == intent);
+            if (own.intent != null) EditorGUILayout.HelpBox(own.help, MessageType.Info);
             else if (builtIn.intent != null)
                 EditorGUILayout.HelpBox($"Built in: {builtIn.description}. It already knows many phrases. Add more only if you miss some.", MessageType.Info);
 
             EditorGUILayout.PropertyField(topic.FindPropertyRelative("lines"), new GUIContent("What the character says"), true);
+            if (!Learns(intent)) { EditorGUILayout.EndScrollView(); return; }
             if (intent != Character.Unknown) EditorGUILayout.PropertyField(topic.FindPropertyRelative("about"));
             EditorGUILayout.PropertyField(topic.FindPropertyRelative("phrases"), new GUIContent("What players say"));
             int count = topic.FindPropertyRelative("phrases").stringValue.Split('\n').Count(p => p.Trim().Length > 0);
@@ -276,7 +288,7 @@ namespace PocketNpc.Editor
                 menu.AddItem(new GUIContent($"Write lines about {missed.missingTopic}"), false, () => { AddTopic(missed.missingTopic); notUnderstood.Remove(missed); });
                 menu.AddSeparator("");
             }
-            foreach (var topic in character.topics)
+            foreach (var topic in character.topics.Where(t => Learns(t.intent)))
             {
                 var chosenTopic = topic;
                 string label = topic.intent == Character.Unknown ? "It is right not to understand this" : topic.intent;

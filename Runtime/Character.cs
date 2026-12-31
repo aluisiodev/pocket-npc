@@ -6,18 +6,32 @@ using UnityEngine;
 
 namespace PocketNpc
 {
+    /// <summary>What a character says when the player asks about something it just said.</summary>
+    [Serializable]
+    public sealed class FollowUp
+    {
+        [Tooltip("What the player asks, separated by commas. A question such as \"why?\", \"who?\", \"where?\", \"when?\", \"how?\", \"how much?\", \"what?\", \"what name?\", \"really?\", \"what do you mean?\" or \"is it?\" (any yes or no question) stands for every way of asking it. " +
+            "\"not\" is any sentence that says no, \"don't worry...\" any remark of that kind and \"*\" any remark at all. Anything else is a word the message must have. \"baker + why?\" needs both, and \"baker/bread + why?\" one of the first two and the question.")]
+        public string when = "";
+        [TextArea(1, 3)] public string text = "";
+        [Tooltip("Optional. Empty keeps the mood of the line.")] public string mood = "";
+    }
+
     /// <summary>Something the character can say.</summary>
     [Serializable]
     public sealed class Line
     {
         [TextArea(1, 4)] public string text = "";
-        [Tooltip("Optional. Words separated by commas. The line is only used, and comes first, when the message has one of them.")]
+        [Tooltip("Optional. Words separated by commas. The line is only used, and comes first, when the message has one of them. " +
+            "\"why?\", \"where?\", \"how much?\" and other questions stand for every way of asking, \"not\" for any sentence that says no and \"don't worry...\" for any remark of that kind. \"baker + why?\" needs both, and \"baker/bread + why?\" one of the first two and the question.")]
         public string when = "";
         [Tooltip("Optional. Any word your game understands, such as the name of a face or an animation.")]
         public string mood = "";
         [Tooltip("Optional. What the character says if the player answers this line with yes."), TextArea(1, 3)] public string ifYes = "";
         [Tooltip("Optional. What the character says if the player answers this line with no."), TextArea(1, 3)] public string ifNo = "";
         [Tooltip("Optional. What the character says if the player answers this line with why."), TextArea(1, 3)] public string ifWhy = "";
+        [Tooltip("Optional. What the character says when the player asks about this line: \"what label?\", \"who wrote it?\". Each one is said once.")]
+        public List<FollowUp> followUps = new List<FollowUp>();
     }
 
     /// <summary>Something players talk about, and what the character has to say about it.</summary>
@@ -39,6 +53,13 @@ namespace PocketNpc
     {
         /// <summary>The topic for messages the character does not understand.</summary>
         public const string Unknown = "Unknown";
+        /// <summary>The topic for questions and remarks about whatever the character said last, when that line has no follow-up for them.</summary>
+        public const string LastLine = "LastLine";
+        /// <summary>The topic for people and things that can come up at any time: "baker + who?". Its lines answer whatever the talk is about.</summary>
+        public const string Knows = "Knows";
+        /// <summary>The topic for the questions the character asks the player, one at a time, when its answer asks nothing.
+        /// "And what brings you here?", with a follow-up for "*" that suits any answer.</summary>
+        public const string Asks = "Asks";
 
         [Tooltip("Players will call the character by this name.")]
         public string characterName = "";
@@ -67,7 +88,9 @@ namespace PocketNpc
         public string Help => InLanguage(string.IsNullOrWhiteSpace(help) ? EnglishHelp : help, EnglishHelp, PortugueseHelp); // never empty
 
         string InLanguage(string text, string english, string portuguese) =>
-            text == english && (language ?? "").Trim().StartsWith("pt", StringComparison.OrdinalIgnoreCase) ? portuguese : text;
+            text == english && IsPortuguese ? portuguese : text;
+
+        internal bool IsPortuguese => (language ?? "").Trim().StartsWith("pt", StringComparison.OrdinalIgnoreCase);
 
         [Tooltip("How sure the model must be to answer, from 0 to 1. Higher: fewer wrong answers and more \"I don't understand\". 0 uses the value that came with the model (0.13)."), Range(0, 1)]
         public float sureEnough = 0;
@@ -100,6 +123,15 @@ namespace PocketNpc
             return Regex.Replace(message, pattern, "lume", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
         }
 
+        /// <summary>"Hey Mira, how much is a room?" without the call at the start or at the end. Null when there is none, or nothing else.</summary>
+        internal string WithoutName(string message)
+        {
+            if (string.IsNullOrWhiteSpace(characterName)) return null;
+            string name = Regex.Escape(characterName.Trim());
+            string rest = Regex.Replace(message, @"^\s*(?:(?:hey|hi|hello|yo|oh|so|and|ok|okay|please|ei|oi|ola|olá|e|ah|então|entao|ô|ó|o|valeu)[ ,]+)?" + name + @"\s*[,!.:]\s*(?=\S)|\s*,\s*" + name + @"(?=\s*[.!?]*\s*$)", "", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+            return rest == message || Rules.Plain(rest).Length == 0 ? null : rest;
+        }
+
         /// <summary>Names that are also everyday words, in English or Portuguese.</summary>
         [NoAutoStaticsCleanup]
         static readonly string[] AlsoWords = ("will|may|mark|bill|hope|rose|grace|faith|joy|dawn|summer|autumn|april|june|august|art|jack|rich|frank|hunter|chase|angel|sunny|sky|star|rusty|" +
@@ -112,8 +144,13 @@ namespace PocketNpc
         {
             foreach (string intent in new[] { Unknown, "Greeting", "Goodbye", "Thanks", "Agree", "Refuse", "Reaction", "Identity", "Feelings", "AboutMe", "Compliment", "Insult" })
                 topics.Add(new Topic { intent = intent, lines = { new Line() } });
+            topics.Add(new Topic { intent = LastLine, lines = LastLineQuestions() });
             UseBuiltInModel();
         }
+
+        /// <summary>Empty lines for the questions players ask most about whatever they have just heard.</summary>
+        public static List<Line> LastLineQuestions() =>
+            new List<string> { "why?", "who?", "where?", "when?", "how?", "how much?", "what?", "really?", "what do you mean?", "is it?", "don't worry...", "it's a deal...", "I'll help you...", "you are funny...", "" }.ConvertAll(when => new Line { when = when });
 
         /// <summary>Back to the model that comes with the package, which knows only the built-in topics.</summary>
         public void UseBuiltInModel()

@@ -4,7 +4,7 @@ Everything is in the namespace `PocketNpc`.
 
 ## Conversation
 
-One player talking to one character. It remembers the last line, so "yes", "no" and "why" make sense.
+One player talking to one character. It remembers the last line, so "yes", "no", "why" and "what label?" make sense.
 
 | | |
 |---|---|
@@ -18,12 +18,12 @@ It lives in memory only. To start again, make a new one.
 
 | Field | |
 |---|---|
-| `text` | What to show |
+| `text` | What to show. When the message has two parts, or when the character asks something back, it is more than one line |
 | `mood` | The mood you gave the line, or empty |
-| `topic` | What the message was about, or `Character.Unknown` |
+| `topic` | What the message was about, or `Character.Unknown`. `Character.LastLine` when the answer is one of the lines that fit after anything, and `Character.Knows` when it is about something the character knows |
 | `chance` | From 0 to 1. It is 1 when a rule decided. Use it to compare messages, not as a real probability |
 | `needsHelp` | The player may be in danger, or lost someone to suicide. Show `text` plainly |
-| `understood` | False when the character did not understand |
+| `understood` | False when the character did not understand, even if it found something to say about its last line |
 | `missingTopic` | The topic of the message, when the character has no lines about it |
 
 ## CharacterChat
@@ -55,6 +55,53 @@ Call `AddListener` on the field itself, as in `chat.onNeedsHelp.AddListener(...)
 | `model` | The trained model. The Train button fills it in |
 | `CreateReader()` | A reader that several characters can share |
 
+## Line and FollowUp
+
+| Field of `Line` | |
+|---|---|
+| `text`, `mood` | What the character says, and how |
+| `when` | What calls the line. See below |
+| `ifYes`, `ifNo`, `ifWhy` | The answer to a plain yes, no or why |
+| `followUps` | A list of `FollowUp`, each with `when`, `text` and `mood`. Each one is said once, while the talk is still about this line |
+
+`when` takes entries separated by commas:
+
+| Entry | Matches |
+|---|---|
+| `label` | The word, also in the plural |
+| `why?` `who?` `where?` `when?` `how?` `what?` | That kind of question, in English or Portuguese: `why?` also matches "how come" and "por que" |
+| `how much?` | Any amount: how many, how long, how old |
+| `what name?` | "What's his name?", "how is she called?" |
+| `really?` | "Are you sure?", "seriously?" |
+| `what do you mean?` | "I don't get it" |
+| `is it?` | Any yes or no question |
+| `?` | Any question |
+| `back?` | "And you?" |
+| `yes` `no` | An answer that starts that way: "sure", "of course", "nope", "never" |
+| `not` | A sentence that says no |
+| `don't worry...` | A remark of that kind. Write any example and end it with `...`: `I want a sword...`, `it's a deal...`, `you are funny...`, `my horse is tired...`, `bring me a bowl...` |
+| `*` | Any remark. Only in follow-ups |
+
+And they can be put together:
+
+| Entry | Matches |
+|---|---|
+| `baker/bread` | One of the words |
+| `baker/bread + where?` | One of the words, and the question |
+
+The line that suits the message best wins: a rare word counts more than a common one, and two parts more than one.
+
+## Topics that nobody has to teach
+
+They have no phrases. Their lines wait for words, whatever the talk is about.
+
+| Topic | In the window | |
+|---|---|---|
+| `Character.Unknown` | Does not understand | `{word}` becomes a rare word of the message |
+| `Character.LastLine` | About the last line | Questions and remarks about any other line. The ones with an empty `when` answer remarks, such as "that's a lot" |
+| `Character.Knows` | People and things they know | Whatever can come up at any time. Each line is said once |
+| `Character.Asks` | Questions they ask | Asked after an answer that asks nothing, one at a time and each one once. `when` has the words that bring it up, or is empty. It is not asked when the player has just asked something back, in serious moments, or after a line whose mood is `sad` |
+
 ## WordReader
 
 Only the reading, without lines. It works outside Unity too.
@@ -71,6 +118,6 @@ Reading one message takes well under a millisecond on a computer. The model take
 
 ## What it does not do
 
-- It does not read "not": "I don't want a room" sounds like "I want a room".
+- It reads "not" only when the player turns something down, or when a line is written for `not`. "I don't like beer" sounds like "I like beer".
 - It does not save the talk, and does not know the state of your game. Use `topic` to connect the two.
 - It only knows English and Brazilian Portuguese, until you write phrases in another language.
