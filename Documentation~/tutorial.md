@@ -109,13 +109,37 @@ This line comes first when the message has one of those words.
 
 `who?` stands for every way of asking who. Then add the topic **About the last line** for the questions you did not think of. Its lines must fit after anything he says: `Ask the fog. It was there.` for `why?`, and `As sure as the tide.` for `really?`.
 
-## 7. Teach what he missed
+## 7. Give him things to know, and something to ask
+
+Players ask about anything, at any moment. Add the topic **People and things they know**:
+
+| When | Text |
+|---|---|
+| `cook + who?/name` | `Old Berta. She salted the soup twice, once for her and once for the sea.` |
+| `cook + where?` | `On the Marigold, with the good spoon.` |
+| `cook` | `Don't tell her I said it, but I miss the soup.` |
+| `light/lamp + why?/how?/out` | `It doesn't go out alone. I've asked it.` |
+
+`cook + where?` needs the word and the question. `who?/name` needs one of them. The line with only `cook` is for everything else about her.
+
+Then add **Questions they ask**. He asks one of them after an answer, when nobody has asked him anything back. Write `Did you ever sail at night?`, and in its **Follow Ups**:
+
+| When | Text |
+|---|---|
+| `yes/once` | `Then you know. The water talks more when it can't see you.` |
+| `no/not/never` | `Keep it that way. The day has enough waves.` |
+| `back?` | `Once. I came back to the wrong pier and stayed.` |
+| `*` | `Hm. The sea says that too, in winter.` |
+
+`*` is for any other answer, so write something that suits all of them. `back?` is "and you?". Five or six questions keep a talk alive for a long time.
+
+## 8. Teach what he missed
 
 Talk to him for a few minutes, the way a player would: in a hurry, with typos, about anything. Every message he did not understand goes to a list in the window. Choose the topic it belongs to and teach it with one click. Train again when you are done.
 
 This step makes more difference than any setting. Ask somebody else to do it too. You already know what he can answer, and they don't.
 
-## 8. Put him in a scene
+## 9. Put him in a scene
 
 1. Create an empty object and add **Pocket NPC > Character Chat**. Choose `Keeper`.
 2. Connect the **On Submit** (or **On End Edit**) event of your input field to `CharacterChat.Send`. Choose it under **Dynamic string**, so it gets what the player typed.

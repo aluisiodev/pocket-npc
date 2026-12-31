@@ -5,11 +5,18 @@
 - Characters go on talking about what they have just said. A line can have **Follow Ups**: "Didn't you read the label?" "What label?" "The small one inside." Each one is called by a word or by a kind of question, such as `who?`, in English and Portuguese.
 - **About the last line**, a topic for the questions that no follow-up covers: "why?", "really?", "what do you mean?" and remarks such as "that's a lot".
 - A message with more than one sentence gets an answer to its last question. "Hi, do you have a room?" is not only a greeting anymore.
+- **People and things they know**, a topic for whatever the player may bring up at any time: "who's the baker?", "and where does he live?".
+- **Questions they ask**, a topic for what the character asks back, one question at a time, with follow-ups for each kind of answer.
+- **When** understands more: `baker + where?` needs both, `baker/bread` one of them, `*` is any remark, `?` any question, `back?` is "and you?" and `don't worry...` any remark of that kind.
+- When a message answers the character and also asks or says something else, the character replies to both.
+- "Sure", "of course" and "nope" count as yes and no at the start of a longer answer. "A sandwich, but don't touch the ham" is no "no", and neither is the Portuguese "no", which means "in the".
 - "I don't want a room" is read as turning down the room. A line can be written for `not`.
 - When a character has nothing to say about its best guess, it tries the second one.
-- Mira, in the sample, has 82 follow-ups and 44 lines about the last line. In the demo, she and Pip also learned 13 topics more, such as their age, each other, the price and the locked door.
+- "I want to" and "quero", alone, no longer show the help message, unless they answer a line about dying or getting hurt.
+- Mira, in the sample, has 82 follow-ups, 146 lines about the last line, 23 about what she knows and 6 questions. In the demo, she and Pip have more than a thousand lines each, and 13 topics more, such as their age, each other, the price and the locked door.
+- In new talks with the two of the demo, 69 of 80 answers made sense. With 0.3.0, 16 of 40.
 - The demo answers truthfully about what is saved: only what you chose to send.
-- Characters made before keep working. Without follow-ups, 16 of 1,235 test messages get another topic than in 0.3.0.
+- Characters made before keep working. Without the new topics, 15 of 1,235 test messages get another topic than in 0.3.0.
 - On OpenUPM: the README shows how to install and update from there.
 - A demo in the browser: an inn with Mira and Pip, a pocket dragon, and a guest book that shows what the package understood. Visitors who tick a box send what they type, to help the package understand people better.
 - 77 test messages were also in the phrases, or differed only by an accent, a comma or a hyphen: they left `Tests~/data`, and the test now checks for it. The numbers stay about the same.

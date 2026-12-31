@@ -50,7 +50,7 @@ Three lines or more per topic keep a character from sounding like a machine. It 
 
 | A line can have | What it does |
 |---|---|
-| When | Words such as `where, cave`. The line comes first when the message has one of them. `why?`, `how much?` and other questions stand for every way of asking, and `not` for any sentence that says no |
+| When | Words such as `where, cave`. The line comes first when the message has one of them. `why?`, `how much?` and other questions stand for every way of asking, and `not` for any sentence that says no. `baker + where?` needs both |
 | Mood | Any word your game understands, such as the name of a face |
 | If Yes, If No, If Why | What the character says if the player answers this line that way |
 | Follow Ups | What the character says when the player asks about this line |
@@ -69,7 +69,18 @@ People ask about what they have just heard. Give a line its own follow-ups, and 
 
 The first line has two **Follow Ups**: one for `label, what?` and one for `who?, wrote`. For every other question, add the topic **About the last line** and write a few answers that fit after anything, such as "Why? Ask my mother, she started it."
 
-When a message has more than one sentence, the character answers the last question: "Four coins? That's a lot. Can you do three?".
+Two more topics carry a talk a long way:
+
+- **People and things they know.** The baker, the ghost, the locked door: whatever the player may bring up at any time. A line for `baker/bread + who?` answers "who's the baker?", and one for `baker + where?` answers "and where does he live?". The `+` asks for both, and the `/` for one of them.
+- **Questions they ask.** After an answer, the character asks something back, one question at a time, and each one has follow-ups for what players say:
+
+> **Mira:** Four coins a night, breakfast included. Do you snore? It's for choosing the room.
+> **Player:** my wife says I do
+> **Mira:** There's always a witness. Room at the end of the hall, then, and we protect the innocent.
+
+Write one for `yes`, one for `no/not` and one for `*`, which stands for any other answer.
+
+When a message has more than one sentence, the character answers the last question: "Four coins? That's a lot. Can you do three?". If the first one answers its own question, it replies to both.
 
 ## Put it in your game
 
@@ -113,7 +124,7 @@ To get these numbers yourself, use `dotnet run -c Release -- measure` inside `Te
 
 No real player is in these tests. All the phrases and messages were written for this project, by the same author, so expect less with your players. The more you play and teach, the better your character gets.
 
-That is one message at a time. In a talk, follow-ups matter more. We talked to Mira and Pip of the [demo](https://aluisiodev.github.io/pocket-npc/), answering what they said, with new talks that were not used to improve anything: 40 messages with version 0.3.0 and 40 with this one. 16 answers made sense before, and 27 now. The same person wrote the lines, talked and judged, so take it as a comparison, not as a promise.
+That is one message at a time. In a talk, follow-ups matter more. We talked to Mira and Pip of the [demo](https://aluisiodev.github.io/pocket-npc/), answering what they said, always in talks they had never seen. With version 0.3.0, 16 of 40 answers made sense. With this one, 69 of 80. The same person wrote the lines, talked and judged, and each of the two has more than a thousand lines. So take it as what many lines can do, not as a promise. A new character starts with a few and grows with the messages it misses.
 
 ## When a player is not well
 

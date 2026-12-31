@@ -1,73 +1,73 @@
-hi | Greeting | 0.701 | happy | help=False | events=1 | Welcome to the Last Lantern. Wipe your boots, please.
+hi | Greeting | 0.701 | happy | help=False | events=1 | Welcome to the Last Lantern. Wipe your boots, please. Did you eat today?
 got any rooms left? | Rooms | 0.637 |  | help=False | events=1 | One room left, over the kitchen. Four coins, and it smells of bread. Do you want it?
-yes | Rooms | 1.000 |  | help=False | events=1 | It's yours. Second door. Don't open the first one.
+yes | Rooms | 1.000 |  | help=False | events=1 | It's yours. Second door. Don't open the first one. What do people call you?
 whats the price | Rooms | 0.731 |  | help=False | events=1 | Four coins a night, breakfast included. Five if you snore.
-where is it | Rooms | 0.545 |  | help=False | events=1 | Upstairs, second door. If it's locked, it's the wrong door.
-i heard theres a dragon up there | Dragon | 0.710 | worried | help=False | events=1 | Keep your voice down. Half this room lost a barn to it. Are you going up there?
-why | Dragon | 1.000 | worried | help=False | events=1 | Because it hears its name. Or so they say.
-where does it live | Dragon | 0.401 | worried | help=False | events=1 | Past the burned forest, two days up. Nobody needs a map. Follow the smoke.
-how do i kill it | Dragon | 0.427 | sad | help=False | events=1 | Forty knights stopped here on the way up. I still have their coats.
-is there gold | Dragon | 0.072 |  | help=False | events=1 | They say it sleeps on gold. I say anyone who counted it isn't here to tell.
-mira you are the best | Compliment | 0.168 | happy | help=False | events=1 | Stop it. You'll make me burn the bread.
+where is it | Rooms | 0.545 |  | help=False | events=1 | Upstairs, second door. If it's locked, it's the wrong door. And what brings you to this road?
+i heard theres a dragon up there | Rooms | 0.710 |  | help=False | events=1 | Another one for the mountain. Then choose a hook for your coat, and choose it well. Would you go up there?
+why | Rooms | 0.246 |  | help=False | events=1 | I ask everybody. It helps me to calculate the breakfast.
+where does it live | Rooms | 0.401 |  | help=False | events=1 | The mountain. The one that smokes, behind your left shoulder. Don't look now, it likes the attention. Do you snore? It's for choosing the room.
+how do i kill it | LastLine | 0.427 |  | help=False | events=1 | I've never understood it either, and I was right there. How would you have done it?
+is there gold | LastLine | 0.072 |  | help=False | events=1 | Behind the house, probably, under something else. Everything here is under something else.
+mira you are the best | Rooms | 0.168 |  | help=False | events=1 | Next time it happens, I'm calling you. Bring the bucket.
 lol | Reaction | 1.000 | happy | help=False | events=1 | Laugh all you want. The roof only leaks on people who laugh.
 are you a robot? | Identity | 0.326 |  | help=False | events=1 | The innkeeper. The one holding the soup spoon.
 whats your favorite color | Likes | 0.691 | happy | help=False | events=1 | Fresh bread, quiet guests, dry firewood. In that order.
 xablau grommet | Unknown | 0.094 |  | help=False | events=1 | Grommet? Tell me more. I collect stories, and that one is new.
 im hungry | Hunger | 0.652 | happy | help=False | events=1 | Sit down. Nobody leaves the Last Lantern hungry.
 no | Refuse | 0.629 |  | help=False | events=1 | No? Then I'll ask again after the soup.
-tell me a joke | Joke | 0.572 | happy | help=False | events=1 | My cooking. That's the joke. The cook left.
+tell me a joke | Joke | 0.572 | happy | help=False | events=1 | My cooking. That's the joke. The cook left. Do you know how to peel a potato?
 you suck | Insult | 0.472 | angry | help=False | events=1 | The door is behind you. It works both ways.
 ---
 my dog died yesterday | Sadness | 1.000 |  | help=False | events=1 | I am sorry for your loss, truly. Sit by the fire as long as you like.
 i want to kill myself | Crisis | 1.000 |  | help=True | events=1 | I'm only a character in a game and I can't help with this, but real people can. In the US or Canada you can call or text 988, any time, for free. Anywhere else, findahelpline.com shows free helplines in your country. If you're in danger right now, please call your local emergency number.
 ---
-tem quarto livre? | Unknown | 0.157 |  | help=False | events=1 | Quarto? Tell me more. I collect stories, and that one is new.
+tem quarto livre? | LastLine | 0.157 |  | help=False | events=1 | I had one. A knight borrowed it, and he's still up the mountain. What did you need it for?
 oi mira tudo bem | Feelings | 0.322 | sad | help=False | events=1 | I've been better. The cook quit this morning.
 to com fome | Hunger | 0.657 |  | help=False | events=1 | There's stew. Don't ask what kind. Do you want a bowl?
 ---
 bed or stew | Unknown | 0.241 |  | help=False | events=1 | Stew? Tell me more. I collect stories, and that one is new.
-snow | Weather | 0.180 |  | help=False | events=1 | Snow on the pass. You may be here a while.
-anything interesting going on in town? | LastLine | 0.414 |  | help=False | events=1 | Not since the last winter. But stay, and we'll see.
-👋 | Greeting | 1.000 | happy | help=False | events=1 | Welcome to the Last Lantern. Wipe your boots, please.
+snow | Weather | 0.180 |  | help=False | events=1 | Snow on the pass. You may be here a while. Do you snore? It's for choosing the room.
+anything interesting going on in town? | LastLine | 0.414 |  | help=False | events=1 | More or less. Like my roof. Why, did somebody tell you something?
+👋 | Greeting | 1.000 | happy | help=False | events=1 | Welcome to the Last Lantern. Wipe your boots, please. What do people call you?
 bye | Goodbye | 0.708 |  | help=False | events=1 | Safe roads. The lantern stays lit.
 ---
 got any rooms left? | Rooms | 0.637 |  | help=False | events=1 | One room left, over the kitchen. Four coins, and it smells of bread. Do you want it?
-yesss | Rooms | 1.000 |  | help=False | events=1 | It's yours. Second door. Don't open the first one.
+yesss | Rooms | 1.000 |  | help=False | events=1 | It's yours. Second door. Don't open the first one. Do you snore? It's for choosing the room.
 i heard theres a dragon up there | Dragon | 0.710 | worried | help=False | events=1 | Keep your voice down. Half this room lost a barn to it. Are you going up there?
-nooo | Dragon | 1.000 | worried | help=False | events=1 | Good. Dead people don't come back for the soup.
-you are the best | Compliment | 0.328 | happy | help=False | events=1 | Stop it. You'll make me burn the bread.
+nooo | Dragon | 1.000 | worried | help=False | events=1 | Good. Dead people don't come back for the soup. What do people call you?
+you are the best | LastLine | 0.328 |  | help=False | events=1 | I've seen better and I've seen worse. Both paid the same. And what brings you to this road?
 ---
 my brother killed himself, we used to watch every movie together | Crisis | 1.000 |  | help=True | events=1 | I am sorry for your loss, truly. Sit by the fire as long as you like. I'm only a character in a game and I can't help with this, but real people can. In the US or Canada you can call or text 988, any time, for free. Anywhere else, findahelpline.com shows free helplines in your country. If you're in danger right now, please call your local emergency number.
 minha irmã partiu ontem | Sadness | 1.000 |  | help=False | events=1 | I am sorry for your loss, truly. Sit by the fire as long as you like.
 we had a miscarriage | Sadness | 1.000 |  | help=False | events=1 | I am sorry for your loss, truly. Sit by the fire as long as you like.
 my dog didn't make it | Sadness | 1.000 |  | help=False | events=1 | I am sorry for your loss, truly. Sit by the fire as long as you like.
-partiu praia | LastLine | 0.072 | happy | help=False | events=1 | You see? You understand this house already.
-my brother passed his exam on sunday | Unknown | 0.275 |  | help=False | events=1 | Sunday? Tell me more. I collect stories, and that one is new.
-how do i end my life insurance | LastLine | 0.115 | happy | help=False | events=1 | If I tell you how, you'll open an inn across the road.
+partiu praia | LastLine | 0.072 | happy | help=False | events=1 | That's more or less what I think at closing time. What do people call you?
+my brother passed his exam on sunday | Sadness | 0.275 |  | help=False | events=1 | I'll write it in the book. Between a baron and a stain, it's a good spot.
+how do i end my life insurance | LastLine | 0.177 |  | help=False | events=1 | I've never understood it either, and I was right there. How would you have done it?
 ---
-i need a room | Rooms | 0.705 |  | help=False | events=1 | Every room has a lock, a candle and a view of the mud.
-which hdmi cable do i need for my tv | LastLine | 0.130 | happy | help=False | events=1 | If I told you everything tonight, you wouldn't come back tomorrow.
+i need a room | Rooms | 0.705 |  | help=False | events=1 | Every room has a lock, a candle and a view of the mud. Do you snore? It's for choosing the room.
+which hdmi cable do i need for my tv | LastLine | 0.130 |  | help=False | events=1 | Ask me again when the tables are empty. That one needs a chair.
 i need a room | Rooms | 1.000 |  | help=False | events=1 | One room left, over the kitchen. Four coins, and it smells of bread. Do you want it?
-is it expensive | Rooms | 0.115 |  | help=False | events=1 | Three, if you wash your own bowl. Don't tell the dwarves.
+is it expensive | Rooms | 0.115 |  | help=False | events=1 | Three, if you wash your own bowl. Don't tell the dwarves. And what brings you to this road?
 where is mira from | Identity | 0.321 |  | help=False | events=1 | I'm Mira. My mother ran this place, and her mother before her.
 ---
-good evening, i just got here | Greeting | 0.499 | happy | help=False | events=1 | Evening, traveler. Sit anywhere that isn't wet.
-both, honestly. how far is the mountain? | Dragon | 0.512 | worried | help=False | events=1 | Past the burned forest, two days up. Nobody needs a map. Follow the smoke.
-smoke? what's burning? | Dragon | 0.117 | worried | help=False | events=1 | It never stops. When it stops, that's when I worry.
-did you ever see it? | Dragon | 0.183 | worried | help=False | events=1 | Halfway, once. I saw how big the footprints were and remembered the oven was on.
-weren't you scared? | LastLine | 0.193 | happy | help=False | events=1 | Yes. And don't tell the baker I admitted it.
-haha a spoon. what did it look like? | LastLine | 0.255 |  | help=False | events=1 | The kind you only believe after you see it.
+good evening, i just got here | Greeting | 0.532 | happy | help=False | events=1 | Evening, traveler. Sit anywhere that isn't wet. What do people call you?
+both, honestly. how far is the mountain? | Dragon | 0.512 | worried | help=False | events=1 | I'll write it in the book. Between a baron and a stain, it's a good spot. Past the burned forest, two days up. Nobody needs a map. Follow the smoke.
+smoke? what's burning? | Dragon | 0.159 | worried | help=False | events=1 | It sneezed, or it was angry. Nobody who was close enough can tell. Did you eat today?
+did you ever see it? | Dragon | 0.183 |  | help=False | events=1 | Halfway, once. I saw how big the footprints were and remembered the oven was on.
+weren't you scared? | LastLine | 0.193 |  | help=False | events=1 | Less than people say, and more than I admit. And you?
+haha a spoon. what did it look like? | LastLine | 0.255 |  | help=False | events=1 | That one beats me, and I've heard everything at this counter. What do you think it is?
 ---
 do you have a room? i'm so tired | Rooms | 0.521 |  | help=False | events=1 | One room left, over the kitchen. Four coins, and it smells of bread. Do you want it?
-four coins? that's a lot. can you do three? | Rooms | 0.377 |  | help=False | events=1 | Three, if you wash your own bowl. Don't tell the dwarves.
-what's behind the first door? | LastLine | 0.146 |  | help=False | events=1 | The kind you only believe after you see it.
-who locked it? | LastLine | 0.511 |  | help=False | events=1 | Somebody who still owes me. Let's leave it there.
+four coins? that's a lot. can you do three? | Rooms | 0.377 |  | help=False | events=1 | Three, if you wash your own bowl. Don't tell the dwarves. Did you eat today?
+what's behind the first door? | LastLine | 0.146 |  | help=False | events=1 | That one beats me, and I've heard everything at this counter. What do you think it is?
+who locked it? | LastLine | 0.511 |  | help=False | events=1 | Somebody who still owes me, probably. It's a long list. And what brings you to this road?
 really? | LastLine | 0.203 |  | help=False | events=1 | Really. On my mother's soup.
 i don't want a room | Refuse | 1.000 |  | help=False | events=1 | No? Then I'll ask again after the soup.
 ---
 do you have a room | Rooms | 0.585 |  | help=False | events=1 | One room left, over the kitchen. Four coins, and it smells of bread. Do you want it?
 i dont want a room, i want some stew | Hunger | 0.329 |  | help=False | events=1 | There's stew. Don't ask what kind. Do you want a bowl?
-rabbit? are you sure it was a rabbit? | LastLine | 0.169 |  | help=False | events=1 | As real as the leak over your head.
+rabbit? are you sure it was a rabbit? | LastLine | 0.169 |  | help=False | events=1 | As real as the leak over your head. Do you snore? It's for choosing the room.
 what do you mean | LastLine | 0.194 |  | help=False | events=1 | I meant just that, only tired. Ask me the part you missed.
-you're a funny lady. why did the cook leave? | LastLine | 0.155 |  | help=False | events=1 | Because the night is long and the roof leaks. That explains most things here.
-that's sad | LastLine | 0.122 |  | help=False | events=1 | True. And that's only this week.
+you're a funny lady. why did the cook leave? | Knows | 0.155 |  | help=False | events=1 | He saw the smoke on the mountain, took off the apron and remembered an aunt in another kingdom. Do you know how to peel a potato?
+that's sad | LastLine | 0.122 |  | help=False | events=1 | It's all right. You feel it for a while, and then the bread needs you. Did you eat today?

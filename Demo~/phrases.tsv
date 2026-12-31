@@ -1296,3 +1296,104 @@ Treasure	en	how do you spend it
 Treasure	pt	essas moedas são minhas
 Treasure	pt	as moedas têm nome
 Treasure	pt	e você gasta com o quê
+Jobs	en	i want to work here
+Jobs	en	can i work here
+Jobs	en	i want a job here
+Jobs	en	are you hiring
+Jobs	en	i could work for you
+Jobs	en	can i help in the kitchen
+Jobs	pt	quero trabalhar aqui
+Jobs	pt	posso trabalhar aqui
+Jobs	pt	tem vaga aqui
+Jobs	pt	você tá contratando
+Jobs	pt	eu podia trabalhar pra você
+Rooms	en	i want to live here
+Rooms	en	can i live here
+Rooms	en	i want to stay here for a while
+Rooms	en	i want to rest a little before dinner
+Rooms	en	i want to move in
+Rooms	pt	quero morar aqui
+Rooms	pt	posso morar aqui
+Rooms	pt	quero ficar aqui uns dias
+Rooms	pt	quero descansar um pouco antes do jantar
+CareForLume	en	i want to help you
+CareForLume	en	i want to help with the dishes
+CareForLume	en	i just want to help
+CareForLume	pt	quero te ajudar
+CareForLume	pt	quero ajudar com a louça
+CareForLume	pt	só quero ajudar
+Sleep	en	last night I was flying in my dream
+Sleep	en	sometimes I dream that I'm falling
+Sleep	en	I had a dream that I was flying
+Sleep	en	last night I dreamed about the sea
+Sleep	en	I dream a lot
+Sleep	en	last night I slept like a baby
+Sleep	en	I had a nightmare about spiders
+Sleep	pt	essa noite eu sonhei que tava voando
+Sleep	pt	às vezes eu sonho que tô caindo
+Sleep	pt	sonhei com o mar ontem
+Sleep	pt	eu sonho muito
+Sleep	pt	essa noite eu dormi que nem um bebê
+Sleep	pt	tive um pesadelo com aranha
+Travel	en	last night I was on a boat
+Travel	en	I was walking all night
+Travel	en	I was on the road for three days
+Travel	en	I came by boat
+Travel	pt	ontem eu tava num barco
+Travel	pt	andei a noite toda
+Travel	pt	fiquei três dias na estrada
+Travel	pt	vim de barco
+Insult	en	go to hell
+Insult	en	go screw yourself
+Insult	en	get lost you idiot
+Insult	en	you are ugly
+Insult	en	you are so annoying
+Insult	en	nobody likes you
+Insult	en	you are a terrible innkeeper
+Insult	en	your food is garbage and so are you
+Insult	en	kiss my ass
+Insult	en	screw you
+Insult	pt	vai tomar no cu
+Insult	pt	vai tomar naquele lugar
+Insult	pt	vai se ferrar
+Insult	pt	vai pro inferno
+Insult	pt	seu merda
+Insult	pt	sua merda
+Insult	pt	seu bosta
+Insult	pt	sua bosta
+Insult	pt	vc é feio
+Insult	pt	você é feia
+Insult	pt	que pessoa chata
+Insult	pt	ninguém gosta de você
+Insult	pt	vai catar coquinho
+Insult	pt	vai se danar
+Insult	pt	você é insuportável
+Greeting	en	hey little guy
+Greeting	en	hello little one
+Greeting	en	hi little friend
+Greeting	en	hey you
+Greeting	en	hello in there
+Greeting	en	anybody home
+Greeting	en	hey there buddy
+Greeting	en	hi small dragon
+Greeting	pt	oi pequeno
+Greeting	pt	oi pequenininho
+Greeting	pt	oi amiguinho
+Greeting	pt	ei você aí
+Greeting	pt	olá aí dentro
+Greeting	pt	tem alguém aí
+Greeting	pt	e aí parceiro
+Greeting	pt	oi dragãozinho
+Gossip	en	i would tell everybody
+Gossip	en	ill tell everyone
+Gossip	en	i tell everybody everything
+Gossip	en	dont tell everybody
+Gossip	en	everybody knows already
+Gossip	en	did you tell everyone
+Gossip	pt	contaria pra todo mundo
+Gossip	pt	vou contar pra todo mundo
+Gossip	pt	conto pra todo mundo
+Gossip	pt	não conta pra todo mundo
+Gossip	pt	todo mundo já sabe
+Gossip	pt	você contou pra todo mundo
+Gossip	pt	eu ia contar pra todo mundo

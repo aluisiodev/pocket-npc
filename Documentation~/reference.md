@@ -18,9 +18,9 @@ It lives in memory only. To start again, make a new one.
 
 | Field | |
 |---|---|
-| `text` | What to show |
+| `text` | What to show. When the message has two parts, or when the character asks something back, it is more than one line |
 | `mood` | The mood you gave the line, or empty |
-| `topic` | What the message was about, or `Character.Unknown`. `Character.LastLine` when the answer is one of the lines that fit after anything |
+| `topic` | What the message was about, or `Character.Unknown`. `Character.LastLine` when the answer is one of the lines that fit after anything, and `Character.Knows` when it is about something the character knows |
 | `chance` | From 0 to 1. It is 1 when a rule decided. Use it to compare messages, not as a real probability |
 | `needsHelp` | The player may be in danger, or lost someone to suicide. Show `text` plainly |
 | `understood` | False when the character did not understand, even if it found something to say about its last line |
@@ -75,9 +75,32 @@ Call `AddListener` on the field itself, as in `chat.onNeedsHelp.AddListener(...)
 | `really?` | "Are you sure?", "seriously?" |
 | `what do you mean?` | "I don't get it" |
 | `is it?` | Any yes or no question |
+| `?` | Any question |
+| `back?` | "And you?" |
+| `yes` `no` | An answer that starts that way: "sure", "of course", "nope", "never" |
 | `not` | A sentence that says no |
+| `don't worry...` | A remark of that kind. Write any example and end it with `...`: `I want a sword...`, `it's a deal...`, `you are funny...`, `my horse is tired...`, `bring me a bowl...` |
+| `*` | Any remark. Only in follow-ups |
 
-The topic `Character.LastLine` ("About the last line" in the window) holds the lines for questions about any other line. The ones with an empty `when` answer remarks, such as "that's a lot".
+And they can be put together:
+
+| Entry | Matches |
+|---|---|
+| `baker/bread` | One of the words |
+| `baker/bread + where?` | One of the words, and the question |
+
+The line that suits the message best wins: a rare word counts more than a common one, and two parts more than one.
+
+## Topics that nobody has to teach
+
+They have no phrases. Their lines wait for words, whatever the talk is about.
+
+| Topic | In the window | |
+|---|---|---|
+| `Character.Unknown` | Does not understand | `{word}` becomes a rare word of the message |
+| `Character.LastLine` | About the last line | Questions and remarks about any other line. The ones with an empty `when` answer remarks, such as "that's a lot" |
+| `Character.Knows` | People and things they know | Whatever can come up at any time. Each line is said once |
+| `Character.Asks` | Questions they ask | Asked after an answer that asks nothing, one at a time and each one once. `when` has the words that bring it up, or is empty. It is not asked when the player has just asked something back, in serious moments, or after a line whose mood is `sad` |
 
 ## WordReader
 
