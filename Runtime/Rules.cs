@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Text.RegularExpressions;
@@ -98,6 +99,31 @@ namespace PocketNpc
             ("Why", "why|why not|how come|what do you mean|porque|por que|pq|como assim|por que nao".Split('|')),
         };
 
+        // The kinds of question. Each reads a plain sentence in English or Portuguese.
+        [NoAutoStaticsCleanup]
+        static readonly (string kind, Regex words)[] Questions =
+        {
+            ("mean", new Regex(@"\b(what do you mean|what does (that|it|this) mean|como assim|o que (isso )?quer dizer|quer dizer o que|(dont|didnt|do not|did not) (get|understand|follow)( it| that| you)?$|nao entendi|entendi nada|(ta|esta|tava) falando (de|do) que|what are you (talking|on) about|(faz|fez) sentido|(makes?|made) (no|any) sense|doesnt make sense)\b", Options)),
+            ("name", new Regex(@"\b(whats (his|her|its|their|the|your) name|what (is|was|were|are) (his|her|its|their|the|your) names?|(his|her|its) name|(qual|como) (e |era |eh )?(o )?(seu |teu )?nome|nome del[ea]s?|como (el[ea]|voce|vc|isso) (se )?chama(va)?|como se chama(va)?|name)\b", Options)),
+            ("why", new Regex(@"\b(why|how come|what for|por ?que|pq|pra que|para que)\b", Options)),
+            ("who", new Regex(@"\b(who|whos|whose|whom|quem|qm)\b", Options)),
+            ("where", new Regex(@"\b(where|wheres|onde|aonde|cade|de onde)\b", Options)),
+            ("when", new Regex(@"\b(when|whens|what time|quando|qnd|que horas|que dia)\b", Options)),
+            ("much", new Regex(@"\b(how (much|many|long|old|big|far|often|tall)|quant[oa]s?|faz (muito )?tempo|qto|qual o tamanho)\b|^much$", Options)),
+            ("how", new Regex(@"\b(how(?! (much|many|long|old|big|far|often|tall|come)\b)|(?<!\btao )como(?! assim\b))\b", Options)),
+            ("really", new Regex(@"^((oh |ah |wait |nossa |ue |eita )?(really|seriously|for real|serious|are you serious|are you sure|you sure|is that true|is it true|no way|serio|e serio|e mesmo|eh mesmo|mesmo|jura|de verdade|e verdade|verdade|certeza|tem certeza|ta falando serio|ta de brincadeira|ta brincando|are you kidding|youre kidding|you kidding|sem brincadeira)( me| mesmo| isso| man| dude| cara| mano)?)$|" +
+                @"^(e |mas |but |and )?(are you sure|you sure|is it true|tem certeza|certeza|serio|jura|e verdade|really) (that|que|de que|about|its|it was|it is|e|eh|it|he|she|you) ", Options)),
+            ("what", new Regex(@"\b(what|whats|which|o que|oq|qual|quais)\b|^((e|and|mas|but) )?que\b|\bque$", Options)),
+        };
+        static readonly Regex Not = new Regex(@"\b(nao|nem|nunca|nn|not|never|dont|doesnt|didnt|cant|cannot|wont|isnt|arent|wasnt|wouldnt|no)\b", Options);
+        // Not every "won't": "my laptop won't turn on" and "I won't leave you" turn nothing down.
+        static readonly Regex NotWanting = new Regex(@"\b(?:do not|don'?t|don\u2019t|didn'?t|not|n[ãa]o|nn?|nem) (?<want>want|need|wanna|giving|quero|queria|preciso|precisa|precisava|dou|" +
+            @"(?:going to|gonna)(?= (?:give|pay|buy)\b)|vou(?= (?:te |lhe )?(?:dar|pagar|querer|comprar|devolver)\b))\b|\b(?<want>wo)n['\u2019]?t(?= (?:give|pay|buy)\b)", Options | RegexOptions.IgnoreCase);
+        static readonly Regex Asking = new Regex(@"^((e|and|mas|but|so|entao|ta|ok|tipo|wait) )*(why|how|what|whats|who|whos|whose|where|wheres|when|which|do|does|did|is|are|was|were|can|could|will|would|have|has|" +
+            @"por ?que|pq|como|o que|oq|quem|onde|cade|quando|qual|quais|quant[oa]s?|sera que|sera|que tipo|que tal)\b", Options);
+        static readonly Regex Hello = new Regex(@"^\s*(?:hey|hi|hello|yo|good (?:morning|afternoon|evening)|evening|oi+e?|ol[áa]|opa|e a[ií]|bom dia|boa tarde|boa noite)(?: there)?(?:,? lume)?(?:\s*,\s*|\s+)(?=\S+ \S)", Options | RegexOptions.IgnoreCase);
+        static readonly Regex Ending = new Regex(@"(?<=[.!?\u2026\n;])\s+|\s+(?=(?:mas|but)\s)|(?<=,)\s*(?=(?:e|and|so|entao|então|i|eu|quero|what|where|who|how|why|o que|onde|quem|quanto|como|por que)\s)", Options | RegexOptions.IgnoreCase);
+
         [NoAutoStaticsCleanup]
         static readonly (string intent, string smileys)[] Smileys =
         {
@@ -116,6 +142,32 @@ namespace PocketNpc
 
         /// <summary>"Where is it?", "how do I kill him?": the message is about whatever was said last.</summary>
         public static bool PointsBack(string plain) => PointingWord.IsMatch(plain);
+
+        /// <summary>The kind of question of a plain sentence: "why", "who", "where", "when", "much", "how", "what", "name", "really" (are you sure?),
+        /// "mean" (what do you mean?), or "is" for any other. Null when it asks nothing.</summary>
+        public static string Question(string plain, bool questionMark)
+        {
+            if (plain == "ue" || plain == "hein" || plain == "huh") return "mean";
+            var found = Questions.FirstOrDefault(q => q.words.IsMatch(plain)).kind;
+            if (found == "mean" || found == "really") return found;
+            if (!questionMark && !Asking.IsMatch(plain)) return null;
+            return found ?? "is";
+        }
+
+        /// <summary>"I don't want a room": the sentence has a "not" in it.</summary>
+        public static bool SaysNot(string plain) => Not.IsMatch(plain);
+
+        /// <summary>"I don't want a room" becomes "I want a room". Null when the message does not turn anything down.</summary>
+        public static string WithoutNotWanting(string message)
+        {
+            string without = NotWanting.Replace(message, m => m.Groups["want"].Value == "wo" ? "will" : m.Groups["want"].Value);
+            return without == message ? null : without;
+        }
+
+        /// <summary>The sentences of a message, each with its own mark at the end. "Four coins? That's a lot. Do you have a cheaper one?" has three.
+        /// A greeting at the start is one too: "hi lume what do you eat".</summary>
+        public static List<string> Sentences(string message) =>
+            Ending.Split(Hello.Replace(message ?? "", m => m.Value.TrimEnd(' ', ',') + "\n ", 1)).Select(s => s.Trim(' ', ',', '\n', '\r', '\t')).Where(s => Plain(s).Length > 0).ToList();
 
         /// <summary>Words a character should not say back.</summary>
         public static bool IsRude(string plain) => Rude.IsMatch(plain);

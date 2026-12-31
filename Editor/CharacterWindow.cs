@@ -137,7 +137,7 @@ namespace PocketNpc.Editor
             {
                 string intent = topics.GetArrayElementAtIndex(i).FindPropertyRelative("intent").stringValue;
                 int lines = i < character.topics.Count ? character.topics[i].lines.Count(l => !string.IsNullOrWhiteSpace(l.text)) : 0;
-                string label = (intent == Character.Unknown ? "Does not understand" : intent) + (lines == 0 ? "  (no lines)" : $"  ({lines})");
+                string label = Called(intent) + (lines == 0 ? "  (no lines)" : $"  ({lines})");
                 if (GUILayout.Toggle(chosen == i, label, "Button") && chosen != i) { chosen = i; GUI.FocusControl(null); }
             }
             EditorGUILayout.EndScrollView();
@@ -151,10 +151,13 @@ namespace PocketNpc.Editor
             }
         }
 
+        static string Called(string intent) => intent == Character.Unknown ? "Does not understand" : intent == Character.LastLine ? "About the last line" : intent;
+
         GenericMenu AddMenu()
         {
             var menu = new GenericMenu();
             if (character.Find(Character.Unknown) == null) menu.AddItem(new GUIContent("Does not understand"), false, () => AddTopic(Character.Unknown));
+            if (character.Find(Character.LastLine) == null) menu.AddItem(new GUIContent("About the last line"), false, () => AddTopic(Character.LastLine));
             foreach (var b in builtIns)
             {
                 var label = new GUIContent($"{b.group}/{b.intent}: {b.description.Replace("/", " ")}");
@@ -167,7 +170,7 @@ namespace PocketNpc.Editor
         void AddTopic(string intent)
         {
             Undo.RecordObject(character, "Add topic");
-            character.topics.Add(new Topic { intent = intent, lines = { new Line() } });
+            character.topics.Add(new Topic { intent = intent, lines = intent == Character.LastLine ? Character.LastLineQuestions() : new List<Line> { new Line() } });
             EditorUtility.SetDirty(character);
             chosen = character.topics.Count - 1;
             conversation = null;
@@ -194,7 +197,7 @@ namespace PocketNpc.Editor
 
             using (new EditorGUILayout.HorizontalScope())
             {
-                EditorGUILayout.LabelField(intent == Character.Unknown ? "Does not understand" : intent, EditorStyles.boldLabel);
+                EditorGUILayout.LabelField(Called(intent), EditorStyles.boldLabel);
                 if (GUILayout.Button("Remove topic", GUILayout.Width(100)) && EditorUtility.DisplayDialog("Pocket NPC", $"Remove {intent} and its lines?", "Remove", "Keep"))
                 {
                     topics.DeleteArrayElementAtIndex(chosen);
@@ -205,10 +208,13 @@ namespace PocketNpc.Editor
             }
             if (intent == Character.Unknown)
                 EditorGUILayout.HelpBox("Said when the character does not understand. {word} becomes a word the player used: \"{word}? Never heard of it.\" Lines with {word} are skipped when there is no good word.", MessageType.Info);
+            else if (intent == Character.LastLine)
+                EditorGUILayout.HelpBox("Said when the player asks about whatever the character said last, and that line has no follow-up for it. Write answers that fit after any line: \"Why? Ask my mother, she started it.\" In When, \"why?\" stands for every way of asking why. Lines with an empty When answer remarks, such as \"that's a lot\".", MessageType.Info);
             else if (builtIn.intent != null)
                 EditorGUILayout.HelpBox($"Built in: {builtIn.description}. It already knows many phrases. Add more only if you miss some.", MessageType.Info);
 
             EditorGUILayout.PropertyField(topic.FindPropertyRelative("lines"), new GUIContent("What the character says"), true);
+            if (intent == Character.LastLine) { EditorGUILayout.EndScrollView(); return; } // nobody has to teach it
             if (intent != Character.Unknown) EditorGUILayout.PropertyField(topic.FindPropertyRelative("about"));
             EditorGUILayout.PropertyField(topic.FindPropertyRelative("phrases"), new GUIContent("What players say"));
             int count = topic.FindPropertyRelative("phrases").stringValue.Split('\n').Count(p => p.Trim().Length > 0);
@@ -276,7 +282,7 @@ namespace PocketNpc.Editor
                 menu.AddItem(new GUIContent($"Write lines about {missed.missingTopic}"), false, () => { AddTopic(missed.missingTopic); notUnderstood.Remove(missed); });
                 menu.AddSeparator("");
             }
-            foreach (var topic in character.topics)
+            foreach (var topic in character.topics.Where(t => t.intent != Character.LastLine))
             {
                 var chosenTopic = topic;
                 string label = topic.intent == Character.Unknown ? "It is right not to understand this" : topic.intent;

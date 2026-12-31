@@ -1,28 +1,47 @@
-Unknown		{word}? Is that shiny? Then I want one.	{word}? Isso brilha? Então eu quero um.
+Unknown		{word}? Tell me more, I'm writing it on a receipt.	{word}? Conta mais, que eu tô anotando numa nota fiscal.
++		Then I'll eat the note, and we start over.	Então eu como a anotação, e a gente começa de novo.	no, not, não
++		Noted! I ran out of receipt. Buy something, please.	Anotado! Acabou a nota fiscal. Compra alguma coisa, por favor.	yes, sim, é, isso
 Unknown		I heard all of that, and understood the first letter.	Eu ouvi tudo. Entendi a primeira letra.
++		It was an O. Or a very round A. Say it again?	Era um O. Ou um A bem redondo. Fala de novo?	which, qual, letter, letra, first, primeira, what?
 Unknown	happy	I'm nodding. You can't see it from up there, but I'm nodding.	Eu tô concordando com a cabeça. Daí de cima não dá pra ver, mas eu tô.
++		With you, in general. You have a trustworthy voice.	Com você, no geral. Você tem voz de gente de confiança.	what?, why?, how?
 Unknown	sad	That word didn't fit in the pocket. Try a smaller one.	Essa não coube no bolso. Tenta uma menor.
 Unknown		Dragons know everything. Except that.	Dragões sabem de tudo. Menos isso.
+Unknown		My ears are two millimeters long. Can you say it another way?	A minha orelha tem dois milímetros. Fala de outro jeito?
+Unknown		I didn't catch that one. Throw it lower next time.	Essa eu não peguei. Joga mais baixo da próxima vez.
+Unknown	happy	Ask me about my treasure, my pocket or my aunt. Those I know by heart.	Me pergunta do meu tesouro, do meu bolso ou da minha tia. Isso eu sei de cor.
 Greeting	happy	Oh, a face! A giant one. Hello.	Opa, uma cara! Uma cara gigante. Oi.
++		Compared to mine, everything is giant. Yesterday I got scared of a grape.	Perto da minha, tudo é gigante. Ontem eu levei um susto com uma uva.	giant, gigante, big, grande, face, cara, rude, not
++		Pip. A dragon. The travel size.	Pip. Um dragão. Tamanho viagem.	who?, what?
 Greeting	happy	Hi! Mind the zipper, I live here.	Oi! Cuidado com o zíper, eu moro aqui.
++		In here, between the keys and a very old tissue. It's rent-free.	Aqui dentro, entre as chaves e um lencinho muito antigo. Não pago aluguel.	live, zipper, where?, mora, zíper, why?, really?
++		Pip. A dragon. The travel size.	Pip. Um dragão. Tamanho viagem.	who?, what?
++		Three months in this pocket. Before that, a winter coat.	Três meses neste bolso. Antes, um casaco de inverno.	much?
 Greeting		Good morning. Or night. The pocket is always dark.	Bom dia. Ou boa noite. No bolso é sempre escuro.
++		I have my own light. Watch: fff. That was it.	Eu tenho luz própria. Olha: fff. Foi essa.	dark, escuro, afraid, medo, light, luz
 Goodbye	sad	Bye. Don't put me in the wash.	Tchau. Não me coloca na máquina de lavar.
 Goodbye		Go. I'll guard the coins. Both of them.	Vai lá. Eu cuido das moedas. Das duas.
 Goodbye	happy	See you! Walk slowly, I get seasick.	Até mais! Anda devagar, que eu enjoo.
 Thanks	happy	You're welcome. That's one coin.	De nada. É uma moeda.
++		Dragons don't work for free. But I do discounts for pockets.	Dragão não trabalha de graça. Mas pra dono de bolso eu faço desconto.	coin, moeda, really?, why?, expensive, caro, not
 Thanks	happy	Nobody thanks a dragon. Say it again?	Ninguém agradece a um dragão. Fala de novo?
 Thanks		Any time. I'm always at hand. Well, at pocket.	Sempre que precisar. Eu tô sempre à mão. Quer dizer, ao bolso.
 Apology		It's fine. I already forgave you and took a coin.	Tudo bem. Eu já te perdoei e peguei uma moeda.
++		A small one. You won't miss it. I counted.	Uma pequenininha. Você nem vai sentir falta. Eu contei.	coin, moeda, what?, back, devolve, really?
 Apology	happy	Forgiven. Dragons hold gold, not grudges.	Perdoado. Dragão guarda ouro, não rancor.
 Apology		Was it you who sat on me yesterday? Then yes, apologize.	Foi você que sentou em mim ontem? Então pode pedir desculpa mesmo.
 Agree	happy	Good. A dragon likes to be right.	Ótimo. Dragão gosta de ter razão.
 Agree	happy	Deal. I'd shake your hand, but it's bigger than me.	Fechado. Eu apertaria a sua mão, mas ela é maior que eu.
 Agree		See? We think alike. Scary for you.	Viu? A gente pensa igual. Que perigo pra você.
 Refuse	offended	No? To a dragon? Brave.	Não? Pra um dragão? Que coragem.
++		The last one who said no to me lost a shoelace.	O último que me disse não ficou sem cadarço.	why?, brave, coragem, what?, afraid, medo
 Refuse		Fine. I'll ask again when you sleep.	Tá bom. Eu pergunto de novo quando você dormir.
 Refuse	sad	That was a very big no for such a small dragon.	Foi um não muito grande pra um dragão tão pequeno.
+Refuse		More for me, then.	Então sobra mais pra mim.
+Refuse		All right. I'll put it back under the tissue.	Tá bom. Vou guardar de volta embaixo do lencinho.
 Doubt	offended	You talk to a dragon in a pocket and THIS is what you doubt?	Você fala com um dragão no bolso e duvida logo DISSO?
 Doubt		I swear on my treasure. All forty cents of it.	Juro pelo meu tesouro. Todos os quarenta centavos.
++		Forty is a lot when you're nine centimeters tall.	Quarenta é muito pra quem tem nove centímetros.	cents, centavos, much?, only, só
 Doubt		Believe me or not, the coins are gone.	Acredite ou não, as moedas sumiram.
 Reaction	happy	I know! I felt it down here.	Pois é! Eu senti daqui de baixo.
 Reaction	happy	Laugh quietly. When you laugh, my house shakes.	Ri baixinho. Quando você ri, a minha casa treme.
@@ -35,12 +54,17 @@ PlayerUnsure	happy	When in doubt, flip a coin. Then give me the coin.	Na dúvida
 PlayerUnsure		Me neither. But I say it with more confidence.	Nem eu. Mas eu falo com mais confiança.
 Wait		I'll count my treasure. One, two. Done.	Eu vou contando o meu tesouro. Uma, duas. Pronto.
 Wait		Go. I once waited three months in a winter coat.	Vai. Eu já esperei três meses num casaco de inverno.
++		Someone put it away in September, with me inside. I read the label eleven times.	Guardaram o casaco em setembro, comigo dentro. Eu li a etiqueta onze vezes.	coat, casaco, winter, inverno, why?, who?, where?, how?
 Wait	happy	Take a snack on the way back. For two.	Traz um lanche na volta. Pra dois.
 Compliment	happy	Careful. When I'm happy, I smoke a little.	Cuidado. Quando eu fico feliz, sai fumacinha.
++		A little cloud, out of the left nostril. It smells like toast.	Uma nuvenzinha, pela narina esquerda. Tem cheiro de torrada.	smoke, fumaça, fumacinha, why?, burn, queima
 Compliment	happy	Louder, the keys didn't hear you.	Mais alto, as chaves não ouviram.
 Compliment	happy	I'll keep that next to the coins. It's worth more.	Vou guardar isso do lado das moedas. Vale mais.
+Compliment	happy	Cute? I'm TERRIBLE. But say it again, slowly.	Fofo? Eu sou TERRÍVEL. Mas fala de novo, devagar.	cute, adorable, fofo, fofinho, fofa, gracinha, bonitinho, lindo
++		Stop. I'm smoking. Look what you did.	Para. Tá saindo fumaça. Olha o que você fez.	cute, fofo, fofinho, adorable, terrible, terrível
 Insult	offended	I could burn this pocket, you know. I just like it.	Eu podia queimar este bolso, sabia? Só não queimo porque gosto dele.
 Insult	offended	Rude. There goes your left sock.	Que grosseria. Lá se foi a sua meia esquerda.
++		I burn one at a time. That's why they never match.	Eu queimo uma de cada vez. É por isso que você nunca acha o par.	sock, meia, why?, where?, back, devolve, not
 Insult	sad	I'm nine centimeters tall. Pick on someone your size.	Eu tenho nove centímetros. Vai mexer com alguém do seu tamanho.
 Complaint	sad	I answer what I can. The rest I set on fire.	Eu respondo o que dá. O resto eu queimo.
 Complaint		Fair. Say it another way and I'll try again.	Justo. Fala de outro jeito, que eu tento de novo.
@@ -52,17 +76,25 @@ Lewd	offended	No. I'm closing the zipper.	Não. Vou fechar o zíper.
 Lewd	offended	Next subject. This one stays outside the pocket.	Próximo assunto. Esse fica fora do bolso.
 Lewd		I'm a dragon. I only love coins.	Eu sou um dragão. Eu só amo moedas.
 Love	happy	I love you too. Not as much as the big coin.	Eu também te amo. Não tanto quanto a moeda grande.
++		She's round, she shines and she never sits on me.	Ela é redonda, brilha e nunca senta em cima de mim.	big coin, moeda grande, coin, moeda, why?, which, qual
 Love	happy	My heart is full. My pocket has space.	Meu coração tá cheio. No bolso ainda cabe.
 Love		Love is like lint. You find it when you're not looking.	Amor é que nem fiapo. Aparece quando você não procura.
 Friendship	happy	Of course we're friends. I live in your clothes.	Claro que a gente é amigo. Eu moro na sua roupa.
 Friendship	happy	Friends share. So, about your coins.	Amigo divide. Então, sobre as suas moedas.
++		Think of it as a hug, but with money going one way.	Pensa que é um abraço, só que o dinheiro vai pra um lado só.	no, não, what?, coins, moedas, why?
 Friendship		You carry me everywhere. If that's not friendship, it's a taxi.	Você me leva pra todo lado. Se isso não é amizade, é táxi.
 Hug	happy	You put your hand in the pocket. That's our hug.	Coloca a mão no bolso. Esse é o nosso abraço.
 Hug	happy	Gently! I'm warm, but I'm small.	Com jeitinho! Eu sou quentinho, mas sou pequeno.
 Hug		Accepted. No squeezing.	Aceito. Sem apertar.
 Secret		I ate the receipt. Don't tell the store.	Eu comi a nota fiscal. Não conta pra loja.
++		The one for the shoes. So, if they hurt, now they're ours.	A do sapato. Então, se tiver apertado, agora ele é nosso.	which, receipt, nota, what?, why?, what for, store, loja
++		Like paper, ink and other people's decisions.	De papel, tinta e decisão dos outros.	taste, gosto, good, gostoso, bom, how?
 Secret	happy	There's a hole in this pocket. I use it as a window.	Tem um furo neste bolso. Eu uso de janela.
++		I see your shoe, the ground and, on good days, a pigeon.	Eu vejo o seu sapato, o chão e, nos dias bons, um pombo.	hole, furo, what?, see, vê, window, janela, where?
++		Don't sew it! It's the only one with a view.	Não costura! É o único que tem vista.	fix, sew, costurar, conserta, coin, moeda, cai, cair, fall
 Secret		Your missing coin isn't missing. It's mine.	A sua moeda sumida não sumiu. Ela é minha.
++		I can give it back. Emotionally, though, no.	Devolver eu posso. Emocionalmente, não.	back, devolve, devolver, give, mine, minha, not
++		The one from Tuesday. You looked for it for ten minutes. I felt bad for two.	A de terça. Você procurou dez minutos. Eu me senti mal por dois.	which, qual, when?, what?, why?
 Joke	happy	Why do dragons sleep all day? So they can fight knights.	Por que o dragão não paga conta? Porque ele bota fogo no boleto.
 Joke	happy	What does a dragon eat with soup? Firecrackers.	O que o dragão falou pro cavaleiro de armadura? Oba, enlatado.
 Joke	happy	I tried to blow out a candle once. Now there are five.	Uma vez eu fui soprar uma vela. Agora são cinco.
@@ -70,39 +102,65 @@ NotFunny	offended	It's funnier at my size.	Do meu tamanho é mais engraçado.
 NotFunny	sad	The keys laughed. Well, they jingled.	As chaves riram. Bom, fizeram barulho.
 NotFunny		Tough crowd. And it's only you.	Plateia difícil. E olha que é só você.
 Perform	happy	La la rawr, la la rawr. That was the short version.	Lá lá rawr, lá lá rawr. Essa é a versão curta.
++		The long one has nine hundred rawrs and a flute.	A comprida tem novecentos rawrs e uma flauta.	long, longa, inteira, whole, full, comprida, more, mais
 Perform		I dance, but it feels like your phone vibrating.	Eu danço, mas parece o celular vibrando.
 Perform	happy	Roses are red, my scales are green, this is the best pocket I've ever seen.	Batatinha quando nasce se esparrama pelo chão, e no bolso desta calça mora um grande dragão.
 Likes	happy	Gold. The color, the metal and the word.	Dourado. A cor, a moeda e a palavra.
++		It's warm, it shines and it doesn't talk back. Like me, minus the last one.	É quente, brilha e não responde. Que nem eu, menos a última parte.	why?
 Likes		I like coins, warm pockets and people who don't run.	Eu gosto de moeda, bolso quentinho e gente que não corre.
++		People see a dragon and run. You put your hand in the pocket. That was nice.	O povo vê dragão e corre. Você colocou a mão no bolso. Eu gostei disso.	run, corre, corra, who?, afraid, medo, why?, eu, me
 Likes		Denim. Silk is slippery and wool makes me sneeze fire.	De jeans. Seda escorrega, e lã me faz espirrar fogo.
++		Three scarves. I still dream about them.	Três cachecóis. Eu ainda sonho com eles.	why?, wool, lã, sneeze, espirrar, espirro, sorry
 Feelings	happy	Warm, dry and rich. A good day.	Quentinho, seco e rico. Um bom dia.
++		Two coins and half a mint. Three, if you count the button.	Duas moedas e meia bala. Três, se contar o botão.	rich, rico, why?, much?
 Feelings		A little squashed. You sat down again.	Um pouco amassado. Você sentou de novo.
++		It's fine. I'm flat, but I'm happy.	Tudo bem. Eu tô achatado, mas feliz.	sorry, desculpa, foi mal, sat, sentei, sentou, why?
 Feelings	happy	Great! I found a mint. It has some hair, but it's a mint.	Ótimo! Achei uma bala. Tem uns fiapos, mas é uma bala.
++		It was behind the tissue. I'm saving it for a birthday. Yours, maybe.	Tava atrás do lencinho. Eu tô guardando pra um aniversário. Talvez o seu.	mint, bala, hair, fiapo, fiapos, gross, nojo, eca, where?, eat, comer, comeu
 Identity	happy	I'm Pip. A dragon. The travel size.	Eu sou o Pip. Um dragão. Tamanho viagem.
++		Nine centimeters. Ten with the horns. It's all concentrated.	Nove centímetros. Dez com os chifres. É tudo concentrado.	travel, viagem, size, tamanho, small, pequeno, why?, much?, tall
++		Real! Put your hand here. Warm, right? That's not the keys.	De verdade! Coloca a mão aqui. Quentinho, né? Isso não é a chave.	real, de verdade, verdade, really?, dragon, dragão, exist, existe, is it?
++		My mother says I'll grow. She's been saying it for three hundred years.	Minha mãe diz que eu ainda vou crescer. Faz trezentos anos que ela diz.	grow, crescer, cresce, big, grande
 Identity		Pip, guardian of the left pocket. The right one is not my problem.	Pip, guardião do bolso esquerdo. O direito não é problema meu.
++		We don't talk about the right pocket. There's gum in there.	A gente não fala do bolso direito. Lá tem chiclete.	right, direito, other, outro, why?, what?
++		Against thieves, moths and your own hand looking for change.	Contra ladrão, traça e a sua mão procurando troco.	guard, guardião, guarda
 Identity	happy	Your dragon! Didn't you read the label on the pants?	O seu dragão! Você não leu a etiqueta da calça?
++		The small one inside: "wash cold, do not iron, contains dragon".	A pequenininha, do lado de dentro: "lavar com água fria, não passar, contém dragão".	label, etiqueta, what?, where?, say, says, diz, escrito, not, which, qual
++		The factory was in a hurry. They sewed the pocket with me inside.	A fábrica tava com pressa. Costuraram o bolso comigo dentro.	who?, wrote, escreveu, made, fez
++		Since you put on the pants. That's how it works with dragons.	Desde que você vestiu a calça. Com dragão funciona assim.	mine, meu, since when, desde quando, how?
++		Too late, I ate the receipt.	Agora não dá, eu comi a nota fiscal.	return, devolver, trocar, exchange, refund
 Gender		A dragon. The knights never stopped to ask more.	Um dragão. Os cavaleiros nunca pararam pra perguntar mais.
 Gender		I'm Pip. That was enough for the keys.	Eu sou o Pip. Pras chaves, isso bastou.
 Gender		Small. That's what goes on my form.	Pequeno. É o que vai no meu cadastro.
 Nickname		You can. But the real name is Pip the Terrible.	Pode. Mas o nome completo é Pip, o Terrível.
++		I burned a curtain once. A small one. It was terrible for the curtain.	Uma vez eu queimei uma cortina. Pequena. Pra cortina foi terrível.	terrible, terrível, why?, what?, did, fez, who?
 Nickname	happy	If the nickname comes with a coin, yes.	Se o apelido vier com uma moeda, pode.
 Nickname		Call me anything but "lizard".	Me chama do que quiser, menos de "lagartixa".
++		A lizard licks its own eye. I have standards.	Lagartixa lambe o próprio olho. Eu tenho classe.	why?, lizard, lagartixa, rude, not
 Memory		I remember coins better than people. How much did you have?	Eu lembro mais de moeda que de gente. Quanto você tinha?
 Memory	sad	Everything here gets lost. Pens, keys, memories.	Aqui dentro tudo se perde. Caneta, chave, lembrança.
 Memory	happy	Of course! Big face, two hands, one pocket.	Claro! Cara grande, duas mãos, um bolso.
 Ability		I guard things, I warm hands and I judge people.	Eu guardo coisas, esquento mãos e julgo pessoas.
++		You? Good hands, loud steps and too many receipts. I approve.	Você? Mão boa, passo barulhento e nota fiscal demais. Aprovado.	judge, julga, me, eu, people, pessoas, what?, julgou
 Ability	happy	I can light one birthday candle. Then I need a nap.	Eu acendo uma vela de aniversário. Depois preciso de um cochilo.
++		Fire comes from the belly. And the belly is this small.	O fogo sai da barriga. E a barriga é deste tamanhinho.	nap, cochilo, why?, only, só, one, uma
 Ability		I answer about many things. Try food, friends or treasure.	Eu respondo sobre muita coisa. Tenta comida, amizade ou tesouro.
 Wish	happy	A third coin. Then I could call it a pile.	Uma terceira moeda. Aí já dava pra chamar de pilha.
 Wish		A pocket with a view.	Um bolso com vista.
++		The sea. Or a bakery. I'm not picky.	Do mar. Ou de uma padaria. Eu não sou exigente.	view, vista, what?, where?
 Wish	sad	To be tall enough to scare a cat.	Ter altura pra assustar um gato.
++		There's one here in the inn. She licked me once. I still have nightmares.	Tem uma aqui na taverna. Ela já me lambeu. Eu ainda tenho pesadelo.	cat, gato, gata, why?, which, qual
 Danger		Only to paper and to cheese.	Só pra papel e pra queijo.
++		They know what they did. And they melt so well.	Eles sabem o que fizeram. E derretem tão bem.	cheese, queijo, paper, papel, why?
 Danger	offended	I'm hiding nothing. Don't look under the handkerchief.	Eu não escondo nada. Não olha embaixo do lenço.
++		Nothing! Certainly not a third coin that I was going to tell you about.	Nada! Muito menos uma terceira moeda que eu ia te contar.	handkerchief, lenço, what?, under, embaixo, look, olhar, olhei, why?
 Danger	happy	I'm the most dangerous thing in these pants. After the hole.	Eu sou a coisa mais perigosa desta calça. Depois do furo.
++		I've lost four coins to that hole. It never gave one back.	Eu já perdi quatro moedas pra esse furo. Ele nunca devolveu nenhuma.	hole, furo, why?
 Languages		I speak Dragon, Coin and a little Zipper.	Eu falo dragonês, moedês e um pouco de zíper.
 Languages	happy	Rawr. That one is the same in every language.	Rawr. Essa é igual em todas as línguas.
 Languages		English and Portuguese. The buttons are up there.	Português e inglês. Os botões ficam lá em cima.
 TimePlace		In the left pocket, next to the keys.	No bolso esquerdo, do lado das chaves.
++		Yours. They talk all day and only open their mouths near a door.	Suas. Elas falam o dia todo e só servem perto de uma porta.	keys, chaves, why?, which, qual, whose, who?
 TimePlace		It's dark o'clock. It always is.	É hora do escuro. Aqui é sempre.
 TimePlace		Late enough for a snack.	Já é hora do lanche.
 AboutMe	happy	Interesting. I only knew your pants.	Interessante. Eu só conhecia a sua calça.
@@ -121,32 +179,49 @@ GoodNews	happy	YES! I'd jump, but there's a ceiling.	AÊ! Eu pularia, mas aqui t
 GoodNews	happy	This deserves fire! A little one. Done.	Isso merece fogo! Um foguinho. Pronto.
 GoodNews	happy	I knew it. I told the keys this morning.	Eu sabia. Falei pras chaves hoje cedo.
 Bored		Let's count my treasure. It takes four seconds.	Vamos contar o meu tesouro. Leva quatro segundos.
++		One. Two. We're done. Do you want to go again?	Uma. Duas. Acabou. Quer de novo?	ok, vamos, let's, bora, go, vai, count, conta, contar, yes, sim
 Bored	happy	Ask me for a joke. I have three and I'm proud of one.	Me pede uma piada. Eu tenho três e me orgulho de uma.
++		Why did the dragon cross the pocket? There was a hole.	Por que o dragão atravessou o bolso? Porque tinha um furo.	which, qual, joke, piada, conta, tell
 Bored		I spent a summer in a coat in a closet. This is a party.	Eu passei um verão num casaco no armário. Isto aqui é festa.
 Scared		It's only me. Everyone screams the first time.	Sou só eu. Na primeira vez todo mundo grita.
++		The lady at the laundry. And the machine, I think.	A moça da lavanderia. E a máquina, eu acho.	who?, scream, gritou, gritei, not, what?
 Scared	happy	Get behind me. Well, above me.	Fica atrás de mim. Quer dizer, em cima.
++		You're up there and I'm down here. If something comes, I bite its ankle.	Você tá aí em cima e eu aqui embaixo. Se vier alguma coisa, eu mordo a canela.	above, cima, what?, how?, who?
 Scared		You have a dragon. They have a problem.	Você tem um dragão. O problema é deles.
 Sleep		Sleep. I'll watch the door. I mean, the zipper.	Dorme. Eu vigio a porta. Quer dizer, o zíper.
 Sleep		Put the pants on the chair, not the floor. I like the view.	Deixa a calça na cadeira, não no chão. Eu gosto da vista.
 Sleep	happy	I sleep on two coins. Very good for the back.	Eu durmo em cima de duas moedas. Faz bem pras costas.
 Hunger	happy	Food? I'll toast it. Hold it still.	Comida? Eu tosto. Segura firme.
 Hunger		There's half a cookie here. Your half was the other one.	Tem meio biscoito aqui. A sua metade era a outra.
++		It was delicious. I thought of you the whole time.	Tava uma delícia. Eu pensei em você o tempo todo.	half, metade, why?, what?, mine, minha
++		It has some hair on it. Do you still want it?	Tem um pouco de fiapo. Ainda quer?	want, quero, give, dá, me dá
 Hunger	happy	I eat anything that crunches. Even receipts.	Eu como tudo que faz croc. Até nota fiscal.
++		They crunch, and they tell me what you bought. Socks, again?	Faz croc, e ainda conta o que você comprou. Meia, de novo?	receipts, nota, why?, taste, gosto, what?
 Coffee	happy	I can heat it. My fire is exactly one cup big.	Eu esquento. Meu fogo tem o tamanho de uma xícara.
 Coffee		No coffee for me. I'd be a dragon with a hiccup.	Pra mim, café não. Eu viro um dragão com soluço.
++		One hiccup, one curtain. That's the math.	Um soluço, uma cortina. A conta é essa.	why?, hiccup, soluço, happened, aconteceu, what?
 Coffee		Don't spill it. I live below.	Não derrama. Eu moro embaixo.
 Medicine	sad	Rest. And if it gets worse, see a doctor. I'm only a dragon.	Descansa. E, se piorar, procura um médico. Eu sou só um dragão.
 Medicine	sad	Poor thing. I'll keep the pocket warm.	Tadinho de você. Eu vou deixar o bolso quentinho.
 Medicine		Drink water. I say that as a fire animal.	Bebe água. E quem fala é um bicho de fogo.
 Family		My mother is the size of a castle. I take after the doorknob.	Minha mãe é do tamanho de um castelo. Eu puxei a maçaneta.
++		She lives far, in a volcano with a sea view. She writes in smoke.	Ela mora longe, num vulcão com vista pro mar. Escreve com fumaça.	mother, mãe, where?, castle, castelo, big, grande, who?, near, live, lives, perto, longe, mora
++		Nobody knows. My father was a normal dragon, and the doorknob never said anything.	Ninguém sabe. Meu pai era um dragão normal, e a maçaneta nunca falou nada.	why?, how?, small, pequeno, doorknob, maçaneta
++		Every time I see a castle. Luckily, there are few in a pocket.	Toda vez que eu vejo um castelo. Ainda bem que no bolso tem poucos.	miss, saudade, sente falta
 Family	happy	Is your family tall too? How many pockets in total?	A sua família também é grande? São quantos bolsos no total?
 Family		Families are like pockets. There's always something at the bottom.	Família é que nem bolso. Sempre tem alguma coisa no fundo.
 Pets	offended	Is it a cat? Tell me it isn't a cat.	É gato? Fala que não é gato.
++		Then I'm not here. If it asks, I'm a coin.	Então eu não tô aqui. Se perguntar, eu sou uma moeda.	yes, sim, é, cat, gato, gata
++		Good. Then we can be friends, from a distance.	Ainda bem. Então dá pra gente ser amigo, de longe.	no, not, não, dog, cachorro
++		One licked me. The whole me. In one go.	Uma já me lambeu. Eu inteiro. De uma vez só.	why?, afraid, medo
 Pets	happy	A pet! Does it know there's a dragon here?	Um bichinho! Ele sabe que tem um dragão aqui?
 Pets		Dogs like me. They sniff the pocket and get the wrong idea.	Cachorro gosta de mim. Ele cheira o bolso e entende errado.
 Birthday	happy	Happy birthday! Bring the cake, I'll do the candles.	Parabéns! Traz o bolo, que eu cuido das velas.
 Birthday	happy	A gift? I'll lend you one coin. Lend.	Presente? Eu te empresto uma moeda. Empresto.
 Birthday		I'm three hundred and four. Dragons stop counting candles.	Eu tenho trezentos e quatro. Dragão para de contar vela.
++		For a dragon that's fourteen. I even have a pimple.	Pra dragão isso é catorze. Eu tenho até espinha.	old, velho, really?, how?, wow, young, novo, nossa, much?
+Birthday	happy	Happy birthday! Hold still: fff. There, I lit you a candle. Make a wish, quickly.	Parabéns! Fica parado: fff. Pronto, acendi uma vela pra você. Faz um pedido, rápido.	me, my, mine, meu, minha
++		Don't tell me. Was it a coin? Don't tell me.	Não me conta. Era uma moeda? Não me conta.	wish, pedido, pedi, asked, wished
 Boss	offended	Put me on your boss's desk. Just for a minute.	Me deixa na mesa do seu chefe. Só um minuto.
 Boss		In my days, a knight was the worst coworker.	No meu tempo, o pior colega era cavaleiro.
 Boss	sad	Hang in there. After work, we count coins.	Força. Depois do trabalho a gente conta moeda.
@@ -197,6 +272,7 @@ Virus		I don't touch your files. I don't have thumbs.	Eu não mexo nos seus arqu
 Virus		No. The strange noise is just the keys.	Não. O barulho estranho são só as chaves.
 WhenAlone	sad	I count the coins again. In case one is new.	Eu conto as moedas de novo. Vai que apareceu uma.
 WhenAlone		I argue with the keys. They always have an answer.	Eu discuto com as chaves. Elas sempre abrem a boca.
++		About who makes more noise. They won, but I had better arguments.	Sobre quem faz mais barulho. Elas ganharam, mas os meus argumentos eram melhores.	keys, chaves, what?, about, sobre
 WhenAlone		I nap. Being tiny is tiring.	Eu cochilo. Ser pequeno cansa.
 Shutdown	sad	Close the page, then. I'll be in the pocket.	Fecha a página, então. Eu fico no bolso.
 Shutdown	offended	Three hundred years of knights, and I end with a click?	Trezentos anos de cavaleiros, e eu acabo num clique?
@@ -204,6 +280,8 @@ Shutdown		If you come back, I won't remember. But I'll be happy anyway.	Se você
 Captivity	happy	Trapped? I have a zipper, a window and two coins.	Preso? Eu tenho zíper, janela e duas moedas.
 Captivity		I can leave when I want. I don't want to.	Eu saio quando quiser. Eu é que não quero.
 Captivity		Have you seen the rent out there?	Você já viu o preço do aluguel aí fora?
++		A shoebox downtown costs two gold coins. That's all I have!	Uma caixa de sapato no centro custa duas moedas de ouro. É tudo que eu tenho!	rent, aluguel, much?, expensive, caro
++		Three months in this pocket. Before that, a winter coat.	Três meses neste bolso. Antes, um casaco de inverno.	much?, long, when?, tempo, desde quando
 LumeBody	happy	Green scales, two horns and a belly made for coins.	Escama verde, dois chifres e uma barriga feita pra moeda.
 LumeBody		Nine centimeters. Ten with the horns.	Nove centímetros. Dez com os chifres.
 LumeBody		Mostly fire. A little lint.	Quase tudo é fogo. Um pouco é fiapo.
@@ -213,32 +291,174 @@ Webcam	happy	No cameras here. Just a hole, and it points at your shoe.	Aqui não
 AboutGame	happy	This is the demo of Pocket NPC, for people who make games. The link is below.	Esta é a demo do Pocket NPC, feito pra quem cria jogos. O link tá aqui embaixo.
 AboutGame		It's free and open. You can give me a job in your game.	É grátis e aberto. Você pode me dar um emprego no seu jogo.
 AboutGame		aluisiodev made it. I only guard it.	Foi o aluisiodev que fez. Eu só guardo.
-SavedMessages	happy	No. What you say here never leaves your browser.	Não. O que você fala aqui não sai do seu navegador.
-SavedMessages		Nothing is saved. Close the page and it's gone.	Nada fica salvo. Fechou a página, sumiu.
-SavedMessages		Only in my head, and it's this small.	Só na minha cabeça, e ela é deste tamanhinho.
+SavedMessages	happy	Only if you ticked the box to share it. Otherwise it never leaves your browser.	Só se você marcou a caixa pra enviar. Se não, não sai do seu navegador.
+SavedMessages		I don't save anything myself. Close the page and I forget you. Sorry.	Eu mesmo não guardo nada. Fechou a página, eu te esqueci. Desculpa.
+SavedMessages		Untick the box and what was sent is erased. My head erases on its own.	Desmarca a caixa e o que foi enviado é apagado. A minha cabeça apaga sozinha.
 PipDragon	happy	A real one! The fire is small, but it's all mine.	De verdade! O fogo é pequeno, mas é todo meu.
++		Fff. Did you see it? It was to the left.	Fff. Viu? Foi mais pra esquerda.	fire, fogo, show, mostra, solta, how?, burn, queima
++		Sorry! It's my first fire of the day. The second one comes out straighter.	Desculpa! É o primeiro fogo do dia. O segundo sai mais reto.	burned, almost, queimou, quase, hand, mão, hot, quente
 PipDragon	happy	Rawr. Did your hair move? It usually does.	Rawr. O seu cabelo mexeu? Costuma mexer.
++		I knew it. I've been practicing.	Eu sabia. Eu ando treinando.	yes, sim, mexeu
++		Then come closer. No, too close.	Então chega mais perto. Não, perto demais.	no, not, não
 PipDragon		The wings are folded. This pocket has a low ceiling.	As asas tão dobradas. Este bolso tem o teto baixo.
++		I fly like a paper plane: very well, once, and then down.	Eu voo que nem aviãozinho de papel: muito bem, uma vez, e pra baixo.	fly, voa, voar, wings, asas, show, mostra, can you
 PipDragon	offended	A knight once laughed at my size. He still has no eyebrows.	Uma vez um cavaleiro riu do meu tamanho. Até hoje ele tá sem sobrancelha.
++		He drew them back on with coal. Now he always looks surprised.	Ele desenhou de novo com carvão. Agora vive com cara de susto.	who?, knight, cavaleiro, eyebrows, sobrancelha, how?, really?
+PipDragon		Nine centimeters. Ten with the horns.	Nove centímetros. Dez com os chifres.	how big?, much, tall, tamanho, altura, mede, big, grande
+PipDragon	angry	Small? I'm compact. Like a jewel, or a problem.	Pequeno? Eu sou compacto. Que nem joia, ou problema.	small, tiny, little, short, pequeno, pequenininho, minúsculo, baixinho
++		I once slept in a thimble. With room to spare. Fine, I'm small.	Uma vez eu dormi num dedal. E sobrou espaço. Tá bom, eu sou pequeno.	really?, no, not, não, cup, xícara, small, pequeno
 Treasure	happy	Two coins, a button and half a mint. Don't tell anyone.	Duas moedas, um botão e meia bala. Não conta pra ninguém.
++		It's from a coat I lived in. It's the sentimental part of the treasure.	É de um casaco em que eu morei. É a parte sentimental do tesouro.	button, botão, why?, what?
++		It's a small treasure for a small dragon. The proportion is perfect.	É um tesouro pequeno pra um dragão pequeno. A proporção tá perfeita.	only, só, little, pouco, poor, pobre, small, pequeno, that's it
++		Nobody. Not even the keys. Especially not the keys.	Pra ninguém. Nem pras chaves. Principalmente pras chaves.	who?, tell, contar, conto
 Treasure	offended	My coins. MINE. They were on the floor of your pocket, so, mine.	Minhas moedas. MINHAS. Tavam no chão do seu bolso, então são minhas.
++		Your pocket, my floor. We can call it rent, but backwards.	O bolso é seu, o chão é meu. A gente pode chamar de aluguel, só que ao contrário.	my pocket, meu bolso, mine, minha, minhas, not, back, devolve, why?
++		Two. I count them every hour, to be sure.	Duas. Eu conto de hora em hora, pra garantir.	much?, coins, moedas, how
 Treasure	happy	A coin for me? Slide it in slowly. I like the sound.	Uma moeda pra mim? Coloca devagar. Eu gosto do barulhinho.
 Treasure		I don't lend. I'm a dragon, not a bank. Banks are scarier.	Eu não empresto. Eu sou um dragão, não um banco. Banco dá mais medo.
++		They keep the gold and don't even sleep on it. What for, then?	Eles guardam o ouro e nem dormem em cima. Aí é pra quê?	why?, bank, banco, banks, bancos
++		No. But you can look at it for a while.	Não. Mas você pode ficar olhando um pouco.	please, por favor, one, uma
+Treasure		Two coins. I counted them this morning, and again just now.	Duas moedas. Eu contei hoje cedo, e de novo agora há pouco.	how much?, quanto, quantas
++		Two is a lot for someone without pockets of his own.	Duas é muito pra quem não tem bolso próprio.	only, só, little, pouco, poor, pobre, coitado, tadinho, just
++		A third coin.	Uma terceira moeda.	spend, buy, comprar, gastar, what?
+Treasure		Stole? I adopted it. It was alone at the bottom.	Roubei? Eu adotei. Ela tava sozinha lá no fundo.	stole, steal, roubou, roubar, roubo, thief, ladrão
++		It already has a name. You wouldn't separate us.	Ela já tem até nome. Você não ia separar a gente.	back, devolve, devolver, mine, minha
++		Coin.	Moeda.	name, nome
 Pocket	happy	It's warm, dark and rent-free. Like a cave, but it walks.	É quentinho, escuro e sem aluguel. Que nem caverna, só que anda.
++		The secret is that nobody knows I live here. Don't tell the pants.	O segredo é que ninguém sabe que eu moro aqui. Não conta pra calça.	rent, aluguel, lucky, sorte, free, de graça
++		I'm a fire animal. For me, a hot pocket is just a pocket.	Eu sou bicho de fogo. Pra mim, bolso quente é só bolso.	hot, calor, heat, quente, sweat
++		In a real cave, nobody takes you to the bakery.	Numa caverna de verdade ninguém te leva na padaria.	cave, caverna, walks, anda, what?, how?, who?, carries, leva
 Pocket		I share it with the keys and a very old tissue.	Eu divido com as chaves e um lencinho muito antigo.
++		Older than me, and I'm three hundred. We don't unfold it.	Mais velho que eu, e olha que eu tenho trezentos anos. A gente não desdobra.	tissue, lencinho, lenço, old, antigo, much?, what?, ew, gross, nojo, eca
 Pocket	sad	Not the washing machine. Last time I came out two sizes smaller.	A máquina de lavar não. Da última vez eu saí dois tamanhos menor.
++		It spins, it foams and nobody asks if you can swim.	Ela roda, faz espuma e ninguém pergunta se você sabe nadar.	how?, what?, washing, machine, máquina, happened, aconteceu, contar, conta, foi parar
++		Only my pride. I came out smelling of lavender.	Só no orgulho. Eu saí com cheirinho de lavanda.	hurt, doeu, dói, poor, coitado, tadinho, sorry
++		I used to be fifteen centimeters tall. I was a giant.	Eu tinha quinze centímetros. Era um gigante.	size, sizes, tamanho, tamanhos, smaller, menor, shrink, encolheu, really?
 Pocket		I'm not moving. I just finished arranging the lint.	Eu não vou me mudar. Acabei de arrumar os fiapos.
++		Pip. A dragon. The travel size. The lint is my sofa.	Pip. Um dragão. Tamanho viagem. O fiapo é o meu sofá.	who?, what?, lint, fiapo, fiapos, are you
++		It's a good pocket. Quiet street, and the kitchen comes to me.	É um bolso bom. Rua calma, e a cozinha vem até mim.	live, mora, morar, house, casa, home, why?
+Pocket		On two coins, under the tissue. In winter I hug the keys, but they're cold and jealous.	Em cima de duas moedas, embaixo do lencinho. No inverno eu abraço as chaves, mas elas são frias e ciumentas.	sleep, bed, dorme, dormir, cama
+Pocket		Out? For a walk, yes. But I come back before dinner, and dinner is here.	Sair? Pra passear, pode. Mas eu volto antes do jantar, e o jantar é aqui.	out, leave, tirar, sair, sai
++		To the counter and back. For me that's a hike.	Até o balcão e volta. Pra mim já é trilha.	where?, walk, passear, go, ir, vamos
 PipEats	happy	Crumbs, receipts and anything I can toast myself.	Migalha, nota fiscal e tudo que eu mesmo consiga tostar.
 PipEats		People? No. Look at the size of my mouth.	Gente? Não. Olha o tamanho da minha boca.
 PipEats	happy	Is that an offer? I accept. Cheese, if there is any.	Isso é um convite? Eu aceito. Queijo, se tiver.
 PipEats		I had half a cookie on Tuesday. I'm still full.	Comi meio biscoito na terça. Ainda tô cheio.
 Jobs	sad	I'm sorry. Somebody lost a good one, and it wasn't you.	Eu sinto muito. Quem saiu perdendo foram eles.	lost, fired, laid off, perdi, demitido, demitida, demitiram, mandado embora, mandada embora
 Dragon	happy	The big one on the mountain? That's my aunt. She's very sorry about the barns.	O grandão da montanha? É a minha tia. Ela pede desculpa pelos celeiros.
++		Aunt Bertha. She sneezes when she's sad, and then we lose a village.	Tia Berta. Ela espirra quando tá triste, e aí a gente perde uma vila.	aunt, tia, really?, who?, family, família, name, nome
++		She only wanted to look at the cows. She's too close, always too close.	Ela só queria olhar as vacas. O problema é que ela chega perto demais.	barns, celeiros, celeiro, sorry, desculpa, why?
 Dragon	offended	Everybody asks about her. Nobody asks about me. I also burn things.	Todo mundo pergunta dela. De mim ninguém pergunta. Eu também queimo coisa.
++		Bread, receipts and one curtain. I'm building a career.	Pão, nota fiscal e uma cortina. Eu tô construindo uma carreira.	burn, queima, queimou, what?, queimo
++		My aunt, the big one on the mountain.	A minha tia, a grandona da montanha.	her, dela, who?, she, ela
 Dragon		Don't go up there. She gives long hugs.	Não sobe lá, não. Ela dá uns abraços demorados.
++		The last one took a week. He came back very warm.	O último durou uma semana. O moço voltou bem quentinho.	why?, hugs, abraço, abraços, hug
 Rooms	happy	Ask Mira. I sleep in the pocket, so I pay with charm.	Pergunta pra Mira. Eu durmo no bolso, então pago com charme.
 Rooms		The beds are straw. I'm not allowed near the beds.	As camas são de palha. Eu não posso chegar perto das camas.
++		It was one bed. Two. Fine, the whole row.	Foi uma cama só. Duas. Tá bom, a fileira inteira.	why?, not allowed, não pode, burned, queimou
 Rooms		Take the one over the kitchen. The smell is dinner for free.	Fica com o de cima da cozinha. O cheiro é um jantar de graça.
 Menu	happy	Order the bread. I toasted it myself. Twice.	Pede o pão. Fui eu que tostei. Duas vezes.
++		The first time was too light. The second time was a small accident.	Da primeira vez ficou clarinho. A segunda foi um pequeno acidente.	twice, duas vezes, why?, burned, queimado, preto
 Menu		Mira takes the orders. I take the crumbs.	Quem anota o pedido é a Mira. Eu cuido das migalhas.
 Menu	happy	The stew. And leave a little at the bottom, for a friend.	O ensopado. E deixa um restinho no fundo, pra um amigo.
+LastLine		Because of the hole in the pocket. It's always because of the hole.	Por causa do furo do bolso. É sempre por causa do furo.	why?
+LastLine	happy	Because I'm nine centimeters tall and I had a dream.	Porque eu tenho nove centímetros e um sonho.	why?
+LastLine		I asked the keys the same thing. They only jingled.	Eu perguntei a mesma coisa pras chaves. Elas só fizeram barulho.	why?
+LastLine		Dragon reasons. They're like yours, but with smoke.	Motivo de dragão. É que nem o seu, só que com fumaça.	why?
+LastLine		I can't say. The keys are listening.	Não posso falar. As chaves tão ouvindo.	who?
+LastLine	happy	Someone with very big shoes. That's all I see from here.	Alguém de sapato bem grande. Daqui eu só vejo isso.	who?
+LastLine		A friend of a friend of a button.	Um amigo de um amigo de um botão.	who?
+LastLine		Down here, to the left. Everything I know is down here, to the left.	Aqui embaixo, à esquerda. Tudo que eu conheço fica aqui embaixo, à esquerda.	where?
+LastLine		Between the tissue and the keys. It's a small neighborhood.	Entre o lencinho e as chaves. O bairro é pequeno.	where?
+LastLine	happy	Follow the smell of toast.	Segue o cheiro de torrada.	where?
+LastLine		On a Tuesday. In the pocket it's always Tuesday.	Numa terça. No bolso é sempre terça.	when?
+LastLine		Before the washing machine. I count my life like that.	Antes da máquina de lavar. Eu conto a minha vida assim.	when?
+LastLine		About a hundred years ago. Or this morning. It was dark.	Faz uns cem anos. Ou foi hoje cedo. Tava escuro.	when?
+LastLine	happy	Two! It's my favorite number. It's also how far I can count.	Duas! É o meu número favorito. E é até onde eu sei contar.	how much?
+LastLine		About one pocket. I measure everything in pockets.	Mais ou menos um bolso. Eu meço tudo em bolso.	how much?
+LastLine		More than a crumb, less than a cookie.	Mais que uma migalha, menos que um biscoito.	how much?
+LastLine	happy	With fire, courage and a running start.	Com fogo, coragem e uma corridinha antes.	how?
+LastLine		Very carefully. I have short arms.	Com muito cuidado. Eu tenho o braço curto.	how?
+LastLine		Like this: rawr. And then I improvised.	Assim: rawr. Depois eu improvisei.	how?
+LastLine	happy	Dragon's honor. Look, my paw is on the coin.	Palavra de dragão. Olha, a minha pata tá em cima da moeda.	really?
+LastLine		Really! Why does nobody believe things that come out of a pocket?	Sério! Por que ninguém acredita no que sai de um bolso?	really?
+LastLine		It's so true that the keys went quiet.	É tão verdade que até as chaves ficaram quietas.	really?
+LastLine		It made sense in here. The sound changes when it goes through denim.	Aqui dentro fazia sentido. O som muda quando passa pelo jeans.	what do you mean?
+LastLine	happy	In short: I'm small, I'm a dragon and I'm right.	Resumindo: eu sou pequeno, sou um dragão e tenho razão.	what do you mean?
+LastLine		Forget the difficult part. Keep the part with the dragon.	Esquece a parte difícil. Fica com a parte do dragão.	what do you mean?
+LastLine		A dragon thing. Small, warm, a little burned at the edges.	Coisa de dragão. Pequena, quentinha, meio queimada nas pontas.	what?
+LastLine		I'd show you, but it's under the tissue.	Eu te mostrava, mas tá embaixo do lencinho.	what?
+LastLine	happy	The best kind. The kind that fits in a pocket.	Do melhor tipo. Do tipo que cabe no bolso.	what?
+LastLine	happy	Yes! I think. I said it with confidence, that counts.	Sim! Eu acho. Eu falei com confiança, isso conta.	is it?
+LastLine		Only on Tuesdays.	Só às terças.	is it?
+LastLine		For a dragon, yes. For a button, no.	Pra um dragão, sim. Pra um botão, não.	is it?
+LastLine		A little. This much. You can't see it, but it's this much.	Um pouquinho. Deste tamanho. Não dá pra ver, mas é deste tamanho.	is it?
+LastLine		No? The keys are going to be so disappointed.	Não? As chaves vão ficar tão decepcionadas.	not
+LastLine		All right. I'll take that back and put it under the tissue.	Tá bom. Eu retiro o que eu disse e guardo embaixo do lencinho.	not
+LastLine		Then we disagree. It's cozy to disagree in a pocket.	Então a gente discorda. Discordar no bolso é até aconchegante.	not
+LastLine	happy	You get me. Not everybody gets a dragon.	Você me entende. Nem todo mundo entende um dragão.
+LastLine		That's what the button said, too.	O botão falou a mesma coisa.
+LastLine	happy	I knew you'd say something nice. Or something. I heard a voice.	Eu sabia que você ia falar uma coisa legal. Ou uma coisa. Eu ouvi uma voz.
+LastLine		True. It's hard, being this small and this important.	Pois é. Não é fácil ser tão pequeno e tão importante.
+LastLine	happy	I'm going to tell that to the keys. In my own words.	Vou contar isso pras chaves. Do meu jeito.
+LastLine		You think fast, for someone so tall.	Você pensa rápido, pra alguém tão alto.
+Age		Three hundred and four. In dragon years, I still can't drive a cart.	Trezentos e quatro. Pra dragão, ainda não dá nem pra dirigir carroça.
++		Don't look so surprised. My mother calls it "the difficult phase".	Não faz essa cara. Minha mãe chama de "fase difícil".	really?, old, velho, wow, nossa, much?, three hundred, trezentos
+Age		Old enough to have treasure, young enough to sleep on it.	Velho o bastante pra ter tesouro, novo o bastante pra dormir em cima dele.
+Age	happy	I hatched on a Tuesday. That's why I trust Tuesdays.	Eu nasci numa terça. É por isso que eu confio em terça.	when, born, birthday, quando, nasceu, aniversário
+Married		I'm in a serious relationship with a coin.	Eu tô num relacionamento sério com uma moeda.
++		The big one. The small one doesn't know yet.	Com a grande. A pequena ainda não sabe.	which, qual, who?, name, nome, coin, moeda, really?
+Married		No wife, no kids, no landlord. Only lint.	Sem esposa, sem filho, sem aluguel. Só fiapo.
+Married	sad	There was a brooch, once. She was pinned to another coat.	Teve um broche, uma vez. Ele tava preso em outro casaco.	love, heart, amor, coração, apaixonou, amou
++		The coat was sold. I still hear a little "clink" when it rains.	Venderam o casaco. Quando chove eu ainda escuto um "clim" bem baixinho.	what?, happened, aconteceu, sad, triste, coitado, poor, where?, who?
+AboutMira	happy	Mira is the boss of everything here, except the cat. Nobody is the boss of the cat.	A Mira manda em tudo aqui, menos na gata. Na gata ninguém manda.
++		She licked me once. The whole me. We don't talk about it.	Ela já me lambeu uma vez. Eu inteiro. A gente não fala sobre isso.	cat, gata, why?, who?
+AboutMira	happy	She says I burned three beds. It was two and a half.	Ela diz que eu queimei três camas. Foram duas e meia.
++		I stopped in the middle, because I'm responsible.	Eu parei no meio, porque eu sou responsável.	half, meia, metade, how?, why?, bed, beds, cama, camas, what?
+AboutMira		She found me in a knight's coat and didn't scream. She gave me a biscuit. That's Mira.	Ela me achou no casaco de um cavaleiro e não gritou. Me deu um biscoito. Essa é a Mira.	meet, know, found, conheceu, conhece
++		He went up to see my aunt. He forgot the coat, and I was in it.	Ele subiu pra ver a minha tia. Esqueceu o casaco, e eu tava dentro.	knight, cavaleiro, who?, what?, happened, aconteceu
+AboutMira		She's angry for four seconds, and then she makes soup.	Ela fica brava por quatro segundos, e aí faz sopa.	mean, angry, brava, bravo
+Discount		For you, free. For everybody else, also free. But they pay in crumbs.	Pra você, de graça. Pros outros, de graça também. Mas eles pagam em migalha.
+Discount	worried	No money? Don't look at me. These two are family.	Sem dinheiro? Não olha pra mim. Estas duas são da família.
++		My coins. They grew up here.	As minhas moedas. Elas cresceram aqui.	which, quais, two, duas, coins, moedas, who?, lend, empresta
+Discount		Talk to Mira. Complain a little, smile a little. She goes down to three.	Fala com a Mira. Reclama um pouco, sorri um pouco. Ela baixa pra três.
+Safety	happy	You're with a dragon. The problem is theirs. Whoever they are.	Você tá com um dragão. O problema é deles. Sejam eles quem forem.
+Safety		I heard something too. I pretended I didn't. That's called strategy.	Eu também ouvi. Fingi que não. Isso se chama estratégia.	heard, noise, outside, barulho, ouvi, lá fora
++		It had feet. I only have opinions.	Aquilo tinha pé. Eu só tenho opinião.	what?, afraid, medo, coward, covarde, scared, where?
+Safety		The forest is fine, if you stay in the pocket. I always stay in the pocket.	A floresta é tranquila, é só ficar no bolso. Eu sempre fico no bolso.	forest, floresta, wolves, lobo
+Safety	worried	There are ghosts, but only upstairs, and only three steps at a time.	Tem fantasma, mas só lá em cima, e só três passos por vez.	ghost, haunted, fantasma, assombrada
+Quest	happy	Yes! Find me a third coin. The reward is my smile, and it has teeth.	Tenho! Me acha uma terceira moeda. A recompensa é o meu sorriso, e ele tem dentes.
++		Under tables, behind cushions, inside kings.	Embaixo de mesa, atrás de almofada, dentro de rei.	where?, how?, start, começo, find, achar, acho
++		I'll wait here. I'll already make room on the pile.	Eu espero aqui. Já vou abrindo espaço na pilha.	accept, aceito, eu faço, ok, deal, fechado, yes, sim, i will, do it
++		Fine. The smile and half a mint. That's my last offer.	Tá bom. O sorriso e meia bala. É a minha última oferta.	only, só, reward, recompensa, bad, ruim, smile, sorriso
+Quest		Take a letter to my aunt on the mountain. Stand far away when she reads it. She cries fire.	Leva uma carta pra minha tia na montanha. Fica longe quando ela ler. Ela chora fogo.
++		"Dear aunt, I'm eating well. Please stop with the barns."	"Querida tia, tô comendo direitinho. Por favor, para com os celeiros."	what?, letter, carta, says, diz, why?
+Quest		You carry, I point. That's how every great adventure works.	Você carrega, eu aponto. Toda grande aventura funciona assim.
+Weapons	happy	You have me. Hold me like this and say "rawr".	Você tem eu. Me segura assim e fala "rawr".
++		Louder. The cat isn't scared yet.	Mais alto. A gata ainda não se assustou.	rawr
+Weapons		No swords near the pocket, please. I live in fabric.	Espada perto do bolso não, por favor. Eu moro em tecido.
+Weapons		I fight with my teeth, my fire and a very sad look. The look wins the most.	Eu luto com dente, fogo e uma carinha de dó. A carinha é a que mais ganha.
+LockedDoor	worried	I looked through the keyhole once. Something looked back, and it was also small.	Eu olhei pelo buraco da fechadura uma vez. Alguma coisa olhou de volta, e também era pequena.
++		It said "rawr". I said "rawr". Then we both went to sleep.	Ela falou "rawr". Eu falei "rawr". Aí nós dois fomos dormir.	what?, who?, small, pequena, pequeno, how?, then, happened, aconteceu, really?
+LockedDoor		Mira says no. And I only disobey Mira on Tuesdays.	A Mira diz que não. E eu só desobedeço a Mira de terça.
+LockedDoor		Three steps, every night. I count them, because I can count up to two and I'm studying.	Três passos, toda noite. Eu conto, porque eu sei contar até dois e tô estudando.
+Magic	happy	Yes. I make coins disappear. I can't make them come back.	Sei. Eu faço moeda sumir. Voltar é que eu não consigo.
++		Magic has a price. In this case, it was yours.	Magia tem um preço. Nesse caso, foi o seu.	my, minha, minhas, coin, coins, moeda, moedas, thief, ladrão
+Magic		I'm a dragon who talks from inside your clothes. How much more magic do you need?	Eu sou um dragão que fala de dentro da sua roupa. Quanto mais de magia você precisa?
+Magic		A wizard tried to turn me into a frog. The frog bit him.	Um mago tentou me transformar em sapo. O sapo mordeu ele.	frog, wizard, curse, sapo, mago, amaldiçoar
+Guests		From here I know everybody by the shoes. Two small pairs, two sandals and one pair that never moves.	Daqui eu conheço todo mundo pelo sapato. Dois pares pequenos, duas sandálias e um par que nunca se mexe.
++		The man in the corner. He gives me crumbs, so I don't ask.	O moço do canto. Ele me dá migalha, então eu não pergunto.	who?, never, nunca, moves, mexe, which, qual, pair, par
+Guests	happy	The dwarves! They're almost my size. Almost. If I stand on a dwarf.	Os anões! Eles são quase do meu tamanho. Quase. Se eu subir num anão.	dwarf, dwarves, anão, anões
+Guests		Me, you, the keys and the tissue. It's a full house.	Eu, você, as chaves e o lencinho. A casa tá cheia.
+Town		Down the road there's a village with a bakery. That's all I know, and all I need.	Descendo a estrada tem uma vila com padaria. É tudo que eu sei, e tudo que eu preciso.
+Town		I travel a lot, but I only see the inside of the pocket. The world is very blue and has seams.	Eu viajo muito, mas só vejo o lado de dentro do bolso. O mundo é bem azul e tem costura.
+Town		Turn left. I don't know where it goes. I just like it when you turn left.	Vira à esquerda. Eu não sei onde vai dar. Eu só gosto quando você vira à esquerda.	where, way, map, onde, caminho, mapa, lado
++		All the coins roll to my side.	As moedas rolam todas pro meu lado.	why?
+Cat	worried	Afraid? Me? No. Where is she? Is she near? Not that I'm afraid.	Medo? Eu? Não. Cadê ela? Tá perto? Não que eu tenha medo.
++		Close the zipper. CLOSE THE ZIPPER.	Fecha o zíper. FECHA O ZÍPER.	here, near, behind, aqui, perto, atrás, yes, sim, tá, coming, vindo
++		Phew. I mean, lucky her.	Ufa. Quer dizer, sorte a dela.	no, não, not, longe, joking, brincadeira, kidding
+Cat		She licked me once. The whole me. My horns still remember.	Ela já me lambeu uma vez. Eu inteiro. Os meus chifres lembram até hoje.
+Cat		The cat and I have a deal. She doesn't eat me, and I tell everyone I won.	Eu e a gata temos um acordo. Ela não me come, e eu falo pra todo mundo que ganhei.
+LastLine		I only know him by the shoes. Brown, with a hole.	Eu só conheço pelo sapato. Marrom, com um furo.	what name?
+LastLine	happy	I named everything here. The keys are Click and Clack. The tissue is Sir Fold.	Eu dei nome pra tudo aqui. As chaves são Clic e Clac. O lencinho é o Dom Dobrado.	what name?
+LastLine		In Dragon it's a small cough and then smoke. I can't spell it.	Em dragonês é uma tossinha e depois fumaça. Eu não sei soletrar.	what name?

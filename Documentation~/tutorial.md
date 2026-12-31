@@ -98,13 +98,24 @@ Your family? Then sit. This takes longer.
 
 This line comes first when the message has one of those words.
 
-## 6. Teach what he missed
+## 6. Let him go on
+
+"Four on board. I count them every night. It's still four." The next thing a player types is "why four?" or "who are they?". Open the line, add two **Follow Ups**, and write what he says then:
+
+| When | Text |
+|---|---|
+| `who?, names` | `Two brothers, a cook and the one I taught to swim.` |
+| `why?, count` | `Because one night I might count five.` |
+
+`who?` stands for every way of asking who. Then add the topic **About the last line** for the questions you did not think of. Its lines must fit after anything he says: `Ask the fog. It was there.` for `why?`, and `As sure as the tide.` for `really?`.
+
+## 7. Teach what he missed
 
 Talk to him for a few minutes, the way a player would: in a hurry, with typos, about anything. Every message he did not understand goes to a list in the window. Choose the topic it belongs to and teach it with one click. Train again when you are done.
 
 This step makes more difference than any setting. Ask somebody else to do it too. You already know what he can answer, and they don't.
 
-## 7. Put him in a scene
+## 8. Put him in a scene
 
 1. Create an empty object and add **Pocket NPC > Character Chat**. Choose `Keeper`.
 2. Connect the **On Submit** (or **On End Edit**) event of your input field to `CharacterChat.Send`. Choose it under **Dynamic string**, so it gets what the player typed.

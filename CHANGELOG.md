@@ -1,7 +1,15 @@
 # Changelog
 
-## Not released yet
+## 0.4.0
 
+- Characters go on talking about what they have just said. A line can have **Follow Ups**: "Didn't you read the label?" "What label?" "The small one inside." Each one is called by a word or by a kind of question, such as `who?`, in English and Portuguese.
+- **About the last line**, a topic for the questions that no follow-up covers: "why?", "really?", "what do you mean?" and remarks such as "that's a lot".
+- A message with more than one sentence gets an answer to its last question. "Hi, do you have a room?" is not only a greeting anymore.
+- "I don't want a room" is read as turning down the room. A line can be written for `not`.
+- When a character has nothing to say about its best guess, it tries the second one.
+- Mira, in the sample, has 82 follow-ups and 44 lines about the last line. In the demo, she and Pip also learned 13 topics more, such as their age, each other, the price and the locked door.
+- The demo answers truthfully about what is saved: only what you chose to send.
+- Characters made before keep working. Without follow-ups, 16 of 1,235 test messages get another topic than in 0.3.0.
 - On OpenUPM: the README shows how to install and update from there.
 - A demo in the browser: an inn with Mira and Pip, a pocket dragon, and a guest book that shows what the package understood. Visitors who tick a box send what they type, to help the package understand people better.
 - 77 test messages were also in the phrases, or differed only by an accent, a comma or a hyphen: they left `Tests~/data`, and the test now checks for it. The numbers stay about the same.

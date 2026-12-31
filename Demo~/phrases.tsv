@@ -468,3 +468,831 @@ Menu	pt	tem queijo
 Menu	pt	mais uma rodada
 Menu	pt	a conta, por favor
 Menu	pt	posso pagar agora
+Age	en	how old are you
+Age	en	whats your age
+Age	en	how many years do you have
+Age	en	when were you born
+Age	en	are you old
+Age	en	you look young
+Age	en	how old is a dragon like you
+Age	en	arent you too old for this
+Age	en	how many winters do you have
+Age	en	are you older than me
+Age	en	youre so old
+Age	en	when is your birthday
+Age	en	what year were you born
+Age	en	how long do dragons live
+Age	en	how long have you been alive
+Age	en	guess how old you are
+Age	en	tell me your age
+Age	en	are you a kid
+Age	en	are you an adult
+Age	en	how old were you when you started
+Age	pt	quantos anos você tem
+Age	pt	qual a sua idade
+Age	pt	que idade você tem
+Age	pt	quando você nasceu
+Age	pt	você é velha
+Age	pt	você é velho
+Age	pt	você parece nova
+Age	pt	você é mais velho que eu
+Age	pt	quantos invernos você tem
+Age	pt	você já é adulto
+Age	pt	você é criança
+Age	pt	quando você faz aniversário
+Age	pt	em que ano você nasceu
+Age	pt	quantos anos vive um dragão
+Age	pt	quanto tempo você tem de vida
+Age	pt	me fala a sua idade
+Age	pt	vc tem qts anos
+Age	pt	você é um bebê
+Age	pt	tá velha hein
+Age	pt	quantos anos você tinha quando começou
+Married	en	are you married
+Married	en	do you have a husband
+Married	en	do you have a wife
+Married	en	do you have kids
+Married	en	do you have children
+Married	en	is there a mister
+Married	en	did you ever marry
+Married	en	are you single
+Married	en	do you have a boyfriend
+Married	en	do you have a girlfriend
+Married	en	where is your husband
+Married	en	have you ever been in love
+Married	en	did somebody break your heart
+Married	en	do you want to get married
+Married	en	will you marry me
+Married	en	do you live alone
+Married	en	dont you feel lonely
+Married	en	do you want children one day
+Married	en	who do you live with
+Married	en	are you seeing someone
+Married	pt	você é casada
+Married	pt	você é casado
+Married	pt	você tem marido
+Married	pt	você tem esposa
+Married	pt	tem filhos
+Married	pt	você tem filho
+Married	pt	você já casou
+Married	pt	você é solteira
+Married	pt	você é solteiro
+Married	pt	tem namorado
+Married	pt	tem namorada
+Married	pt	cadê o seu marido
+Married	pt	você já se apaixonou
+Married	pt	alguém partiu seu coração
+Married	pt	quer casar comigo
+Married	pt	você quer casar um dia
+Married	pt	você mora sozinha
+Married	pt	você mora sozinho
+Married	pt	você não se sente só
+Married	pt	com quem você mora
+Married	pt	você já amou alguém
+Married	pt	vc é comprometida
+AboutMira	en	who is mira
+AboutMira	en	do you like mira
+AboutMira	en	what do you think of mira
+AboutMira	en	is mira nice
+AboutMira	en	do you know mira
+AboutMira	en	where is mira
+AboutMira	en	is mira your owner
+AboutMira	en	does mira feed you
+AboutMira	en	what is mira like
+AboutMira	en	is mira mean
+AboutMira	en	how did you meet mira
+AboutMira	en	tell me about mira
+AboutMira	en	mira said something about you
+AboutMira	en	mira told me youre afraid of the cat
+AboutMira	en	are you and mira friends
+AboutMira	en	does the innkeeper like you
+AboutMira	en	who is the innkeeper
+AboutMira	en	is the innkeeper angry
+AboutMira	en	how do you know mira
+AboutMira	en	do you live with mira
+AboutMira	pt	quem é a mira
+AboutMira	pt	você gosta da mira
+AboutMira	pt	o que você acha da mira
+AboutMira	pt	a mira é legal
+AboutMira	pt	você conhece a mira
+AboutMira	pt	cadê a mira
+AboutMira	pt	a mira é sua dona
+AboutMira	pt	a mira te dá comida
+AboutMira	pt	como é a mira
+AboutMira	pt	a mira é brava
+AboutMira	pt	como você conheceu a mira
+AboutMira	pt	me fala da mira
+AboutMira	pt	a mira falou de você
+AboutMira	pt	a mira disse que você tem medo da gata
+AboutMira	pt	você e a mira são amigos
+AboutMira	pt	a taverneira gosta de você
+AboutMira	pt	quem é a taverneira
+AboutMira	pt	a taverneira tá brava
+AboutMira	pt	de onde você conhece a mira
+AboutMira	pt	você mora com a mira
+AboutPip	en	who is pip
+AboutPip	en	do you like pip
+AboutPip	en	what do you think of pip
+AboutPip	en	where is pip
+AboutPip	en	is pip your pet
+AboutPip	en	do you know pip
+AboutPip	en	is pip dangerous
+AboutPip	en	how did you meet pip
+AboutPip	en	tell me about pip
+AboutPip	en	what is pip like
+AboutPip	en	pip said something about you
+AboutPip	en	pip told me he burned the beds
+AboutPip	en	are you and pip friends
+AboutPip	en	who is the little dragon
+AboutPip	en	whats the name of the small dragon
+AboutPip	en	is the little dragon yours
+AboutPip	en	does pip bite
+AboutPip	en	pip stole my coin
+AboutPip	en	can i pet pip
+AboutPip	en	why do you have a dragon here
+AboutPip	pt	quem é o pip
+AboutPip	pt	você gosta do pip
+AboutPip	pt	o que você acha do pip
+AboutPip	pt	cadê o pip
+AboutPip	pt	o pip é seu bicho
+AboutPip	pt	você conhece o pip
+AboutPip	pt	o pip é perigoso
+AboutPip	pt	como você conheceu o pip
+AboutPip	pt	me fala do pip
+AboutPip	pt	como é o pip
+AboutPip	pt	o pip falou de você
+AboutPip	pt	o pip disse que queimou as camas
+AboutPip	pt	você e o pip são amigos
+AboutPip	pt	quem é o dragãozinho
+AboutPip	pt	qual o nome do dragão pequeno
+AboutPip	pt	o dragãozinho é seu
+AboutPip	pt	o pip morde
+AboutPip	pt	o pip roubou a minha moeda
+AboutPip	pt	posso fazer carinho no pip
+AboutPip	pt	por que você tem um dragão aqui
+Discount	en	thats too expensive
+Discount	en	its expensive
+Discount	en	can you make it cheaper
+Discount	en	can i get a discount
+Discount	en	i dont have any money
+Discount	en	im broke
+Discount	en	can i pay tomorrow
+Discount	en	can i pay later
+Discount	en	put it on my tab
+Discount	en	do you accept credit
+Discount	en	ill give you two coins
+Discount	en	how about three coins
+Discount	en	thats a lot of money
+Discount	en	i only have one coin
+Discount	en	is there anything cheaper
+Discount	en	what if i work for it
+Discount	en	can i pay with something else
+Discount	en	i lost my wallet
+Discount	en	is it free
+Discount	en	do i have to pay
+Discount	en	what do i pay with
+Discount	en	do you take gold
+Discount	en	thats a rip off
+Discount	en	good price
+Discount	pt	tá muito caro
+Discount	pt	que caro
+Discount	pt	faz mais barato
+Discount	pt	tem desconto
+Discount	pt	não tenho dinheiro
+Discount	pt	tô sem grana
+Discount	pt	posso pagar amanhã
+Discount	pt	posso pagar depois
+Discount	pt	bota na minha conta
+Discount	pt	aceita fiado
+Discount	pt	te dou duas moedas
+Discount	pt	faz por três moedas
+Discount	pt	é muito dinheiro
+Discount	pt	só tenho uma moeda
+Discount	pt	tem alguma coisa mais barata
+Discount	pt	e se eu trabalhar em troca
+Discount	pt	posso pagar com outra coisa
+Discount	pt	perdi a minha carteira
+Discount	pt	é de graça
+Discount	pt	tem que pagar
+Discount	pt	como eu pago
+Discount	pt	você aceita ouro
+Discount	pt	que roubo
+Discount	pt	tá num preço bom
+Discount	pt	aceita pix
+Discount	pt	aceita cartão
+Safety	en	is it safe here
+Safety	en	is it safe at night
+Safety	en	is this place dangerous
+Safety	en	am i safe here
+Safety	en	are there thieves around
+Safety	en	is the road dangerous
+Safety	en	are there wolves in the forest
+Safety	en	is the forest safe
+Safety	en	what is in the forest
+Safety	en	can i walk at night
+Safety	en	are there monsters around here
+Safety	en	does anybody get attacked here
+Safety	en	is the inn haunted
+Safety	en	are there ghosts here
+Safety	en	should i be worried
+Safety	en	what if the dragon comes here
+Safety	en	who protects this place
+Safety	en	do you lock the door at night
+Safety	en	is something out there
+Safety	en	i heard something outside
+Safety	pt	é seguro aqui
+Safety	pt	é seguro de noite
+Safety	pt	esse lugar é perigoso
+Safety	pt	tô seguro aqui
+Safety	pt	tem ladrão por aqui
+Safety	pt	a estrada é perigosa
+Safety	pt	tem lobo na floresta
+Safety	pt	a floresta é segura
+Safety	pt	o que tem na floresta
+Safety	pt	dá pra andar de noite
+Safety	pt	tem monstro por aqui
+Safety	pt	alguém já foi atacado aqui
+Safety	pt	a taverna é assombrada
+Safety	pt	tem fantasma aqui
+Safety	pt	preciso me preocupar
+Safety	pt	e se o dragão vier pra cá
+Safety	pt	quem protege esse lugar
+Safety	pt	você tranca a porta de noite
+Safety	pt	tem alguma coisa lá fora
+Safety	pt	ouvi um barulho lá fora
+Quest	en	do you have any quests
+Quest	en	do you have a job for me
+Quest	en	i want an adventure
+Quest	en	is there any work around here
+Quest	en	do you need help with something
+Quest	en	can i help you with anything
+Quest	en	whats the reward
+Quest	en	is there a reward
+Quest	en	what do i win
+Quest	en	what should i do here
+Quest	en	where do i start
+Quest	en	give me a mission
+Quest	en	any treasure around here to find
+Quest	en	im an adventurer
+Quest	en	im looking for a quest
+Quest	en	who needs help in this town
+Quest	en	what happens if i do it
+Quest	en	ill do it
+Quest	en	i accept the mission
+Quest	en	what do i do next
+Quest	pt	tem alguma missão pra mim
+Quest	pt	tem algum trabalho pra mim
+Quest	pt	quero uma aventura
+Quest	pt	tem serviço por aqui
+Quest	pt	você precisa de ajuda com alguma coisa
+Quest	pt	posso te ajudar em algo
+Quest	pt	qual é a recompensa
+Quest	pt	tem recompensa
+Quest	pt	o que eu ganho com isso
+Quest	pt	o que eu faço aqui
+Quest	pt	por onde eu começo
+Quest	pt	me dá uma missão
+Quest	pt	tem algum tesouro pra achar por aqui
+Quest	pt	eu sou um aventureiro
+Quest	pt	tô procurando uma missão
+Quest	pt	quem precisa de ajuda na vila
+Quest	pt	o que acontece se eu fizer
+Quest	pt	eu faço
+Quest	pt	aceito a missão
+Quest	pt	o que eu faço agora
+Weapons	en	do you sell weapons
+Weapons	en	where can i buy a sword
+Weapons	en	do you have a sword
+Weapons	en	i need a weapon
+Weapons	en	i need armor
+Weapons	en	is there a blacksmith
+Weapons	en	can i leave my sword here
+Weapons	en	is this sword any good
+Weapons	en	i have an axe
+Weapons	en	do you have a shield
+Weapons	en	what do i need to fight
+Weapons	en	sell me a dagger
+Weapons	en	do you have arrows
+Weapons	en	where do i get a better sword
+Weapons	en	my sword broke
+Weapons	en	can you fix my armor
+Weapons	en	can i bring weapons inside
+Weapons	en	do you know how to fight
+Weapons	en	have you ever used a sword
+Weapons	en	i want a magic sword
+Weapons	pt	você vende arma
+Weapons	pt	onde eu compro uma espada
+Weapons	pt	você tem uma espada
+Weapons	pt	preciso de uma arma
+Weapons	pt	preciso de armadura
+Weapons	pt	tem ferreiro aqui
+Weapons	pt	posso deixar a minha espada aqui
+Weapons	pt	essa espada é boa
+Weapons	pt	eu tenho um machado
+Weapons	pt	você tem um escudo
+Weapons	pt	o que eu preciso pra lutar
+Weapons	pt	me vende uma adaga
+Weapons	pt	você tem flecha
+Weapons	pt	onde eu arrumo uma espada melhor
+Weapons	pt	a minha espada quebrou
+Weapons	pt	você conserta armadura
+Weapons	pt	posso entrar armado
+Weapons	pt	você sabe lutar
+Weapons	pt	você já usou uma espada
+Weapons	pt	quero uma espada mágica
+LockedDoor	en	whats behind the locked door
+LockedDoor	en	why is the first door locked
+LockedDoor	en	what is in the first room
+LockedDoor	en	can i open the first door
+LockedDoor	en	tell me about the locked room
+LockedDoor	en	who lives in the first room
+LockedDoor	en	what happens if i open that door
+LockedDoor	en	whats upstairs
+LockedDoor	en	where is the key to the first door
+LockedDoor	en	i want to see the locked room
+LockedDoor	en	i opened the first door
+LockedDoor	en	what did you hear behind the door
+LockedDoor	en	who locked that door
+LockedDoor	en	has anyone opened the door
+LockedDoor	en	theres a noise coming from upstairs
+LockedDoor	en	i heard steps upstairs
+LockedDoor	en	whats the secret of the second floor
+LockedDoor	en	why cant i open it, the door
+LockedDoor	en	is there somebody in that room
+LockedDoor	en	i will open that door
+LockedDoor	pt	o que tem atrás da porta trancada
+LockedDoor	pt	por que a primeira porta tá trancada
+LockedDoor	pt	o que tem no primeiro quarto
+LockedDoor	pt	posso abrir a primeira porta
+LockedDoor	pt	me fala do quarto trancado
+LockedDoor	pt	quem mora no primeiro quarto
+LockedDoor	pt	o que acontece se eu abrir aquela porta
+LockedDoor	pt	o que tem lá em cima
+LockedDoor	pt	cadê a chave da primeira porta
+LockedDoor	pt	quero ver o quarto trancado
+LockedDoor	pt	eu abri a primeira porta
+LockedDoor	pt	o que você ouviu atrás da porta
+LockedDoor	pt	quem trancou aquela porta
+LockedDoor	pt	alguém já abriu a porta
+LockedDoor	pt	tem um barulho vindo lá de cima
+LockedDoor	pt	ouvi passos lá em cima
+LockedDoor	pt	qual o segredo do segundo andar
+LockedDoor	pt	por que eu não posso abrir a porta
+LockedDoor	pt	tem alguém naquele quarto
+LockedDoor	pt	vou abrir aquela porta
+Magic	en	can you do magic
+Magic	en	do you know any spells
+Magic	en	are there wizards here
+Magic	en	do you sell potions
+Magic	en	i need a healing potion
+Magic	en	is magic real here
+Magic	en	teach me a spell
+Magic	en	are you a witch
+Magic	en	i am a wizard
+Magic	en	do you believe in magic
+Magic	en	do you have a magic item
+Magic	en	can you curse someone
+Magic	en	whats the strongest spell
+Magic	en	have you seen a witch
+Magic	en	is this ring magical
+Magic	en	turn me into a frog
+Magic	en	do you have a love potion
+Magic	en	who is the wizard
+Magic	en	can you read the future
+Magic	en	tell my fortune
+Magic	pt	você sabe fazer magia
+Magic	pt	você conhece algum feitiço
+Magic	pt	tem mago aqui
+Magic	pt	você vende poção
+Magic	pt	preciso de uma poção de cura
+Magic	pt	existe magia aqui
+Magic	pt	me ensina um feitiço
+Magic	pt	você é bruxa
+Magic	pt	eu sou um mago
+Magic	pt	você acredita em magia
+Magic	pt	você tem algum item mágico
+Magic	pt	você sabe amaldiçoar alguém
+Magic	pt	qual o feitiço mais forte
+Magic	pt	você já viu uma bruxa
+Magic	pt	esse anel é mágico
+Magic	pt	me transforma em sapo
+Magic	pt	tem poção do amor
+Magic	pt	quem é o mago
+Magic	pt	você lê o futuro
+Magic	pt	lê a minha sorte
+Guests	en	who else is here
+Guests	en	who comes here
+Guests	en	who are your guests
+Guests	en	do you get many people here
+Guests	en	is it always this busy
+Guests	en	who is that man in the corner
+Guests	en	who are those dwarves
+Guests	en	its empty in here
+Guests	en	who was here before me
+Guests	en	do knights come here
+Guests	en	do you know everyone here
+Guests	en	who is the strangest guest you had
+Guests	en	do famous people come here
+Guests	en	who sits at that table
+Guests	en	are there other travelers
+Guests	en	have you seen my friend here
+Guests	en	did a knight pass by here
+Guests	en	who is the bard
+Guests	en	who is the baker
+Guests	en	tell me about the people here
+Guests	pt	quem mais tá aqui
+Guests	pt	quem vem aqui
+Guests	pt	quem são os seus hóspedes
+Guests	pt	vem muita gente aqui
+Guests	pt	é sempre cheio assim
+Guests	pt	quem é aquele homem no canto
+Guests	pt	quem são aqueles anões
+Guests	pt	tá vazio aqui
+Guests	pt	quem teve aqui antes de mim
+Guests	pt	vem cavaleiro aqui
+Guests	pt	você conhece todo mundo aqui
+Guests	pt	qual foi o hóspede mais estranho
+Guests	pt	vem gente famosa aqui
+Guests	pt	quem senta naquela mesa
+Guests	pt	tem outros viajantes
+Guests	pt	você viu o meu amigo por aqui
+Guests	pt	passou um cavaleiro por aqui
+Guests	pt	quem é o bardo
+Guests	pt	quem é o padeiro
+Guests	pt	me fala do povo daqui
+Town	en	is there a village near here
+Town	en	where does this road go
+Town	en	how far is the next town
+Town	en	whats the name of this town
+Town	en	what is there to do around here
+Town	en	who is the mayor
+Town	en	who is the king
+Town	en	which kingdom is this
+Town	en	how do i get out of here
+Town	en	where should i go next
+Town	en	is there a castle near
+Town	en	where can i buy things
+Town	en	is there a shop around here
+Town	en	which way is north
+Town	en	do you have a map
+Town	en	whats on the other side of the mountain
+Town	en	is there a river
+Town	en	how long to the city
+Town	en	where are the other towns
+Town	en	show me the way
+Town	pt	tem alguma vila aqui perto
+Town	pt	pra onde vai essa estrada
+Town	pt	quão longe é a próxima cidade
+Town	pt	qual o nome dessa cidade
+Town	pt	o que tem pra fazer por aqui
+Town	pt	quem é o prefeito
+Town	pt	quem é o rei
+Town	pt	que reino é esse
+Town	pt	como eu saio daqui
+Town	pt	pra onde eu vou agora
+Town	pt	tem castelo aqui perto
+Town	pt	onde eu compro coisas
+Town	pt	tem loja por aqui
+Town	pt	pra que lado é o norte
+Town	pt	você tem um mapa
+Town	pt	o que tem do outro lado da montanha
+Town	pt	tem rio aqui
+Town	pt	quanto tempo até a cidade
+Town	pt	onde ficam as outras cidades
+Town	pt	me mostra o caminho
+Rooms	en	do i get breakfast
+Rooms	en	is it noisy at night
+Rooms	en	what does the room look like
+Rooms	en	and the bed, is it clean
+Rooms	en	which door is it
+Rooms	en	will you wake me up tomorrow
+Rooms	en	does the room have a window
+Rooms	en	ok ill take it
+Rooms	en	how much is it per night
+Rooms	en	im looking for a bed for tonight
+Rooms	en	do you still have one free
+Rooms	pt	eu ganho café da manhã
+Rooms	pt	é barulhento de noite
+Rooms	pt	como é o quarto
+Rooms	pt	e a cama, é limpa
+Rooms	pt	qual das portas é
+Rooms	pt	você me acorda amanhã
+Rooms	pt	o quarto tem janela
+Rooms	pt	tá bom, vou querer o quarto
+Rooms	pt	quanto é por noite
+Rooms	pt	tô procurando uma cama pra hoje
+Rooms	pt	ainda tem algum livre
+Dragon	en	a dragon, really
+Dragon	en	did you ever see it
+Dragon	en	have you ever seen it up close
+Dragon	en	has it ever attacked the inn
+Dragon	en	doesnt anybody do anything about it
+Dragon	en	and what if it comes back
+Dragon	en	is that smoke from the dragon
+Dragon	en	whose barn did it burn
+Dragon	en	why does it live up there
+Dragon	en	did any knight come back
+Dragon	en	is it a he or a she, the dragon
+Dragon	en	i want to see the dragon
+Dragon	en	i will kill it
+Dragon	en	whats that roar
+Dragon	pt	um dragão, sério
+Dragon	pt	você já viu ele de perto
+Dragon	pt	ele já atacou a taverna
+Dragon	pt	ninguém faz nada sobre o dragão
+Dragon	pt	e se ele voltar
+Dragon	pt	essa fumaça é do dragão
+Dragon	pt	ele queimou o celeiro de quem
+Dragon	pt	por que ele mora lá em cima
+Dragon	pt	algum cavaleiro voltou
+Dragon	pt	o dragão é macho ou fêmea
+Dragon	pt	quero ver o dragão
+Dragon	pt	vou matar ele
+Dragon	pt	que rugido foi esse
+Dragon	pt	de quem era o celeiro
+Menu	en	what do you have today
+Menu	en	so whats for tonight
+Menu	en	i only asked about the food
+Menu	en	is it any good
+Menu	en	whats in it, the soup
+Menu	en	who made the soup
+Menu	en	is it hot
+Menu	en	can i have some of that
+Menu	en	ill take one
+Menu	en	make it two
+Menu	en	do you have anything without meat
+Menu	en	im vegetarian
+Menu	en	do you have dessert
+Menu	en	anything sweet
+Menu	en	did you cook it yourself
+Menu	pt	o que tem hoje
+Menu	pt	e o que tem pra hoje
+Menu	pt	eu só perguntei da comida
+Menu	pt	é gostoso
+Menu	pt	o que vai na sopa
+Menu	pt	quem fez a sopa
+Menu	pt	tá quente a comida
+Menu	pt	posso provar um pouco
+Menu	pt	vou querer um
+Menu	pt	me vê dois
+Menu	pt	tem alguma coisa sem carne
+Menu	pt	sou vegetariano
+Menu	pt	tem sobremesa
+Menu	pt	tem algum doce
+Menu	pt	foi você que cozinhou
+Menu	pt	me vê uma cerveja
+Treasure	en	i wont give you any coin
+Treasure	en	you already have two, why more
+Treasure	en	did you steal my coin
+Treasure	en	give me back my money
+Treasure	en	what will you buy with it
+Treasure	en	so are you rich or poor
+Treasure	pt	não vou te dar moeda nenhuma
+Treasure	pt	você já tem duas, pra que mais
+Treasure	pt	você roubou a minha moeda
+Treasure	pt	devolve o meu dinheiro
+Treasure	pt	o que você vai comprar com isso
+Treasure	pt	então você é rico ou pobre
+Pocket	en	isnt it tight in there
+Pocket	en	dont you get hot in there
+Pocket	en	is it comfortable in there
+Pocket	en	do you like living in there
+Pocket	en	what else is in there
+Pocket	en	can you breathe in there
+Pocket	en	did you end up in the washing machine
+Pocket	en	do you want to get out of there
+Pocket	en	whose pocket is it
+Pocket	pt	não é apertado aí
+Pocket	pt	você não fica com calor aí dentro
+Pocket	pt	é confortável aí
+Pocket	pt	você gosta de morar aí
+Pocket	pt	o que mais tem aí dentro
+Pocket	pt	dá pra respirar aí
+Pocket	pt	você foi parar na máquina de lavar
+Pocket	pt	quer sair daí
+Pocket	pt	de quem é esse bolso
+PipDragon	en	what is a dragon doing in my pants
+PipDragon	en	can you grow bigger
+PipDragon	en	will you grow
+PipDragon	en	can i pet you
+PipDragon	en	do your wings work
+PipDragon	en	breathe fire
+PipDragon	en	are you a baby dragon
+PipDragon	en	do you bite
+PipDragon	pt	o que um dragão tá fazendo na minha calça
+PipDragon	pt	você vai crescer
+PipDragon	pt	você ainda cresce
+PipDragon	pt	posso fazer carinho em você
+PipDragon	pt	as suas asas funcionam
+PipDragon	pt	solta fogo aí
+PipDragon	pt	você é um dragão bebê
+PipDragon	pt	você morde
+Compliment	en	how cute
+Compliment	en	aww you are so cute
+Compliment	en	you are adorable
+Compliment	en	you are so tiny and cute
+Compliment	en	i love your horns
+Compliment	pt	que fofo
+Compliment	pt	ai que fofinho
+Compliment	pt	que gracinha
+Compliment	pt	você é muito fofo
+Compliment	pt	adorei os seus chifres
+Feelings	en	you look tired
+Feelings	en	are you ok, you seem tired
+Feelings	en	why are you tired
+Feelings	en	did you have a long day
+Feelings	pt	você parece cansada
+Feelings	pt	você tá com cara de cansada
+Feelings	pt	por que você tá cansada
+Feelings	pt	o dia foi longo hoje
+AboutPip	en	whos that little dragon on the counter
+AboutPip	en	the tiny one next to you
+AboutPip	en	i mean the small dragon
+AboutPip	en	what is that thing on the counter
+AboutPip	en	is that a dragon on your counter
+AboutPip	en	whos the tiny guy
+AboutPip	pt	quem é aquele dragãozinho no balcão
+AboutPip	pt	o pequenininho do seu lado
+AboutPip	pt	tô falando do dragão pequeno
+AboutPip	pt	o que é aquilo no balcão
+AboutPip	pt	isso no balcão é um dragão
+AboutPip	pt	quem é o pequenininho
+Guests	en	im looking for my brother
+Guests	en	have you seen my sister
+Guests	en	my friend came this way last month
+Guests	en	did you see him pass by
+Guests	en	im looking for someone
+Guests	en	has a tall man with a red beard been here
+Guests	en	somebody was supposed to meet me here
+Guests	pt	tô procurando o meu irmão
+Guests	pt	você viu a minha irmã
+Guests	pt	meu amigo passou por aqui mês passado
+Guests	pt	você viu ele passar
+Guests	pt	tô procurando uma pessoa
+Guests	pt	passou um homem alto de barba ruiva por aqui
+Guests	pt	fiquei de encontrar uma pessoa aqui
+Cat	en	are you afraid of the cat
+Cat	en	are you scared of cats
+Cat	en	do you like cats
+Cat	en	where is the cat
+Cat	en	whats the cats name
+Cat	en	is there a cat here
+Cat	en	is that your cat
+Cat	en	can i pet the cat
+Cat	en	the cat is behind you
+Cat	en	does the cat bite
+Cat	en	the cat is looking at you
+Cat	en	tell me about the cat
+Cat	en	who owns the cat
+Cat	en	the cat wants to eat you
+Cat	en	did the cat lick you
+Cat	en	is the cat nice
+Cat	pt	você tem medo da gata
+Cat	pt	você tem medo de gato
+Cat	pt	você gosta de gato
+Cat	pt	cadê a gata
+Cat	pt	qual o nome da gata
+Cat	pt	tem gato aqui
+Cat	pt	essa gata é sua
+Cat	pt	posso fazer carinho na gata
+Cat	pt	a gata tá atrás de você
+Cat	pt	a gata morde
+Cat	pt	a gata tá olhando pra você
+Cat	pt	me fala da gata
+Cat	pt	de quem é a gata
+Cat	pt	a gata quer te comer
+Cat	pt	a gata te lambeu
+Cat	pt	a gata é boazinha
+PipDragon	en	you are so small
+PipDragon	en	youre tiny lol
+PipDragon	en	you would fit in a cup
+PipDragon	en	a dragon that small
+PipDragon	en	how big are you
+PipDragon	pt	você é muito pequeno
+PipDragon	pt	você é minúsculo
+PipDragon	pt	você cabe numa xícara
+PipDragon	pt	um dragão desse tamanho
+PipDragon	pt	qual o seu tamanho
+PipDragon	pt	que dragão pequenininho
+Compliment	en	youre beautiful you know that
+Compliment	en	youre pretty
+Compliment	en	im saying youre pretty
+Compliment	en	you have a nice smile
+Compliment	en	you look good today
+Compliment	en	you have beautiful eyes
+Compliment	pt	você é linda sabia
+Compliment	pt	você é bonita
+Compliment	pt	tô dizendo que você é bonita
+Compliment	pt	você tem um sorriso lindo
+Compliment	pt	você tá bonita hoje
+Compliment	pt	que olhos bonitos
+Menu	en	this soup is terrible
+Menu	en	this soup is delicious
+Menu	en	the stew is cold
+Menu	en	i dont like this food
+Menu	en	theres a hair in my soup
+Menu	en	did you make the soup yourself
+Menu	en	whats the best thing here
+Menu	pt	essa sopa tá horrível
+Menu	pt	essa sopa tá uma delícia
+Menu	pt	o ensopado tá frio
+Menu	pt	não gostei dessa comida
+Menu	pt	tem um cabelo na minha sopa
+Menu	pt	foi você que fez a sopa
+Menu	pt	qual a melhor coisa daqui
+Guests	en	whats the best table in the house
+Guests	en	can i sit here
+Guests	en	where do i sit
+Guests	en	is this chair taken
+Guests	en	i just want to sit somewhere warm
+Guests	pt	qual a melhor mesa da casa
+Guests	pt	posso sentar aqui
+Guests	pt	onde eu sento
+Guests	pt	essa cadeira tá ocupada
+Guests	pt	só quero sentar num lugar quentinho
+Alive	en	are you an ai
+Alive	en	are you a real person
+Alive	en	am i talking to a bot
+Alive	pt	você é uma ia
+Alive	pt	você é uma pessoa de verdade
+Alive	pt	tô falando com um robô
+Menu	en	what smells so good
+Menu	en	whats that smell
+Menu	en	it smells amazing in here
+Menu	pt	que cheiro bom é esse
+Menu	pt	esse cheiro é do quê
+Menu	pt	tá cheirando bem aqui
+Jobs	en	hows business tonight
+Jobs	en	is business good
+Jobs	en	busy night
+Jobs	pt	como tá o movimento hoje
+Jobs	pt	tá dando dinheiro a taverna
+Jobs	pt	noite cheia hein
+Married	en	has anyone stolen your heart
+Married	en	do you have someone special
+Married	pt	já se apaixonou
+Married	pt	já roubaram o seu coração
+Married	pt	tem alguém especial
+Pocket	en	where do you sleep
+Pocket	en	can i take you out of the pocket
+Pocket	en	come out of there
+Pocket	en	do you sleep in there
+Pocket	pt	onde você dorme
+Pocket	pt	você dorme onde
+Pocket	pt	posso te tirar do bolso
+Pocket	pt	sai daí um pouco
+Pocket	pt	você dorme aí dentro
+Family	en	is your mother a dragon too
+Family	en	do you have brothers and sisters
+Family	en	where is your mother
+Family	en	do your parents live here
+Family	pt	a sua mãe é um dragão também
+Family	pt	você tem irmãos
+Family	pt	cadê a sua mãe
+Family	pt	os seus pais moram aqui
+Dragon	en	have you ever been to the mountain
+Dragon	en	did you ever go up there
+Dragon	en	lets go up there together
+Dragon	en	do you want to come with me to the mountain
+Dragon	pt	você já foi na montanha
+Dragon	pt	você já subiu lá
+Dragon	pt	vamos subir lá juntos
+Dragon	pt	quer ir comigo pra montanha
+Quest	en	i want something more exciting to do
+Quest	en	ok so where should i start looking
+Quest	pt	quero fazer uma coisa mais emocionante
+Quest	pt	tá, por onde eu começo a procurar
+Menu	en	bring me a bowl
+Menu	en	and to drink
+Menu	en	is the kitchen still open
+Menu	en	ill have a bowl then
+Menu	en	what do you serve
+Menu	en	is it spicy
+Menu	en	what is it made of
+Menu	pt	me vê uma tigela
+Menu	pt	e pra beber
+Menu	pt	a cozinha ainda tá aberta
+Menu	pt	me traz uma tigela
+Menu	pt	o que você serve
+Menu	pt	é apimentado
+Menu	pt	de que é feito
+TimePlace	en	why is it called the last lantern
+TimePlace	en	whats the name of this inn
+TimePlace	en	what does last lantern mean
+TimePlace	pt	por que esse lugar se chama última lanterna
+TimePlace	pt	qual o nome dessa taverna
+TimePlace	pt	por que esse nome na taverna
+Gossip	en	whats the weirdest thing that happened here
+Gossip	en	did anything strange happen here
+Gossip	en	tell me a story
+Gossip	en	tell me a story about this place
+Gossip	pt	qual foi a coisa mais estranha que já aconteceu aqui
+Gossip	pt	já aconteceu alguma coisa estranha aqui
+Gossip	pt	me conta uma história
+Gossip	pt	me conta uma história daqui
+Treasure	en	are those my coins
+Treasure	en	do the coins have names
+Treasure	en	how do you spend it
+Treasure	pt	essas moedas são minhas
+Treasure	pt	as moedas têm nome
+Treasure	pt	e você gasta com o quê

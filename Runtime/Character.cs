@@ -6,18 +6,32 @@ using UnityEngine;
 
 namespace PocketNpc
 {
+    /// <summary>What a character says when the player asks about something it just said.</summary>
+    [Serializable]
+    public sealed class FollowUp
+    {
+        [Tooltip("What the player asks, separated by commas. A question such as \"why?\", \"who?\", \"where?\", \"when?\", \"how?\", \"how much?\", \"what?\", \"what name?\", \"really?\", \"what do you mean?\" or \"is it?\" (any yes or no question) stands for every way of asking it. " +
+            "\"not\" is any sentence that says no. Anything else is a word the message must have.")]
+        public string when = "";
+        [TextArea(1, 3)] public string text = "";
+        [Tooltip("Optional. Empty keeps the mood of the line.")] public string mood = "";
+    }
+
     /// <summary>Something the character can say.</summary>
     [Serializable]
     public sealed class Line
     {
         [TextArea(1, 4)] public string text = "";
-        [Tooltip("Optional. Words separated by commas. The line is only used, and comes first, when the message has one of them.")]
+        [Tooltip("Optional. Words separated by commas. The line is only used, and comes first, when the message has one of them. " +
+            "\"why?\", \"where?\", \"how much?\" and other questions stand for every way of asking, and \"not\" for any sentence that says no.")]
         public string when = "";
         [Tooltip("Optional. Any word your game understands, such as the name of a face or an animation.")]
         public string mood = "";
         [Tooltip("Optional. What the character says if the player answers this line with yes."), TextArea(1, 3)] public string ifYes = "";
         [Tooltip("Optional. What the character says if the player answers this line with no."), TextArea(1, 3)] public string ifNo = "";
         [Tooltip("Optional. What the character says if the player answers this line with why."), TextArea(1, 3)] public string ifWhy = "";
+        [Tooltip("Optional. What the character says when the player asks about this line: \"what label?\", \"who wrote it?\". Each one is said once.")]
+        public List<FollowUp> followUps = new List<FollowUp>();
     }
 
     /// <summary>Something players talk about, and what the character has to say about it.</summary>
@@ -39,6 +53,8 @@ namespace PocketNpc
     {
         /// <summary>The topic for messages the character does not understand.</summary>
         public const string Unknown = "Unknown";
+        /// <summary>The topic for questions and remarks about whatever the character said last, when that line has no follow-up for them.</summary>
+        public const string LastLine = "LastLine";
 
         [Tooltip("Players will call the character by this name.")]
         public string characterName = "";
@@ -112,8 +128,13 @@ namespace PocketNpc
         {
             foreach (string intent in new[] { Unknown, "Greeting", "Goodbye", "Thanks", "Agree", "Refuse", "Reaction", "Identity", "Feelings", "AboutMe", "Compliment", "Insult" })
                 topics.Add(new Topic { intent = intent, lines = { new Line() } });
+            topics.Add(new Topic { intent = LastLine, lines = LastLineQuestions() });
             UseBuiltInModel();
         }
+
+        /// <summary>Empty lines for the questions players ask most about whatever they have just heard.</summary>
+        public static List<Line> LastLineQuestions() =>
+            new List<string> { "why?", "who?", "where?", "how?", "what?", "really?", "what do you mean?", "is it?", "" }.ConvertAll(when => new Line { when = when });
 
         /// <summary>Back to the model that comes with the package, which knows only the built-in topics.</summary>
         public void UseBuiltInModel()
