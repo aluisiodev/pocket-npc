@@ -37,6 +37,13 @@ if (args.Contains("demo"))
     var (trained, topics) = Trainer.Train(PhraseBook.Together(taught, PhraseBook.FromPackage()));
     File.WriteAllBytes(Path.Combine(package, "Demo~", "wwwroot", "model.bytes"), WordReader.WithIntents(trained, topics));
     Console.WriteLine($"The demo's model is ready: {Trainer.Misread(new WordReader(trained, topics), topics, taught).Count} of {taught.Count} phrases misread");
+    // Every mood of the lines needs its picture, or the character disappears.
+    string page = Path.Combine(tests, "..", "Demo~", "wwwroot");
+    var faces = from who in new[] { "mira", "pip" }
+                from line in File.ReadLines(Path.Combine(page, who + ".tsv"))
+                select who + "-" + (line.Split('\t')[1] is { Length: > 0 } mood ? mood : "normal") + ".png";
+    var missing = faces.Distinct().Where(face => !File.Exists(Path.Combine(page, face))).ToList();
+    if (missing.Count > 0) { Console.WriteLine("Missing pictures: " + string.Join(", ", missing)); return 1; }
     return 0;
 }
 

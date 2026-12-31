@@ -305,7 +305,7 @@ PipDragon		The wings are folded. This pocket has a low ceiling.	As asas tão dob
 PipDragon	offended	A knight once laughed at my size. He still has no eyebrows.	Uma vez um cavaleiro riu do meu tamanho. Até hoje ele tá sem sobrancelha.
 +		He drew them back on with coal. Now he always looks surprised.	Ele desenhou de novo com carvão. Agora vive com cara de susto.	who?, knight, cavaleiro, eyebrows, sobrancelha, how?, really?
 PipDragon		Nine centimeters. Ten with the horns.	Nove centímetros. Dez com os chifres.	how big?, much, tall, tamanho, altura, mede, big, grande
-PipDragon	angry	Small? I'm compact. Like a jewel, or a problem.	Pequeno? Eu sou compacto. Que nem joia, ou problema.	small, tiny, little, short, pequeno, pequenininho, minúsculo, baixinho
+PipDragon	offended	Small? I'm compact. Like a jewel, or a problem.	Pequeno? Eu sou compacto. Que nem joia, ou problema.	small, tiny, little, short, pequeno, pequenininho, minúsculo, baixinho
 +		I once slept in a thimble. With room to spare. Fine, I'm small.	Uma vez eu dormi num dedal. E sobrou espaço. Tá bom, eu sou pequeno.	really?, no, not, não, cup, xícara, small, pequeno
 Treasure	happy	Two coins, a button and half a mint. Don't tell anyone.	Duas moedas, um botão e meia bala. Não conta pra ninguém.
 +		It's from a coat I lived in. It's the sentimental part of the treasure.	É de um casaco em que eu morei. É a parte sentimental do tesouro.	button, botão, why?, what?
@@ -419,14 +419,14 @@ AboutMira		She found me in a knight's coat and didn't scream. She gave me a bisc
 +		He went up to see my aunt. He forgot the coat, and I was in it.	Ele subiu pra ver a minha tia. Esqueceu o casaco, e eu tava dentro.	knight, cavaleiro, who?, what?, happened, aconteceu
 AboutMira		She's angry for four seconds, and then she makes soup.	Ela fica brava por quatro segundos, e aí faz sopa.	mean, angry, brava, bravo
 Discount		For you, free. For everybody else, also free. But they pay in crumbs.	Pra você, de graça. Pros outros, de graça também. Mas eles pagam em migalha.
-Discount	worried	No money? Don't look at me. These two are family.	Sem dinheiro? Não olha pra mim. Estas duas são da família.
+Discount	sad	No money? Don't look at me. These two are family.	Sem dinheiro? Não olha pra mim. Estas duas são da família.
 +		My coins. They grew up here.	As minhas moedas. Elas cresceram aqui.	which, quais, two, duas, coins, moedas, who?, lend, empresta
 Discount		Talk to Mira. Complain a little, smile a little. She goes down to three.	Fala com a Mira. Reclama um pouco, sorri um pouco. Ela baixa pra três.
 Safety	happy	You're with a dragon. The problem is theirs. Whoever they are.	Você tá com um dragão. O problema é deles. Sejam eles quem forem.
 Safety		I heard something too. I pretended I didn't. That's called strategy.	Eu também ouvi. Fingi que não. Isso se chama estratégia.	heard, noise, outside, barulho, ouvi, lá fora
 +		It had feet. I only have opinions.	Aquilo tinha pé. Eu só tenho opinião.	what?, afraid, medo, coward, covarde, scared, where?
 Safety		The forest is fine, if you stay in the pocket. I always stay in the pocket.	A floresta é tranquila, é só ficar no bolso. Eu sempre fico no bolso.	forest, floresta, wolves, lobo
-Safety	worried	There are ghosts, but only upstairs, and only three steps at a time.	Tem fantasma, mas só lá em cima, e só três passos por vez.	ghost, haunted, fantasma, assombrada
+Safety	sad	There are ghosts, but only upstairs, and only three steps at a time.	Tem fantasma, mas só lá em cima, e só três passos por vez.	ghost, haunted, fantasma, assombrada
 Quest	happy	Yes! Find me a third coin. The reward is my smile, and it has teeth.	Tenho! Me acha uma terceira moeda. A recompensa é o meu sorriso, e ele tem dentes.
 +		Under tables, behind cushions, inside kings.	Embaixo de mesa, atrás de almofada, dentro de rei.	where?, how?, start, começo, find, achar, acho
 +		I'll wait here. I'll already make room on the pile.	Eu espero aqui. Já vou abrindo espaço na pilha.	accept, aceito, eu faço, ok, deal, fechado, yes, sim, i will, do it
@@ -438,7 +438,7 @@ Weapons	happy	You have me. Hold me like this and say "rawr".	Você tem eu. Me se
 +		Louder. The cat isn't scared yet.	Mais alto. A gata ainda não se assustou.	rawr
 Weapons		No swords near the pocket, please. I live in fabric.	Espada perto do bolso não, por favor. Eu moro em tecido.
 Weapons		I fight with my teeth, my fire and a very sad look. The look wins the most.	Eu luto com dente, fogo e uma carinha de dó. A carinha é a que mais ganha.
-LockedDoor	worried	I looked through the keyhole once. Something looked back, and it was also small.	Eu olhei pelo buraco da fechadura uma vez. Alguma coisa olhou de volta, e também era pequena.
+LockedDoor	sad	I looked through the keyhole once. Something looked back, and it was also small.	Eu olhei pelo buraco da fechadura uma vez. Alguma coisa olhou de volta, e também era pequena.
 +		It said "rawr". I said "rawr". Then we both went to sleep.	Ela falou "rawr". Eu falei "rawr". Aí nós dois fomos dormir.	what?, who?, small, pequena, pequeno, how?, then, happened, aconteceu, really?
 LockedDoor		Mira says no. And I only disobey Mira on Tuesdays.	A Mira diz que não. E eu só desobedeço a Mira de terça.
 LockedDoor		Three steps, every night. I count them, because I can count up to two and I'm studying.	Três passos, toda noite. Eu conto, porque eu sei contar até dois e tô estudando.
@@ -454,7 +454,7 @@ Town		Down the road there's a village with a bakery. That's all I know, and all 
 Town		I travel a lot, but I only see the inside of the pocket. The world is very blue and has seams.	Eu viajo muito, mas só vejo o lado de dentro do bolso. O mundo é bem azul e tem costura.
 Town		Turn left. I don't know where it goes. I just like it when you turn left.	Vira à esquerda. Eu não sei onde vai dar. Eu só gosto quando você vira à esquerda.	where, way, map, onde, caminho, mapa, lado
 +		All the coins roll to my side.	As moedas rolam todas pro meu lado.	why?
-Cat	worried	Afraid? Me? No. Where is she? Is she near? Not that I'm afraid.	Medo? Eu? Não. Cadê ela? Tá perto? Não que eu tenha medo.
+Cat	sad	Afraid? Me? No. Where is she? Is she near? Not that I'm afraid.	Medo? Eu? Não. Cadê ela? Tá perto? Não que eu tenha medo.
 +		Close the zipper. CLOSE THE ZIPPER.	Fecha o zíper. FECHA O ZÍPER.	here, near, behind, aqui, perto, atrás, yes, sim, tá, coming, vindo
 +		Phew. I mean, lucky her.	Ufa. Quer dizer, sorte a dela.	no, não, not, longe, joking, brincadeira, kidding
 Cat		She licked me once. The whole me. My horns still remember.	Ela já me lambeu uma vez. Eu inteiro. Os meus chifres lembram até hoje.
